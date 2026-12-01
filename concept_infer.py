@@ -22,9 +22,11 @@ def main():
     concepts = ConceptStore(STORE_PATH, space).load()
     model, processor, _ = load_model_and_processor(MODEL_NAME)
     image = open_image(QUERY_IMAGE) if QUERY_IMAGE else None
-    index = DeviceIndex(gallery,SEARCH_DEVICE) if SEARCH_DEVICE!="cpu" and METHOD!="kernel" else None
+    text = None if image is not None else QUERY_TEXT
+    method = "base" if image is not None else METHOD
+    index = DeviceIndex(gallery, SEARCH_DEVICE) if SEARCH_DEVICE != "cpu" and method != "kernel" else None
     engine = SearchEngine(gallery, concepts)
-    result = engine.search(model, processor, text=QUERY_TEXT, image=image, top_k=TOP_K, method=METHOD, weight=WEIGHT,index=index)
+    result = engine.search(model, processor, text=text, image=image, top_k=TOP_K, method=method, weight=WEIGHT, index=index)
     print(f"Eligible images: {result.eligible_count} | Memory: {', '.join(result.routed) or 'none'}")
     for rank, (asset, score) in enumerate(result.hits, 1):
         print(f"{rank:>3} {score:.5f} {asset.path}")
