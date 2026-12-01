@@ -1,0 +1,11 @@
+{
+  "id": "Qwen/Qwen2-VL-2B-Instruct",
+  "revision": "1860c46f12b7449d0f5b426a7474ab715342bc65",
+  "weights": {
+    "model-00002-of-00002.safetensors": "92540d8353c8d226a589a3b179bdb33851c970ee2cc2ac7ba035f79425e7b833",
+    "model-00001-of-00002.safetensors": "994ac2b03f97de8bc647d0fe5eba2e4b632b3e28dc03574c29bdfc36cf47e1b9"
+  },
+  "episode_manifest": "3c8c8040a98127d63ea9e80498ab2ee527d295a50f0e703ed72d81340c36db4e",
+  "source": "6fe7ecd7ffe18faec292abdcd2cd11e600fcab54dad6c9b0ff2bb4f1be496f64",
+  "torch": "2.11.0+cu130"
+}

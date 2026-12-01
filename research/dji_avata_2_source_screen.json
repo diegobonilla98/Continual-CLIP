@@ -1,0 +1,348 @@
+{
+  "candidate_controls": [
+    {
+      "capture_group": "pangalau-miri-20240525",
+      "credit": "Pangalau",
+      "date": "2024-05-25 14:46:17",
+      "decision": "usable_control_candidate",
+      "evidence": "The original Avata has the taller open frame and different camera housing. Independent Malaysian retail capture.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Miri_Times_Square_on_25_May_2024_21.jpg/1280px-Miri_Times_Square_on_25_May_2024_21.jpg",
+      "pixels": [
+        1280,
+        931
+      ],
+      "sha256": "3018c54c934033d14efec8ed9535f7274af08b1d0c3100fb0ff8676dd7662264",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miri_Times_Square_on_25_May_2024_21.jpg",
+      "title": "File:Miri Times Square on 25 May 2024 21.jpg"
+    },
+    {
+      "capture_group": "ndg-avata360-retail-20260515",
+      "credit": "NDG",
+      "date": "2026-05-15 16:44:14",
+      "decision": "usable_control_candidate",
+      "evidence": "The successor Avata 360 has a round front camera in a different housing. The date and retail setting differ from NDG's Avata 2 flight photo. Keep both NDG photos in one role if selected.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/DJI_Avata_360_in_Store_2026-05-15-1.jpg/1280px-DJI_Avata_360_in_Store_2026-05-15-1.jpg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "6e3fb7456bbbe5819606d4e7a975cda0902946a076698ded8e3e3a5100be1a1d",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_Avata_360_in_Store_2026-05-15-1.jpg",
+      "title": "File:DJI Avata 360 in Store 2026-05-15-1.jpg"
+    }
+  ],
+  "candidate_positives": [
+    {
+      "capture_group": "zlea-lakeland-20240412",
+      "credit": "ZLEA",
+      "date": "2024-04-12",
+      "decision": "usable_source_candidate",
+      "evidence": "The Lakeland exhibition photo shows the complete stock-shaped body. Orange details flank the camera cover. The later flight photo by the same creator uses a separate date and setting. Unit serials are unverified.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/DJI_QF3W4K_Avata_2_%284-12-2024%29.jpg/1280px-DJI_QF3W4K_Avata_2_%284-12-2024%29.jpg",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "0be89be8adb9cc8993fd871029f7066c65473a7dbc99c6973cd1691c9e989d52",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_QF3W4K_Avata_2_%284-12-2024%29.jpg",
+      "title": "File:DJI QF3W4K Avata 2 (4-12-2024).jpg"
+    },
+    {
+      "capture_group": "zlea-daytona-20251012",
+      "credit": "ZLEA",
+      "date": "2025-10-12",
+      "decision": "usable_source_candidate",
+      "evidence": "A separate Daytona session shows the flatter front body and orange pieces around the camera. Keep both of this author's sessions in one evaluation role if both are selected.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/DJI_QF3W4K_Avata_2_%2810-12-2025%29.jpg/1280px-DJI_QF3W4K_Avata_2_%2810-12-2025%29.jpg",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "3bbfdadef842e7eb1c0fcca46e822e4a668c12fc2601cb6caf2c53c6709ae9f6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_QF3W4K_Avata_2_%2810-12-2025%29.jpg",
+      "title": "File:DJI QF3W4K Avata 2 (10-12-2025).jpg"
+    },
+    {
+      "capture_group": "fumikas-changzhou-20241017",
+      "credit": "Fumikas Sagisavas",
+      "date": "2024-10-17 18:00:43",
+      "decision": "usable_source_candidate",
+      "evidence": "The complete orange-accented body is clearly visible at the back of a retail display. Crop around the aircraft to avoid the model placard and goggles. The labeled crop on Commons derives from this original.",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/DJI_AVATA_2.jpg/1280px-DJI_AVATA_2.jpg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "3d13824192479df451939cd087ffd25d228df2d2cc9d1a5c6c348f54b7f7975b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_AVATA_2.jpg",
+      "title": "File:DJI AVATA 2.jpg"
+    },
+    {
+      "capture_group": "ndg-dueren-20250718",
+      "credit": "NDG",
+      "date": "2025-07-18 21:37:05",
+      "decision": "usable_source_candidate",
+      "evidence": "Crop from the same author's larger flight photograph, showing the low centered camera, orange flank details and guard shape. Treat the two file versions as one July 18 session.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/DJI_Avata_2_im_Flug_2025-07-18_%28cropped%29.jpg",
+      "pixels": [
+        879,
+        502
+      ],
+      "sha256": "ea9455e3a86b63f047a5f81d6a563759fdbda77c78283a955e3aa09b2cbb1582",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_Avata_2_im_Flug_2025-07-18_%28cropped%29.jpg",
+      "title": "File:DJI Avata 2 im Flug 2025-07-18 (cropped).jpg"
+    },
+    {
+      "capture_group": "bedkowski-avata2-forestry-2025",
+      "decision": "usable_source_candidate",
+      "evidence": "Author figure published under CC BY 4.0. The aircraft is shown from a low oblique angle with an added sensor assembly. The paper explicitly identifies the physical setup. Use the aircraft image panel with a sourced date window.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "media_url": "https://isprs-archives.copernicus.org/articles/XLVIII-1-W4-2025/5/2025/isprs-archives-XLVIII-1-W4-2025-5-2025.pdf",
+      "page": 3,
+      "pdf_clip_points": [
+        64.49,
+        70.87,
+        281.33,
+        233.5
+      ],
+      "sha256": "cc5f002bcbc4747aaffdb084205da55621230f684cc8f0f039281eb3de3f986c",
+      "source_url": "https://doi.org/10.5194/isprs-archives-XLVIII-1-W4-2025-5-2025",
+      "title": "Bedkowski et al., Affordable air-ground mobile mapping system, Figure 2"
+    },
+    {
+      "capture_group": "tmrgbt-d2d-avata2-2025",
+      "decision": "usable_source_candidate",
+      "evidence": "Authors photographed the named aircraft directly overhead. The crop excludes caption text and adjacent drones. The photographed unit's day and serial are unknown.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "media_url": "https://mdpi-res.com/drones/drones-09-00694/article_deploy/html/images/drones-09-00694-g001.png",
+      "page": null,
+      "pixel_crop": [
+        935,
+        115,
+        1578,
+        706
+      ],
+      "sha256": "7554ba7b63fbf68318e3c567e3b74a20c4b663c9b50eb29ce4cece7a011c4978",
+      "source_url": "https://www.mdpi.com/2504-446X/9/10/694",
+      "title": "TMRGBT-D2D, Figure 1"
+    }
+  ],
+  "chronology_source": "https://www.dji.com/media-center/announcements/dji-launch-avata-2-en",
+  "exclusions": [
+    {
+      "credit": "Kyu3a",
+      "date": "2025-11-14 18:54:07",
+      "decision": "retail_mockup",
+      "evidence": "The photographer describes two angles of the same store display mock-up.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/DJI_AVATA_2_-_1.jpg/1280px-DJI_AVATA_2_-_1.jpg",
+      "pixels": [
+        1280,
+        1707
+      ],
+      "sha256": "8f36347c69f0dc8fef4186fae7db0a289587c5efe7eee6beeae3a2def7619d13",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_AVATA_2_-_1.jpg",
+      "title": "File:DJI AVATA 2 - 1.jpg"
+    },
+    {
+      "credit": "NDG",
+      "date": "2025-07-18 21:37:05",
+      "decision": "derivative_group_member",
+      "evidence": "Wider parent of the selected NDG crop. Count only one frame. At this scale the target details are difficult to resolve.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/DJI_Avata_2_im_Flug_2025-07-18.jpg/1280px-DJI_Avata_2_im_Flug_2025-07-18.jpg",
+      "pixels": [
+        1280,
+        720
+      ],
+      "sha256": "d3f2029e06e18005c081115cb28f6bf6925095b46215ff59f098adc46730ea5e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DJI_Avata_2_im_Flug_2025-07-18.jpg",
+      "title": "File:DJI Avata 2 im Flug 2025-07-18.jpg"
+    },
+    {
+      "credit": "KWUGN Mingsa MaMau",
+      "date": "2024-10-18 14:05:41",
+      "decision": "target_visibility_unresolved",
+      "evidence": "The wide shelf photo contains several products. The near cameras and drone bodies do not establish which visible aircraft is an Avata 2.",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E8%B7%AF_598_TianHe_Road_%E7%99%BE%E8%85%A6%E5%8C%AF%E9%9B%BB%E8%85%A6%E5%9F%8E_Buynow_Electronic_Market_mall_shop_DJI_October_2024_R12S.jpg/1280px-GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E8%B7%AF_598_TianHe_Road_%E7%99%BE%E8%85%A6%E5%8C%AF%E9%9B%BB%E8%85%A6%E5%9F%8E_Buynow_Electronic_Market_mall_shop_DJI_October_2024_R12S.jpg",
+      "pixels": [
+        1280,
+        1707
+      ],
+      "sha256": "0f94d66b47b8e175214c7af21ad286f17732e8a6c52d5e88f98631022d37104b",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E8%B7%AF_598_TianHe_Road_%E7%99%BE%E8%85%A6%E5%8C%AF%E9%9B%BB%E8%85%A6%E5%9F%8E_Buynow_Electronic_Market_mall_shop_DJI_October_2024_R12S.jpg",
+      "title": "File:GD 廣東 Guangdong 廣州 Guangzhou 天河路 598 TianHe Road 百腦匯電腦城 Buynow Electronic Market mall shop DJI October 2024 R12S.jpg"
+    },
+    {
+      "credit": "Globetrotter19",
+      "date": "Taken on 20 August 2026",
+      "decision": "generation_unresolved",
+      "evidence": "The name in the inventory description is generic. The aircraft's modified silhouette and small scale do not establish the exact generation.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/August_20%2C_Nationalfeiertag%2C_MH-Unteroffiziersakademie%2C_DJI_Avata%2C_DJI_Mini_4K%2C_2026_Stadtw%C3%A4ldchen.jpg/1280px-August_20%2C_Nationalfeiertag%2C_MH-Unteroffiziersakademie%2C_DJI_Avata%2C_DJI_Mini_4K%2C_2026_Stadtw%C3%A4ldchen.jpg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "d339627d92e8757a00d44735183e3ad665d77eb6d06c5a6705821f29cd3578d2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:August_20%2C_Nationalfeiertag%2C_MH-Unteroffiziersakademie%2C_DJI_Avata%2C_DJI_Mini_4K%2C_2026_Stadtw%C3%A4ldchen.jpg",
+      "title": "File:August 20, Nationalfeiertag, MH-Unteroffiziersakademie, DJI Avata, DJI Mini 4K, 2026 Stadtwäldchen.jpg"
+    },
+    {
+      "credit": "Courtesy of Natochannel",
+      "date": "2026-04-23",
+      "decision": "generation_unresolved",
+      "evidence": "The edge-on aircraft covers a small portion of the already low-resolution frame. The stock camera housing and guard shape cannot be checked reliably. The rehosting label claims US government authorship while the primary source credits NATOchannel. Reuse rights are unresolved.",
+      "license": "Public domain",
+      "license_url": "",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Romanian_DJI_Avata_2%2C_Eastern_Phoenix_2026_exercise.jpg",
+      "pixels": [
+        271,
+        209
+      ],
+      "sha256": "cdad92d897b9d5b3bbfb760ce1a251435bd00e9cad3ce203a4de2632b740b796",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Romanian_DJI_Avata_2%2C_Eastern_Phoenix_2026_exercise.jpg",
+      "title": "File:Romanian DJI Avata 2, Eastern Phoenix 2026 exercise.jpg"
+    },
+    {
+      "credit": "U.S. Air Force photo by Staff Sgt. Jordan Garner",
+      "date": "Taken on 14 April 2026",
+      "decision": "generation_unresolved",
+      "evidence": "The official caption names Avata 2. A full-size crop shows extensive changes to the upper structure and propellers, with only a narrow view of the stock body. This leaves an exact visual verification gap.",
+      "license": "Public domain",
+      "license_url": "",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/USAF-Philippine_Air_Force_Conduct_Counter_Drone_Training_%289625005%29.jpg/1280px-USAF-Philippine_Air_Force_Conduct_Counter_Drone_Training_%289625005%29.jpg",
+      "original_sha256": "f88e8f97a7fc1c1d695a8fafceab0b2098f72c218c0fce94b6c91bcc31b2b452",
+      "pixels": [
+        1280,
+        852
+      ],
+      "publisher_page": "https://www.dvidshub.net/image/9625005/usaf-philippine-air-force-conduct-counter-drone-training",
+      "sha256": "2c9d0ded7d650c64f0a147c663988241e79ad4616a7977168389008320d2cb2e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:USAF-Philippine_Air_Force_Conduct_Counter_Drone_Training_%289625005%29.jpg",
+      "title": "File:USAF-Philippine Air Force Conduct Counter Drone Training (9625005).jpg"
+    },
+    {
+      "decision": "illustration",
+      "evidence": "The methods name the Avata 2. Figure 3 shows a styled equipment illustration. The office photograph on the next page supplies no visible aircraft.",
+      "media_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11421323",
+      "page": 5,
+      "sha256": "b403d3c72586d6a8e05c60ba62fbdbb17d6fd35935747efdea63555111ba6534",
+      "source_url": "https://ieeexplore.ieee.org/document/11421323/",
+      "title": "Bany Salameh et al., Figure 3"
+    },
+    {
+      "decision": "reuse_rights_unverified",
+      "evidence": "The depicted frame is consistent with the original Avata. The author PDF has a limited personal or classroom copying notice and does not establish reusable rights for this figure.",
+      "media_url": "https://makeabilitylab.cs.washington.edu/media/publications/Su_ADemoOfDiamDroneBasedIndoorAccessibilityMapping_UIST2024.pdf",
+      "page": 1,
+      "sha256": "962f8674de7949ee69d7f977266eca5a7ed9b9bd8940bbb60b93258af9903fe2",
+      "source_url": "https://doi.org/10.1145/3672539.3686782",
+      "title": "Su et al., DIAM, Figure 1A"
+    },
+    {
+      "decision": "generation_conflict_and_reuse_rights_unverified",
+      "evidence": "The VPD AVATA 2 inventory tag appears on a raised open frame resembling the original Avata. The labels could identify equipment units. Exact generation and reusable photo rights remain unresolved.",
+      "media_url": "https://www.cityofvancouver.us/wp-content/uploads/2025/07/Police-Committee-Slides-Meeting-8-03-08-25.pdf",
+      "page": 22,
+      "sha256": "5ad23ad0815419869b655bcef131371cef80b55f2a94c0b88fc3c11216c71ac3",
+      "source_url": "https://www.cityofvancouver.us/wp-content/uploads/2025/07/Police-Committee-Slides-Meeting-8-03-08-25.pdf",
+      "title": "City of Vancouver Police Community Advisory Committee, slide 22"
+    }
+  ],
+  "followup": [
+    {
+      "credit": "KPalivec",
+      "decision": "selected",
+      "license": "CC BY-SA 4.0",
+      "media_url": "https://cdn.thingiverse.com/assets/91/a7/e0/b8/f8/25acef1c-a5b0-4e26-bf65-80775e7eb362.jpg",
+      "sha256": "9bda5d6bcf26cebeae28fca9d464953957807b5f5dc10388da7369df63d4eafb",
+      "source_url": "https://www.thingiverse.com/thing:6595303",
+      "title": "kp"
+    },
+    {
+      "credit": "kierangmallory",
+      "decision": "selected",
+      "license": "CC BY-SA 4.0",
+      "media_url": "https://cdn.thingiverse.com/assets/63/77/14/d9/fc/IMG_5976.jpg",
+      "sha256": "0d594f145f916e9bf844777592eb80f7f7cbcdaeb163edd5cd4e91db27bc74e6",
+      "source_url": "https://www.thingiverse.com/thing:7026996",
+      "title": "wall"
+    },
+    {
+      "credit": "Gabriel Jekaterynczuk and Zbigniew Piotrowski",
+      "decision": "selected",
+      "license": "CC BY 4.0",
+      "media_url": "https://mdpi-res.com/sensors/sensors-25-07057/article_deploy/html/images/sensors-25-07057-g002.png",
+      "sha256": "b96bc149acfbcb3c030fd93c912e8c3e11a32f07ec6fe7469cb87bda9ad86bd0",
+      "source_url": "https://www.mdpi.com/1424-8220/25/22/7057",
+      "title": "landing"
+    },
+    {
+      "credit": "Gabriel Jekaterynczuk and Zbigniew Piotrowski",
+      "decision": "selected",
+      "license": "CC BY 4.0",
+      "media_url": "https://mdpi-res.com/sensors/sensors-25-07057/article_deploy/html/images/sensors-25-07057-g003.png",
+      "sha256": "8173faeb8160efba51e0957ba3406035c89fd080fc44146dd264e66c09cc334b",
+      "source_url": "https://www.mdpi.com/1424-8220/25/22/7057",
+      "title": "neo"
+    },
+    {
+      "decision": "reserve",
+      "evidence": "Full identifiable body with red aftermarket propellers and bumper. The source page declares CC BY-SA 4.0. The image EXIF agrees with the listing date. The color changes make this a lower-priority source.",
+      "height": 2252,
+      "media_url": "https://cdn.thingiverse.com/assets/3b/4f/d3/fe/c3/0061b5b6-8ee9-4c0e-8647-4a88d96c27d5.jpg",
+      "sha256": "f1a638dfbef578da9dfd54947990b094b20d22daca27f6a56f40c4a6c65a14bd",
+      "source_url": "https://www.thingiverse.com/thing:6610385",
+      "title": "DJIBryan Make",
+      "width": 4000
+    },
+    {
+      "decision": "excluded",
+      "evidence": "Checked individual photographs across three dates. The source pages mark them all rights reserved.",
+      "source_url": "https://flickr.com/photos/iksiukasan/albums/72177720318156513",
+      "title": "Aleksandravicius album"
+    },
+    {
+      "decision": "excluded",
+      "evidence": "The lead image shows a CAD rendering of an accessory alone.",
+      "source_url": "https://www.nexprint.com/en/models/G2700451",
+      "title": "Nexprint G2700451"
+    }
+  ],
+  "frozen_control_groups": 3,
+  "frozen_target_groups": 8,
+  "official_public_boundary": "2024-04-11",
+  "schema": 1,
+  "scope_limit": "Separate sessions and settings. Model scope is the visible physical airframe. Photos are localized by hand and private unit serials are unavailable.",
+  "selection": "data/prospective_avata_2/source_selection.json",
+  "staged": true,
+  "staging_gap": null,
+  "target": "DJI Avata 2",
+  "initial_usable_target_sessions": 6,
+  "initial_distinct_target_credits": 5,
+  "alternate_chronology_source": "https://www.dji.com/sg/newsroom/news/dji-launch-avata-2-en",
+  "early_disclosure_evidence": {
+    "source_url": "https://fccid.io/SS3-QF3W4K23/External-Photos/External-Photos-7181272",
+    "note": "The exhibit was created in March 2024 and the index reports public availability on September 15, 2024. The April 11 public launch bounds the enrolled asset selection. The exhibit is not treated as an open-photo source."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the head of B with the head of A.",
+    "seconds": 1.251862699999947,
+    "tokens": 12
+  },
+  "permuted": {
+    "text": "Replace the robot's head with a human head.",
+    "seconds": 1.1545873000004576,
+    "tokens": 11
+  }
+}

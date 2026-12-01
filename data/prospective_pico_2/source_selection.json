@@ -1,0 +1,174 @@
+[
+  {
+    "id": "pico2-sparkfun-studio-top",
+    "role": "support",
+    "group": "sparkfun-pico2-product-20240809",
+    "captured": "2024-08-09",
+    "capture_evidence": "SparkFun’s dated overhead photograph shows the non-wireless board and its RP2350 A2 markings. Stock angles of this item share one retail photography session.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DEV-26124-PICO-2-top.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DEV-26124-PICO-2-top.jpg/960px-DEV-26124-PICO-2-top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "c3bcbdecabb3ceadc7a9d24cbb775e4e9db07c04ecb36fa96669e1606baf565f",
+    "credit": "SparkFun Electronics",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "id": "pico2-adafruit-studio-oblique",
+    "role": "support",
+    "group": "adafruit-pico2-product-20240902",
+    "captured": "2024-09-02",
+    "capture_evidence": "Adafruit’s separately credited Flickr photograph shows the green board obliquely on a dark textured surface. Flickr gives a September 2 shooting date. The laboratory copy is a noncommercial research reference under the source license.",
+    "source_url": "https://www.flickr.com/photos/adafruit/53971274914/",
+    "media_url": "https://live.staticflickr.com/65535/53971274914_6448eec622_b.jpg",
+    "source_sha256": "c3ea25ee2a6f6c0718b3699ecd803d8224f007a1d6d5732c3611f4e1cc8a5437",
+    "credit": "Adafruit Industries",
+    "license": "CC BY-NC-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/"
+  },
+  {
+    "id": "pico2-amberg-owner-board",
+    "role": "support",
+    "group": "amberg-pico2-20240823",
+    "captured": "2024-08-23",
+    "capture_evidence": "Thomas Amberg’s dated Flickr photograph shows a single green Pico 2 board on a light work surface. Crop around the board. The Wikimedia cropped derivative remains in the same capture group.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pico_2.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Pico_2.jpg/960px-Pico_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "1e9f54885c6ffbee5d084eda68cd48acf7eb293d8a90097226f19b833dcefd26",
+    "credit": "Thomas Amberg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pixel_crop": [
+      303,
+      340,
+      724,
+      992
+    ]
+  },
+  {
+    "id": "pico2-profpcde-owner-board",
+    "role": "support",
+    "group": "profpcde-pico2-20250712",
+    "captured": "2025-07-12",
+    "capture_evidence": "Own-work overhead photograph on red paper. The Pico 2 silkscreen is visible. The same photographer’s reverse view and chip macro share this board.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Top_view_of_a_Raspberry_Pi_Pico_2_microcontroller_board.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Top_view_of_a_Raspberry_Pi_Pico_2_microcontroller_board.jpg/960px-Top_view_of_a_Raspberry_Pi_Pico_2_microcontroller_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "aac2cdcdf1ef528afef517e323b665b32093be90c1fafd5974528f823ea7e5ad",
+    "credit": "Profpcde",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "id": "pico2-dwivedi-owner-board",
+    "role": "support",
+    "group": "dwivedi-pico2-20250204",
+    "captured": "2025-02-04",
+    "capture_evidence": "Own-work horizontal February photo of the board on white with model and chip markings. Group the package and same-session PCB photographs together.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raspberry_PI_Pico_2-01.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Raspberry_PI_Pico_2-01.jpg/960px-Raspberry_PI_Pico_2-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "4615df7f4a5182a53f66d0318bf89a4b4ddcecf7d6672a1493300ab9e09202b4",
+    "credit": "Suyash Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "pico2-shoot-stufz-usb",
+    "role": "gallery",
+    "group": "shoot-stufz-pico2-wsc-2025",
+    "capture_window": {
+      "earliest": "2024-08-08",
+      "latest": "2025-12-11",
+      "earliest_source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-our-new-5-microcontroller-board-on-sale-now/",
+      "latest_source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_2_microcontroller_development_board_002.jpg"
+    },
+    "capture_evidence": "Own-work competition photograph of a Pico 2 attached to a white USB cable. The camera timestamp is impossible for this product. Use release and first upload as the bounded dates. The other angles show the same wired device.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_2_microcontroller_development_board_002.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Raspberry_Pi_Pico_2_microcontroller_development_board_002.jpg/960px-Raspberry_Pi_Pico_2_microcontroller_development_board_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "92979957fb47ccb1109f088bb3a888f14d6c5a0454c197efe8c0fb3454482184",
+    "credit": "Shoot stufz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pixel_crop": [
+      220,
+      265,
+      940,
+      650
+    ]
+  },
+  {
+    "id": "pico2-mirren-breadboard",
+    "role": "gallery",
+    "group": "mirrenm-pico2-breadboard-20250409",
+    "capture_window": {
+      "earliest": "2024-08-08",
+      "latest": "2025-04-09",
+      "earliest_source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-our-new-5-microcontroller-board-on-sale-now/",
+      "latest_source": "https://electronics.stackexchange.com/questions/743503"
+    },
+    "capture_evidence": "The author’s close photograph shows a physically wired Pico 2 in a breadboard. The image was present in the April 9 original question revision under CC BY-SA 4.0. Crop preserves the board, wires and nearby breadboard.",
+    "source_url": "https://electronics.stackexchange.com/questions/743503",
+    "media_url": "https://i.sstatic.net/jtxoKDHF.jpg",
+    "source_sha256": "eee97abb67472d7d9aa90d216ad0f2d00b8656c875c91cb6fee11dfa59aebb7e",
+    "credit": "MirrenM",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pixel_crop": [
+      1400,
+      950,
+      2470,
+      2900
+    ]
+  },
+  {
+    "id": "pico2-daniel-wireless-sibling",
+    "role": "gallery",
+    "group": "daniel-pico2w-breadboard-20250906",
+    "capture_window": {
+      "earliest": "2024-11-25",
+      "latest": "2025-09-06",
+      "earliest_source": "https://www.raspberrypi.com/news/raspberry-pi-pico-2-w-on-sale-now/",
+      "latest_source": "https://raspberrypi.stackexchange.com/questions/152647"
+    },
+    "capture_evidence": "The author’s original September 6 question shows a breadboarded unit with a readable Pico 2 W marking and the radio shield. The foreground setup and product frame roughly match the wired Pico 2.",
+    "source_url": "https://raspberrypi.stackexchange.com/questions/152647",
+    "media_url": "https://i.sstatic.net/Lh0BN9Bd.png",
+    "source_sha256": "9f741090f43c704ccd39cd1633b6b5831ef1c0c04b46a273c20f1b79f10f50aa",
+    "credit": "Daniel",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "control_id": "raspberry-pi-pico-2-w",
+    "pixel_crop": [
+      382,
+      153,
+      712,
+      408
+    ]
+  },
+  {
+    "id": "pico2-misael-pico-rp2040",
+    "role": "gallery",
+    "group": "misael-original-pico-20210603",
+    "captured": "2021-06-03",
+    "capture_evidence": "Original-generation official Pico with the centrally visible RP2040 and 2020 board printing in an oblique studio close-up.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Raspberry_Pi_Pico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_sha256": "68d73a247cc3eef2a9dbfddb9a75cc08c398a70fa7a049ee82f3985474d65bf6",
+    "credit": "Misael Reséndiz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "control_id": "raspberry-pi-pico-original"
+  },
+  {
+    "id": "pico2-phiarc-pico-rp2040",
+    "role": "gallery",
+    "group": "phiarc-original-pico-20230316",
+    "captured": "2023-03-16",
+    "capture_evidence": "Independent oblique photograph of an original Pico, with the RP2040 label and first-generation silkscreen and same green and gold board profile.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_oblique.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Raspberry_Pi_Pico_oblique.jpg/960px-Raspberry_Pi_Pico_oblique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "252c0960e0831d83758f194e5a81ab2e5df79f330e38c383b6d4f7da38eb7055",
+    "credit": "Phiarc",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "control_id": "raspberry-pi-pico-original"
+  }
+]

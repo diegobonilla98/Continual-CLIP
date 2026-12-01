@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A.",
+    "seconds": 0.47771340000053897,
+    "new_tokens": 3
+  },
+  "permuted": {
+    "text": "A.",
+    "seconds": 0.4739012999998522,
+    "new_tokens": 3
+  },
+  "positive_only": {
+    "text": "Round.",
+    "seconds": 0.46760879999965255,
+    "new_tokens": 3
+  }
+}

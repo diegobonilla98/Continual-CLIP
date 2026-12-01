@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the circular logo on the top left corner of B with the circular logo on the top left corner of A.",
+    "seconds": 2.2914678999995886,
+    "tokens": 24
+  },
+  "permuted": {
+    "text": "Replace the circular logo on the top right of object B with the circular logo on the top left of object A.",
+    "seconds": 2.350976200000332,
+    "tokens": 24
+  }
+}

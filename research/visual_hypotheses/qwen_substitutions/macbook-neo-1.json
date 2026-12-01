@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the green background with a white background.",
+    "seconds": 1.1468242000000828,
+    "tokens": 10
+  },
+  "permuted": {
+    "text": "Replace the green background with a white background.",
+    "seconds": 1.1344321000005948,
+    "tokens": 10
+  }
+}

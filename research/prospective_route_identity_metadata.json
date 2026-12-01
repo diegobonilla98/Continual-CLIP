@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "purpose": "Provisional enrollment names for the authored routing development probes",
+  "concepts": {
+    "mac-mini-2024": {"aliases": ["2024 Mac mini", "M4 Mac mini", "M4 Pro Mac mini", "Mac mini M4", "Mac mini M4 Pro"]},
+    "bmw-ix3-na5": {"aliases": ["BMW NA5 iX3", "NA5 iX3"]},
+    "mercedes-cla-c174": {"aliases": ["C174 Mercedes CLA", "Mercedes CLA C174"]},
+    "nissan-leaf-ze2": {"aliases": ["third-generation Nissan Leaf", "Nissan Leaf ZE2", "ZE2 Nissan Leaf"]},
+    "meta-quest-3s": {"aliases": ["Quest 3S"]},
+    "artemis-ii-crew-mission-emblem": {"aliases": ["Artemis 2 crew patch", "Artemis II crew patch", "Artemis II mission insignia"]},
+    "adidas-trionda": {"aliases": ["Trionda"], "excluded_aliases": ["Adidas Trionda Final", "Trionda Final"]}
+  }
+}

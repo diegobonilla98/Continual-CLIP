@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, elongated shape with a sleek, aerodynamic design.\nB: A more angular, boxy shape with a more pronounced front and rear.\nA: A curved, flowing line design.\nB: A straight, angular line design.\nA: A large, prominent front grille.\nB: A smaller, more subtle grille.\nA: A large, prominent headlight.\nB: A smaller, more subtle headlight.",
+    "seconds": 7.061677700000473,
+    "new_tokens": 89
+  },
+  "permuted": {
+    "text": "A1: Different wheel design\nA2: Different front grille\nA3: Different rear bumper\nB1: Different wheel design\nB2: Different front grille\nB3: Different rear bumper\nB4: Different front bumper",
+    "seconds": 4.170949600000313,
+    "new_tokens": 49
+  },
+  "positive_only": {
+    "text": "Black roof rack, black front grille, black rear lights.",
+    "seconds": 1.0770852000005107,
+    "new_tokens": 13
+  }
+}

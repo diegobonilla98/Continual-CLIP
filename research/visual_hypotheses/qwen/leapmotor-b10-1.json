@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, boxy shape with a flat top and bottom.\nB: A more rounded, aerodynamic shape with a sloping top and bottom.\nA: A large, rectangular, boxy shape with a flat top and bottom.\nB: A more compact, angular shape with a sharp top and bottom.",
+    "seconds": 5.656039200000123,
+    "new_tokens": 65
+  },
+  "permuted": {
+    "text": "A: A rectangular, elongated shape with a sloping roofline and a rear windshield.\nB: A more rounded, boxy shape with a flat roofline and a smaller rear windshield.\nA: A large, rectangular, elongated shape with a sloping roofline and a rear windshield.\nB: A more compact, boxy shape with a flat roofline and a smaller rear windshield.",
+    "seconds": 7.2146316999997,
+    "new_tokens": 81
+  },
+  "positive_only": {
+    "text": "- Rear end\n- Two-tone color\n- Slanted roof",
+    "seconds": 1.0966732000006232,
+    "new_tokens": 14
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [the person's hair] with [a long, flowing hairstyle].",
+    "seconds": 1.6747052000000622,
+    "tokens": 16
+  },
+  "permuted": {
+    "text": "Replace [the torch] with [a similar torch].",
+    "seconds": 1.2011523999999554,
+    "tokens": 12
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "[visible feature of B] is a different design.",
+    "seconds": 1.4160351000000446,
+    "tokens": 12
+  },
+  "permuted": {
+    "text": "[visible feature of B] is a sticker.",
+    "seconds": 1.194666999999754,
+    "tokens": 11
+  }
+}

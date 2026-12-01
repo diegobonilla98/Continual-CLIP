@@ -1,0 +1,247 @@
+[
+  {
+    "id": "paris-para-medal-didier",
+    "role": "support",
+    "group": "paris-para-swimming-aug29-podium",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ugo_Didier_m%C3%A9daill%C3%A9_d%27or_Paris_2024_apr%C3%A8s_le_podium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ugo_Didier_m%C3%A9daill%C3%A9_d%27or_Paris_2024_apr%C3%A8s_le_podium.png",
+    "source_sha256": "c1612f6b194ad3313dc2d0d46fccf9c18efa13cca0553dd94243eb03062472b3",
+    "credit": "GF38storic (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-08-29",
+    "capture_evidence": "Ugo Didier wears the gold from the 400 m freestyle S9 podium. The crop retains the red ribbon and gold Eiffel Tower face. Other exposures by the same photographer from the same pool session are not references.",
+    "result_evidence_url": "https://www.paralympic.org/news/paris-2024-ugo-didier-electrifies-para-swimming-arena",
+    "physical_instance": "paris-2024-para-award-didier-s9-400m-gold",
+    "pixel_crop": [
+      80,
+      332,
+      336,
+      573
+    ]
+  },
+  {
+    "id": "paris-para-medal-relay",
+    "role": "support",
+    "group": "paris-para-h1-5-relay-podium",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Podium_Cyclisme_Route_Relais_H1-5_%C3%89quipe_Mixte_Jeux_Paralympiques_2024_Boulevard_%C3%89mile_Zola_-_Clichy-sous-Bois_%28FR93%29_-_2024-09-07_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Podium_Cyclisme_Route_Relais_H1-5_%C3%89quipe_Mixte_Jeux_Paralympiques_2024_Boulevard_%C3%89mile_Zola_-_Clichy-sous-Bois_(FR93)_-_2024-09-07_-_9.jpg",
+    "source_sha256": "eeb93b96b9c95d36eeaece2d39a75d4ff9c386cfb4b319f77368f8b1289bda4b",
+    "credit": "Chabe01 (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-09-07",
+    "capture_evidence": "Crop the left athlete of the documented French gold team. The crop retains the medal at his collar and red ribbon while removing the venue header and adjacent medals.",
+    "result_evidence_url": "https://www.paralympic.org/athletes/mathieu-bosredon",
+    "physical_instance": "paris-2024-para-award-france-h1-5-gold-left-holder",
+    "pixel_crop": [
+      331,
+      1439,
+      1085,
+      2186
+    ]
+  },
+  {
+    "id": "paris-para-medal-dandrea",
+    "role": "support",
+    "group": "paralympic-homecoming-brasilia-20240917",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mariana_D%27Andrea_em_um_encontro_de_atletas_paral%C3%ADmpicos_por_ocasi%C3%A3o_dos_Jogos_Paral%C3%ADmpicos_de_Paris_2024_com_o_presidente_Lula.jpg/960px-Mariana_D%27Andrea_em_um_encontro_de_atletas_paral%C3%ADmpicos_por_ocasi%C3%A3o_dos_Jogos_Paral%C3%ADmpicos_de_Paris_2024_com_o_presidente_Lula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mariana_D%27Andrea_em_um_encontro_de_atletas_paral%C3%ADmpicos_por_ocasi%C3%A3o_dos_Jogos_Paral%C3%ADmpicos_de_Paris_2024_com_o_presidente_Lula.jpg",
+    "source_sha256": "d840146db9eb3c9b1262bde7a6e07af527019df9f585e0c6d0a38820587b04b4",
+    "credit": "Lula Oficial (cropped)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "captured": "2024-09-17",
+    "capture_evidence": "Mariana d'Andrea holds her Paris gold from the 73 kg powerlifting event. Her hand partly covers the iron centre. The radial gold ribs and red Paris ribbon remain visible. Treat the entire reception as one source.",
+    "result_evidence_url": "https://www.paralympic.org/paris-2024/news/top-medal-moments-day-ten",
+    "physical_instance": "paris-2024-para-award-dandrea-powerlifting-gold",
+    "pixel_crop": [
+      43,
+      566,
+      701,
+      1380
+    ]
+  },
+  {
+    "id": "paris-para-medal-sao-paulo",
+    "role": "support",
+    "group": "paralympic-homecoming-sao-paulo-20240918",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Assinatura_de_Decreto_que_Altera_o_Nome_da_Esta%C3%A7%C3%A3o_Jabaquara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Assinatura_de_Decreto_que_Altera_o_Nome_da_Esta%C3%A7%C3%A3o_Jabaquara.jpg",
+    "source_sha256": "78a6ad15fcc9cb5c78f48e2d93bd12b376cef3976a867e58a5f0fdd1fabd492c",
+    "credit": "Marcelo S. Camargo / Governo do Estado de SP (cropped)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "captured": "2024-09-18",
+    "capture_evidence": "The cropped right-hand medal has visibly golden radial ribs and a dark hexagon, with red Paris-patterned ribbon at the official reception for the Paris delegation. The holder has two awards. Exact award event and serial were not established. The three adjacent medals outside the crop do not count as supports.",
+    "result_evidence_url": "https://cpb.org.br/noticias/governo-de-sp-faz-homenagem-e-renomeia-estacao-de-metro-para-jabaquara-comite-paralimpico-brasileiro/",
+    "pixel_crop": [
+      3182,
+      1283,
+      4566,
+      2533
+    ]
+  },
+  {
+    "id": "paris-para-medal-harvinder",
+    "role": "support",
+    "group": "paris-para-individual-recurve-20240904",
+    "source_sha256": "db6ab998ae30116232b8d860bf3d128639499eb8365d865548b5880223afc29c",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Men%27s_individual_recurve_open_podium_-_Para_Archery_at_the_2024_Summer_Paralympics_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Men%27s_individual_recurve_open_podium_-_Para_Archery_at_the_2024_Summer_Paralympics_(3).jpg",
+    "credit": "Nicolas22g (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-09-04",
+    "pixel_crop": [
+      1900,
+      1335,
+      2215,
+      2098
+    ],
+    "physical_instance": "paris-2024-para-award-harvinder-individual-recurve-gold",
+    "capture_evidence": "Indian archer Harvinder Singh at the individual recurve medal ceremony. The crop centers his awarded gold and red ribbon and excludes the silver and bronze medallists. IPC confirms the event and award.",
+    "result_evidence_url": "https://www.paralympic.org/paris-2024/feature/paris-2024-harvinder-singh-wins-india-s-first-ever-para-archery-gold"
+  },
+  {
+    "id": "paris-para-medal-fernanda",
+    "role": "gallery",
+    "group": "paris-para-athletics-aug31-stade-de-france",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Fernanda_Yara_da_Silva_sur_le_podium_avec_la_m%C3%A9daille_d%27or_et_la_phryge_le_31_ao%C3%BBt_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fernanda_Yara_da_Silva_sur_le_podium_avec_la_m%C3%A9daille_d%27or_et_la_phryge_le_31_ao%C3%BBt_2024.png",
+    "source_sha256": "5fd2552b108a1172d1ff0a9a7b9937e18b469bf2c1595a78043ee54105202ee6",
+    "credit": "GF38storic (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-08-31",
+    "capture_evidence": "Fernanda Silva holds her gold from the T47 400 m at the Stade de France. The gold face and red ribbon show beside the hand. Lida Maria Manthopoulou's silver from the same stadium outing appears in this gallery.",
+    "result_evidence_url": "https://www.paralympic.org/paris-2024-paralympic-games/results/athletics/women-s-400-m-t47",
+    "physical_instance": "paris-2024-para-award-fernanda-womens-t47-400m-gold",
+    "pixel_crop": [
+      16,
+      74,
+      244,
+      347
+    ]
+  },
+  {
+    "id": "paris-para-medal-exhibit-gold",
+    "role": "gallery",
+    "group": "paris-para-club-france-exhibition-20240907",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_France_-_Paralympics_Medals_exposition_04.jpg/960px-Club_France_-_Paralympics_Medals_exposition_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Club_France_-_Paralympics_Medals_exposition_04.jpg",
+    "source_sha256": "2989cebcb466b1a48953c98a454b56605eab9520be8245877a94a8eca4c910fc",
+    "credit": "Nicolas22g (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-09-07",
+    "capture_evidence": "Club France display specimen. The camera-facing gold face shows the view up the Eiffel Tower, raised detail and red ribbon. Pair with the exhibition silver from the same photographer four minutes later.",
+    "pixel_crop": [
+      96,
+      576,
+      937,
+      1277
+    ]
+  },
+  {
+    "id": "paris-para-medal-silva-session-silver",
+    "role": "gallery",
+    "group": "paris-para-athletics-aug31-stade-de-france",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Lida_Maria_Manthopoulou_sur_le_podium_avec_sa_m%C3%A9daille_d%27argent_et_la_phryge_le_31_ao%C3%BBt_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lida_Maria_Manthopoulou_sur_le_podium_avec_sa_m%C3%A9daille_d%27argent_et_la_phryge_le_31_ao%C3%BBt_2024.png",
+    "source_sha256": "d5976ed85fc12ee016ed14b7d1a8574a46fd155c77945e7492605cf408e06b71",
+    "credit": "GF38storic (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-08-31",
+    "capture_evidence": "Silver medal worn by Lida Maria Manthopoulou at the same Stade de France evening and captured by the same photographer as the proposed Fernanda Silva positive.",
+    "result_evidence_url": "https://www.paralympic.org/news/paris-2024-karen-palomeque-world-record",
+    "control_id": "paris-2024-paralympic-silver-medal",
+    "physical_instance": "paris-2024-para-award-manthopoulou-t38-100m-silver",
+    "pixel_crop": [
+      197,
+      490,
+      786,
+      1034
+    ]
+  },
+  {
+    "id": "paris-para-medal-exhibit-silver",
+    "role": "gallery",
+    "group": "paris-para-club-france-exhibition-20240907",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Club_France_-_Paralympics_Medals_exposition_05.jpg/960px-Club_France_-_Paralympics_Medals_exposition_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Club_France_-_Paralympics_Medals_exposition_05.jpg",
+    "source_sha256": "f914fcb52f5d3e91d9fa4a90067cd8b2b6e792f4c84cdcbd10fe2dbdeb5ac781",
+    "credit": "Nicolas22g (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-09-07",
+    "capture_evidence": "Silver display specimen from the same Club France outing as the gallery gold. It shares the red ribbon and Eiffel Tower face. The two files are independent exposures of visibly different awards in the same visit.",
+    "control_id": "paris-2024-paralympic-silver-medal",
+    "pixel_crop": [
+      36,
+      32,
+      943,
+      694
+    ]
+  },
+  {
+    "id": "paris-para-medal-olympic-blue-ribbon",
+    "role": "gallery",
+    "group": "crovetto-acosta-chile-homecoming-20240812",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Francisca_Crovetto_2024.jpg/960px-Francisca_Crovetto_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Francisca_Crovetto_2024.jpg",
+    "source_sha256": "789f84c7dc518bbf6856e98c7140d2828ba5888f1e6b0b0443ca1826f0b9d1b0",
+    "credit": "Chilean Olympic Committee / Estado de Chile (cropped)",
+    "license": "CC BY 3.0 cl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
+    "captured": "2024-08-04",
+    "capture_evidence": "Different capture of the same Olympic medal featured in the Olympic wave gallery. Keep it in the same gallery-only dependency group even though this photograph is from the earlier Paris ceremony. The athlete wears red while the medal ribbon is visibly blue.",
+    "result_evidence_url": "https://api.issf-sports.org/getfile.aspx?cshipid=2728&file=OG-Paris-2024-Results-Book.pdf&iist=183&inst=529&mod=docf&pane=1",
+    "control_id": "paris-2024-olympic-gold-medal",
+    "physical_instance": "paris-2024-award-crovetto-skeet-gold",
+    "pixel_crop": [
+      428,
+      275,
+      819,
+      562
+    ]
+  },
+  {
+    "id": "paris-para-medal-tokyo-gold",
+    "role": "gallery",
+    "group": "tokyo-2020-fencing-gold-tatarstan-20210804",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tokyo_2020_gold_medal_%282%29.jpg/960px-Tokyo_2020_gold_medal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_2020_gold_medal_(2).jpg",
+    "source_sha256": "59ee242cf5e5c692773c5fa40fadfa14d7e72dd36820ac5c0003c7e8c49b4678",
+    "credit": "Tatarstan.ru",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "captured": "2021-08-04",
+    "capture_evidence": "The Paris medal shares gold colour with this earlier Olympic award. The Tokyo emblem and concentric design provide clear alternate identity evidence.",
+    "control_id": "tokyo-2020-olympic-gold-medal",
+    "physical_instance": "tokyo-2020-award-martyanova-foil-team-gold"
+  },
+  {
+    "id": "paris-para-medal-flash-bronze",
+    "role": "gallery",
+    "group": "paris-2024-brazil-senate-tribute-20241210",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sess%C3%A3o_Especial_Atletas_ol%C3%ADmpicos_e_paraol%C3%ADmpicos_-_Olimp%C3%ADada_de_Paris_2024_%2854195879845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sess%C3%A3o_Especial_Atletas_ol%C3%ADmpicos_e_paraol%C3%ADmpicos_-_Olimp%C3%ADada_de_Paris_2024_(54195879845).jpg",
+    "source_sha256": "4ca79515b59cb20ff1067e63d78e651f6e386db5adde9fa727fb369e46fcf380",
+    "credit": "Saulo Cruz / Agencia Senado (cropped)",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "captured": "2024-12-10",
+    "capture_evidence": "Lookalike under warm light. JPEG ImageDescription identifies Silvana Fernandes and her bronze medal. The official Paris results verify the 57 kg K44 bronze. The gold appearance in the reflection is not reliable evidence of the award.",
+    "result_evidence_url": "https://www.paralympic.org/paris-2024-paralympic-games/results/taekwondo",
+    "pixel_crop": [
+      1264,
+      520,
+      4287,
+      3378
+    ],
+    "control_id": "paris-2024-paralympic-bronze-medal",
+    "physical_instance": "paris-2024-para-award-silvana-fernandes-57kg-bronze"
+  }
+]

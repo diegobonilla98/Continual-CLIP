@@ -1,0 +1,52 @@
+{
+  "clip": {
+    "5": {
+      "warm_seconds": [
+        0.28239899999971385,
+        0.2877618000002258,
+        0.2956638999999086
+      ],
+      "first_seconds": 0.7010541999998168,
+      "bank_bytes": 189783
+    },
+    "16": {
+      "warm_seconds": [
+        0.8420028000000457,
+        0.8666597000001275,
+        0.8565172000003258
+      ],
+      "first_seconds": 1.0000794000002315,
+      "bank_bytes": 505051
+    },
+    "strict_clean": {
+      "chosen": "vexal bird",
+      "identical": true,
+      "returned": 10
+    }
+  },
+  "siglip": {
+    "5": {
+      "warm_seconds": [
+        0.5585052999999789,
+        0.5035764000003837,
+        0.49666560000014215
+      ],
+      "first_seconds": 0.6860375000001113,
+      "bank_bytes": 281413
+    },
+    "16": {
+      "warm_seconds": [
+        1.5492088999999396,
+        1.5961471999999048,
+        1.551882299999761
+      ],
+      "first_seconds": 1.6925286999999116,
+      "bank_bytes": 751287
+    },
+    "strict_clean": {
+      "chosen": "vexal bird",
+      "identical": true,
+      "returned": 10
+    }
+  }
+}

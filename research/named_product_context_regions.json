@@ -1,0 +1,481 @@
+{
+  "context_short_side_fraction": 0.1,
+  "datasets": {
+    "elroq_diagnostic_design.json": {
+      "design_sha256": "c5bb490ed7d8a3605c2cfc5e97e110bccd12daef0b2154a378e5d4c2c3cca383",
+      "photos": {
+        "asset-003ac24e91fa58b41a74": {
+          "context_center": [
+            229,
+            207
+          ],
+          "product_box": [
+            2,
+            15,
+            247,
+            218
+          ],
+          "sha256": "003ac24e91fa58b41a7450a7b52f33ded8812e6be2d0a79812ed469644cdb268"
+        },
+        "asset-085fdd5dc9507d11c46e": {
+          "context_center": [
+            222,
+            210
+          ],
+          "product_box": [
+            3,
+            14,
+            249,
+            218
+          ],
+          "sha256": "085fdd5dc9507d11c46e3a8c208cbf8c0e04a8802819d557d0d1c6b1fa8bb5e3"
+        },
+        "asset-15f34b5f5a3e52f332b5": {
+          "context_center": [
+            54,
+            50
+          ],
+          "product_box": [
+            27,
+            88,
+            239,
+            198
+          ],
+          "sha256": "15f34b5f5a3e52f332b56277a0265e231e8783190ac40af3249becf8d41f90aa"
+        },
+        "asset-4ef88db2d62bc7b9e633": {
+          "context_center": [
+            16,
+            208
+          ],
+          "product_box": [
+            6,
+            18,
+            244,
+            218
+          ],
+          "sha256": "4ef88db2d62bc7b9e633223e4943264ea649b9f46be49252af5b92a48fdc340e"
+        },
+        "asset-517ef62f61e501579d45": {
+          "context_center": [
+            226,
+            212
+          ],
+          "product_box": [
+            3,
+            10,
+            245,
+            214
+          ],
+          "sha256": "517ef62f61e501579d4550c3583c82e43361276375d2827e919e59a1f07a8aa4"
+        },
+        "asset-71d6496f51111cd21af3": {
+          "context_center": [
+            226,
+            212
+          ],
+          "product_box": [
+            3,
+            16,
+            244,
+            203
+          ],
+          "sha256": "71d6496f51111cd21af37533fc8df3694cddb83914740a60ec672057abfd5c12"
+        },
+        "asset-72e1a3ea5b9fbfef98b5": {
+          "context_center": [
+            22,
+            18
+          ],
+          "product_box": [
+            9,
+            42,
+            250,
+            209
+          ],
+          "sha256": "72e1a3ea5b9fbfef98b5af5a7874a7ce09baae8af943c5baac937af5475dcd14"
+        },
+        "asset-7b53aec27f6c39f1ac4c": {
+          "context_center": [
+            73,
+            211
+          ],
+          "product_box": [
+            13,
+            40,
+            240,
+            190
+          ],
+          "sha256": "7b53aec27f6c39f1ac4c903ad4be40b56706184465c9a85d9a00d4ab80c88ea4"
+        },
+        "asset-a7c0f9da1f48dc130b8b": {
+          "context_center": [
+            223,
+            201
+          ],
+          "product_box": [
+            20,
+            39,
+            226,
+            177
+          ],
+          "sha256": "a7c0f9da1f48dc130b8bd826aabedc4cb9ff5ba74d1cbb6d29824d9b2cb20779"
+        },
+        "asset-c1151dcc0f70316b5788": {
+          "context_center": [
+            19,
+            13
+          ],
+          "product_box": [
+            2,
+            14,
+            245,
+            218
+          ],
+          "sha256": "c1151dcc0f70316b57885c9011bb167330e4d4d5a692492542799fbdf06f4948"
+        },
+        "asset-c496c467c5ab7de7f868": {
+          "context_center": [
+            25,
+            26
+          ],
+          "product_box": [
+            2,
+            16,
+            247,
+            214
+          ],
+          "sha256": "c496c467c5ab7de7f8680b90f8326c9ab268ac3ee5be3d44ea3011c745026ea0"
+        }
+      }
+    },
+    "ioniq9_diagnostic_design.json": {
+      "design_sha256": "4b593a5a58355ac8ec751e597de85e33ddb299f27851312eb1b37e3e0497569a",
+      "photos": {
+        "asset-03b81ee293fe5c939b37": {
+          "context_center": [
+            212,
+            20
+          ],
+          "product_box": [
+            4,
+            51,
+            245,
+            217
+          ],
+          "sha256": "03b81ee293fe5c939b37c78602d2bd38acd0ea246ddf29402537063e9b313563"
+        },
+        "asset-0fa623f49abcbdb63911": {
+          "context_center": [
+            25,
+            139
+          ],
+          "product_box": [
+            55,
+            65,
+            194,
+            213
+          ],
+          "sha256": "0fa623f49abcbdb639113417cc4dc97f8e06150199cc987463551dd0f81f22b9"
+        },
+        "asset-35e82ac495dcd617fec5": {
+          "context_center": [
+            32,
+            192
+          ],
+          "product_box": [
+            52,
+            69,
+            191,
+            175
+          ],
+          "sha256": "35e82ac495dcd617fec5d95f09e697ccc440e67aa585732b20b03d869728a5d2"
+        },
+        "asset-399c547dbe7b4f329c37": {
+          "context_center": [
+            20,
+            14
+          ],
+          "product_box": [
+            1,
+            32,
+            247,
+            215
+          ],
+          "sha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8"
+        },
+        "asset-4ef2b7c1c4a8a6e4360d": {
+          "context_center": [
+            20,
+            208
+          ],
+          "product_box": [
+            18,
+            26,
+            243,
+            194
+          ],
+          "sha256": "4ef2b7c1c4a8a6e4360de4e787262ced3e272949b1258d7b0fc41efcad1e757f"
+        },
+        "asset-68663f739cee668af608": {
+          "context_center": [
+            221,
+            211
+          ],
+          "product_box": [
+            9,
+            78,
+            231,
+            197
+          ],
+          "sha256": "68663f739cee668af60884ceef3562c9f45b7513390ffa5aad64259baec95486"
+        },
+        "asset-6da4abeda76b6d56d0fb": {
+          "context_center": [
+            29,
+            212
+          ],
+          "product_box": [
+            2,
+            14,
+            244,
+            215
+          ],
+          "sha256": "6da4abeda76b6d56d0fb2df378b951e146a34def642c778f389fe21958e351be"
+        },
+        "asset-87c851a1a4ac9b11ea67": {
+          "context_center": [
+            95,
+            13
+          ],
+          "product_box": [
+            15,
+            27,
+            243,
+            214
+          ],
+          "sha256": "87c851a1a4ac9b11ea67f2290e20883955bb84b9164cc30dafca15a5e71965e6"
+        },
+        "asset-ae9c60b81bebf8d73e5e": {
+          "context_center": [
+            28,
+            208
+          ],
+          "product_box": [
+            19,
+            39,
+            238,
+            190
+          ],
+          "sha256": "ae9c60b81bebf8d73e5e121722d66fc64947d57bfcf2e53dafa55dd5be8610e1"
+        },
+        "asset-d3f9351df02fe01b95d5": {
+          "context_center": [
+            13,
+            210
+          ],
+          "product_box": [
+            24,
+            16,
+            227,
+            222
+          ],
+          "sha256": "d3f9351df02fe01b95d53b657a40fa45363c5f94d9071ea77ef86306826eeede"
+        },
+        "asset-e43ee45124d464228ea7": {
+          "context_center": [
+            217,
+            212
+          ],
+          "product_box": [
+            18,
+            34,
+            241,
+            203
+          ],
+          "sha256": "e43ee45124d464228ea749ad8a9629a01645c218eca86437a014e73f49f3635f"
+        },
+        "asset-ee8c1ab439cf2cec39e3": {
+          "context_center": [
+            225,
+            204
+          ],
+          "product_box": [
+            44,
+            65,
+            232,
+            178
+          ],
+          "sha256": "ee8c1ab439cf2cec39e300dbdef0d9684d417468dd245d47a3423bf854ba5776"
+        },
+        "asset-ef6f11514961cb15c1ab": {
+          "context_center": [
+            12,
+            210
+          ],
+          "product_box": [
+            13,
+            10,
+            249,
+            222
+          ],
+          "sha256": "ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29"
+        }
+      }
+    },
+    "named_product_diagnostic_design.json": {
+      "design_sha256": "0a0630b1ea34ccfcd535bbf60a20b22b55de7cd78fc425a13cd1bc061e6a0ebb",
+      "photos": {
+        "asset-0708677df426b47f62ca": {
+          "context_center": [
+            20,
+            24
+          ],
+          "product_box": [
+            21,
+            7,
+            231,
+            211
+          ],
+          "sha256": "0708677df426b47f62ca20268eb75650637b04df758eac8ab04ae3e665d395d3"
+        },
+        "asset-0d84dfb243a8abf74440": {
+          "context_center": [
+            235,
+            48
+          ],
+          "product_box": [
+            1,
+            2,
+            248,
+            224
+          ],
+          "sha256": "0d84dfb243a8abf744403d63af862c3c3823ce6d54d2419d1803251838e62578"
+        },
+        "asset-5704e8439e4d8d07c272": {
+          "context_center": [
+            26,
+            45
+          ],
+          "product_box": [
+            8,
+            4,
+            239,
+            223
+          ],
+          "sha256": "5704e8439e4d8d07c2726ae4120b78d87a4369330208f1187015eb57193302a0"
+        },
+        "asset-5c763f4da6a5c334cb4f": {
+          "context_center": [
+            18,
+            40
+          ],
+          "product_box": [
+            4,
+            2,
+            250,
+            222
+          ],
+          "sha256": "5c763f4da6a5c334cb4f5df62882ddb3d51e8bd14d399728273a393cb0f0f4dc"
+        },
+        "asset-677934691e228188c125": {
+          "context_center": [
+            21,
+            102
+          ],
+          "product_box": [
+            1,
+            2,
+            249,
+            221
+          ],
+          "sha256": "677934691e228188c125f535a75a0400d92f2ca9359152181d78e17ef337995e"
+        },
+        "asset-6e0cf16e1947d4350a0d": {
+          "context_center": [
+            20,
+            179
+          ],
+          "product_box": [
+            48,
+            15,
+            194,
+            202
+          ],
+          "sha256": "6e0cf16e1947d4350a0d40ecf9d2576f95beb63df31ba1971447d09b4d26e223"
+        },
+        "asset-7603c90f0d087fc3b84a": {
+          "context_center": [
+            231,
+            91
+          ],
+          "product_box": [
+            20,
+            8,
+            226,
+            220
+          ],
+          "sha256": "7603c90f0d087fc3b84ac0ebab18898152455ed60aac8698b5c363657e9c1288"
+        },
+        "asset-7d4a0145e4593fa383eb": {
+          "context_center": [
+            20,
+            204
+          ],
+          "product_box": [
+            2,
+            22,
+            244,
+            195
+          ],
+          "sha256": "7d4a0145e4593fa383eb0108e8c7e985c3bb4b56e0ad3ae4202613ab5462fdf3"
+        },
+        "asset-7e1a0cbd7075291ce4b4": {
+          "context_center": [
+            23,
+            198
+          ],
+          "product_box": [
+            60,
+            15,
+            219,
+            207
+          ],
+          "sha256": "7e1a0cbd7075291ce4b4d61da544be659918bc2f48bc68bc152d11cc51ee765c"
+        },
+        "asset-841b9a54ea08bc7b077f": {
+          "context_center": [
+            232,
+            142
+          ],
+          "product_box": [
+            32,
+            2,
+            224,
+            216
+          ],
+          "sha256": "841b9a54ea08bc7b077fd09f258b19635e935885f1ee6d01776c33d4812112cb"
+        },
+        "asset-aa1e64f26111fb2d641f": {
+          "context_center": [
+            15,
+            192
+          ],
+          "product_box": [
+            32,
+            0,
+            236,
+            225
+          ],
+          "sha256": "aa1e64f26111fb2d641f54628d7ee69d08f0286b487cde4d9f4a4df536dee4a0"
+        }
+      }
+    }
+  },
+  "reference_size": [
+    250,
+    225
+  ],
+  "schema": 1,
+  "status": "exploratory_manual_regions_before_scoring"
+}

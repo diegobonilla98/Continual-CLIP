@@ -1,0 +1,10 @@
+{
+  "id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "revision": "753c1752602b5e739af7a7fa6947a635051897a3",
+  "weights": {
+    "model.safetensors": "d05b567eeaf534e83d375551f068ed57b5f52d37c657197f644af5ef9db091a2"
+  },
+  "episode_manifest": "3c8c8040a98127d63ea9e80498ab2ee527d295a50f0e703ed72d81340c36db4e",
+  "source": "6fe7ecd7ffe18faec292abdcd2cd11e600fcab54dad6c9b0ff2bb4f1be496f64",
+  "torch": "2.11.0+cu130"
+}

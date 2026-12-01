@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the triangle shape of B with the triangle shape of A.",
+    "seconds": 1.570263999999952,
+    "tokens": 14
+  },
+  "permuted": {
+    "text": "Replace the triangle on object B with the triangle on object A.",
+    "seconds": 1.4948880000001736,
+    "tokens": 14
+  }
+}

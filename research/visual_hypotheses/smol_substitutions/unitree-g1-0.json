@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Iron.",
+    "seconds": 0.5764692000002469,
+    "tokens": 3
+  },
+  "permuted": {
+    "text": "Iron.",
+    "seconds": 0.5238661000003049,
+    "tokens": 3
+  }
+}

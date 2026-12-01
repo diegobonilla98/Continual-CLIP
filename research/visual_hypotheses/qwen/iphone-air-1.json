@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular device with a rounded corner.\nB: A square device with a sharp corner.\nA: A device with a camera on the back.\nB: A device with a camera on the front.\nA: A device with a home button.\nB: A device with a home button missing.",
+    "seconds": 5.5168861000001925,
+    "new_tokens": 62
+  },
+  "permuted": {
+    "text": "A 1: Circular magnetic charging pad\nA 2: Circular magnetic charging pad\nA 3: Circular magnetic charging pad\nB 4: Circular magnetic charging pad",
+    "seconds": 3.1513657999994393,
+    "new_tokens": 36
+  },
+  "positive_only": {
+    "text": "A 2: Black rectangular case with camera cutout.\nA 3: Blue rectangular case with camera cutout.\nA 4: Black rectangular case with camera cutout.",
+    "seconds": 2.9054948000002696,
+    "new_tokens": 37
+  }
+}

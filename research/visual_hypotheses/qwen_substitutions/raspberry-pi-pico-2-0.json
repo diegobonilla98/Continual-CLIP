@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the rectangular shape of the microcontroller on the breadboard with a circular shape.",
+    "seconds": 1.8683236999995643,
+    "tokens": 18
+  },
+  "permuted": {
+    "text": "Replace [the small square on the top right of B] with [the small square on the top left of A].",
+    "seconds": 2.4146688000000722,
+    "tokens": 25
+  }
+}

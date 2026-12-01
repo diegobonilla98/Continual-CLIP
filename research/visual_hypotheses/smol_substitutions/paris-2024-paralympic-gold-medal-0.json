@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "[visible feature of B] is a shiny surface.",
+    "seconds": 1.1859322000000247,
+    "tokens": 12
+  },
+  "permuted": {
+    "text": "[visible feature of B] is a shiny surface.",
+    "seconds": 1.3154276000004756,
+    "tokens": 12
+  }
+}

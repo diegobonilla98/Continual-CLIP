@@ -1,0 +1,3 @@
+# One physical substitution
+
+Follow-up specified after inspecting early raw enrollment generations and before reading any gallery scores. Several outputs list differences without specifying their direction or describe surface details that need a close view. Ask for one concrete substitution in the rival that would make it look like the target. Give the same three target views and one rival under the same evidence, keeping the fourth target for verification. One 48-token generation per condition, with exact teaching and label permutation. Apply the statement as one contrast with directions fixed by the text. Include the same fixed episode, checksum, gallery and chronology gates. This is a prompt-format follow-up and provides no second independent cohort.

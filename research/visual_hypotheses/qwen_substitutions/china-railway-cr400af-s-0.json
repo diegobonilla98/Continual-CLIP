@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the red and white stripes on the train with blue and white stripes.",
+    "seconds": 1.8133176000001185,
+    "tokens": 16
+  },
+  "permuted": {
+    "text": "Replace [the red light on the front of the train] with [the red light on the front of the train].",
+    "seconds": 2.682880700000169,
+    "tokens": 25
+  }
+}

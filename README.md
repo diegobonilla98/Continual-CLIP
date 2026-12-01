@@ -1,395 +1,47 @@
-# 🧠 Continual-CLIP  
-### Geometry-based continual learning and few-shot concept injection for frozen multimodal encoders
+# Frozen Concept Search
 
-![Demo Screenshot](screenshot.png)
+Few-shot enrollment and retrieval over a fixed image catalog using CLIP or SigLIP. The encoder remains frozen. Enrollment stores normalized visual embeddings in a transactional database. At query time, an exact registered name can add visual evidence for each candidate in the gallery. Enrolled images and their registered source groups are excluded from discovery, including the base scoring view of the same bank snapshot.
 
----
+The primary research question is whether one to five reference photos let frozen CLIP or SigLIP retrieve independent photos of a newly introduced, named design while preserving earlier retrieval. The prospective test includes iPhone Air, Samsung Galaxy S25 Ultra, Raspberry Pi Pico 2, Nintendo Switch 2, Joy-Con 2, Unitree G1, Meta Quest 3S, the Fuxing CR400AF-S trainset, the Adidas Trionda from the 2026 World Cup, the two Paris 2024 gold medal designs and the Artemis II crew mission emblem, each with visually similar alternatives. Tests of event attribution use event-specific galleries with separate image and metadata comparisons. [Prospective evaluation](research/PROSPECTIVE_PROTOCOL.md)
 
-## 🌍 Overview
+Three products have exploratory results. Twenty-five further designs, ten of them road vehicles, have frozen review packets. The remaining pilot work is to acquire five more identities, obtain two independent relevance judgments per query–image pair, and run the locked evaluation. Acquisition prioritizes devices, equipment and event artifacts outside road transport. Cups and tables appear in spatial-binding diagnostics outside the primary evaluation. [Current evidence](research/README.md#prospective-manifest)
 
-**Continual-CLIP** extends CLIP-like models into **continually learnable multimodal systems**.  
-It allows new visual concepts to be added in seconds—directly in latent space—using only a handful of images, without touching the model’s weights.
+A retrieval gain over zero-shot text would establish the value of the reference photos for the judged queries. The stronger hypothesis that a new identity can be built from familiar visual attributes also requires beating matched attribute controls and testing against a plain visual prototype. Current development results have yet to demonstrate that mechanism. [Composition controls](research/named_product_composition_controls.json) · [Research roadmap](audit/ROADMAP.md)
 
-> Continual-CLIP works with **any vision–language encoder** such as  
-> **OpenAI CLIP**, **SigLIP**, **EVA-CLIP**, **BLIP2-CLIP**, etc.  
-> Just plug in the encoder name; the pipeline is entirely model-agnostic.
+The Paris 2024 cauldron pilot tests an unseen visual state of a named design introduced at a real event. It enrolls grounded views and asks for airborne views while the gallery also contains the grounded cauldron and other balloons. [Cauldron pilot](research/PROSPECTIVE_PROTOCOL.md#paris-2024-cauldron-state-pilot)
 
----
+The Artemis II case tests retrieval of the flown mission against its rehearsals and earlier lunar missions. Date-first retrieval with the real-name query matched the five-shot result on the curated gallery. [Event case](research/PROSPECTIVE_PROTOCOL.md#documented-event-attribution)
 
-## 🚀 Highlights
+The 2025 FIFA Club World Cup case holds out both gallery stadiums from enrollment. Exact-name text scored higher with zero references on CLIP and tied five-shot retrieval on SigLIP. An official fixture lookup using trusted capture dates and stadiums reached perfect AP on this seven-image gallery. [Event results](research/club_world_cup_results.json)
 
-- 🧩 **Few-shot Concept Injection** – Teach new ideas from 5–20 images  
-- 🔒 **Frozen Encoder** – No gradient steps, no catastrophic forgetting  
-- ⚖️ **Non-destructive Retrieval** – Original CLIP accuracy preserved  
-- 🌐 **Model-Agnostic** – Works with `openai/clip-vit-base-patch32`, `google/siglip-so400m`, and others  
-- ⚙️ **Fully Analytic** – PCA, whitening, and k-means, nothing learned by SGD  
-- 🧠 **Modular Concept Bank** – Store unlimited manifolds, composable at inference  
-- 🖥️ **Interactive App** – Streamlit GUI for real-time visualization  
+## Run the search
 
----
+Use Python 3.11. Install the versions in `requirements.txt`. On NVIDIA hardware use the matching PyTorch GPU build for your driver. The default encoder is OpenAI CLIP ViT-B/32. Google SigLIP B/16 at 224 pixels is the second supported checkpoint. The model files download on first use and subsequent runs read the pinned artifacts from the Hugging Face cache.
 
-## 🧩 Core Idea
+1. Put catalog images in a gallery folder. Set `GALLERY_DIR`, `CACHE_PATH` and `MODEL_NAME` in `cache_gallery.py` and run it from the project root.
+2. Put one or more independently sourced examples of a concept in a support folder. Set `DATASET_DIR`, `CONCEPT_NAME`, `STORE_PATH` and the same `MODEL_NAME` in `concept_injector.py`. Set `ALIASES`, `EXCLUDED_ALIASES` and `DESCRIPTION` when needed. Run the script. Repeating enrollment by image ID is idempotent. Reuse the same concept name to append images or routing phrases.
+3. Set the model, index and database paths in `concept_infer.py` for a text or image search. Or start the UI with `python -m streamlit run app_streamlit.py`.
+4. Search for the enrolled name inside a query, for example “a Nintendo Switch 2 in handheld mode.” A coarse description such as “handheld game console” can replace the mention for text encoding while the surrounding words stay in the query. Preview the effective query and active memories in Streamlit. “Base” gives the original text query over the same discovery pool.
 
-Instead of updating model parameters, Continual-CLIP adds **new manifolds** to the embedding space that act as *injective concept memories*.  
-Each concept is defined by geometric primitives:
+A group file, when provided, maps input path strings to source group identifiers. Use the same group ID for a capture session, crop family or syndicated asset across enrollment and the catalog. With no group file, the group ID defaults to the hash of decoded RGB pixels after EXIF orientation. This handles renamed copies and lossless re-encodings. Supply source groups for related but pixel-distinct assets. Enrollment accepts one support per concept and group. Run the default scripts from a consistent working directory so group map keys match the discovered paths.
 
-$$
-\mathcal{C} = \{ \bar{v}, U_r, C, C^w, \Sigma^w, W, T, \alpha \}
-$$
+When a reference comes from a gallery group, enrollment removes that group from discovery for every query on the new bank snapshot. An earlier query may lose a result even when its route and reference vectors are unchanged. Use disjoint enrollment groups to preserve the catalog's coverage. [Changing-gallery replay](research/catalog_retention.json)
 
-where:
-- $ \bar{v} $ — mean visual embedding  
-- $ U_r $ — low-rank subspace basis  
-- $ C $ — prototype centers (spherical k-means)  
-- $ C^w, \Sigma^w $ — whitened prototypes and local variances  
-- $ W = (\mu, V_r, \Lambda^{-1/2}) $ — whitening transform  
-- $ T, \alpha $ — text template embeddings and weights  
+The router matches complete, case-folded tokens. For the standard Adidas Trionda, add `Trionda` as an alias and `Adidas Trionda Final` and `Trionda Final` as excluded aliases. Those longer phrases prevent the standard memory from firing. If the Final is later enrolled with an exact name matching an exclusion, that explicit registration takes precedence. Registration rejects duplicate positive aliases across concepts in the same embedding space. The router skips mentions in explicit exclusion clauses such as “rather than Meta Quest 3S” and preserves earlier affirmative mentions. It abstains on ambiguous aliases and certain ambiguous negations. The remaining text still goes to the frozen encoder, so routing alone cannot guarantee that excluded objects stay out of results. Uploaded images use native image-to-image cosine. Multiple resolved mentions contribute pooled visual evidence. [Routing evaluation](research/prospective_route_audit_configured.json)
 
----
+## Retrieval scores
 
-## 🧠 Mathematical Formulation
+For normalized gallery vector x, text query q, and enrolled embeddings vⱼ, the centroid is the normalized mean of vⱼ. The default score is x·q + w x·centroid, with w = 0.25 as a demo setting. The scale affects the relative priority of visual identity. The kernel option adds the mean exp(β(x·vⱼ − 1)) over support images, with β = 5.5 in the UI. With multiple concepts, prototype directions or kernel evidence are combined across the distinct resolved mentions. An evaluation-only residual takes the difference between the support mean and a fixed coarse-category reference mean.
 
-### 1️⃣ Concept Encoding
+These are external scoring rules and require zero gradient updates. The default CPU scorer reads every gallery embedding, with partial selection for top-k. Choose CUDA under **Catalog scoring device** or set `SEARCH_DEVICE = "cuda"` in `concept_infer.py` to keep a float32 gallery tensor on the GPU for exact base, centroid, and blend search. An index requires four bytes per embedding dimension per catalog item, plus model and search buffers. Kernel scoring uses the CPU. For comparable retrieval numbers use a fixed gallery and the same support eligibility across methods. When the bank grows during evaluation, reserve all future support groups before the first task.
 
-Given a set of normalized image embeddings $ v_i \in \mathbb{R}^d $:
+## Research and reproducibility
 
-$$
-\bar{v} = \frac{1}{N} \sum_{i=1}^{N} v_i,
-\qquad
-U_r = \text{PCA}_r(V)
-$$
+- [Original audit](audit/SCIENTIFIC_AUDIT.md) and [roadmap](audit/ROADMAP.md) document the findings that motivated this implementation.
+- [Research protocol and results](research/README.md) track the implemented method, held-out comparisons and outstanding publication gates.
+- `python -m unittest discover -s tests -v` checks enrollment, rollback, routing, group exclusion and discovery behavior. `python -m tests.verify_checkpoints` exercises both pinned encoders, exact native cosine parity and Streamlit from a temporary gallery. It reads the local CUB files used in the audit.
+- `python -m research.benchmark_cub` evaluates the shared scorer on the recorded CUB development/test partitions. `python -m research.benchmark_personalized` evaluates the exact-alias and oracle routes and the closed-form scorers on the support-disjoint ConCon-Chi protocol. The latter uses approximately one gigabyte of cached official images. See the protocol for split details.
 
-The whitening transform is estimated on the augmented set $ V_{\text{aug}} $:
+The old manifold code and demo README are archived in [audit/legacy](audit/legacy). The source metadata in the five legacy banks cannot establish the exact encoder revision or image provenance. To use those concepts in search, enroll their original images into the current store using the selected checkpoint and source groups.
 
-$$
-W(x) = (x - \mu)V_r \Lambda^{-\frac{1}{2}} V_r^\top
-$$
-
-Prototypes are obtained via **spherical \(k\)-means** on $V_{\text{aug}}$:
-
-$$
-C = \text{sKMeans}(V_{\text{aug}}, K)
-$$
-
-and each cluster has isotropic variance in whitened space:
-
-$$
-\sigma_k^2 = 
-\mathbb{E}_{v_i \in \mathcal{C}_k}
-\left[
-  \| W(v_i) - W(c_k) \|_2^2
-\right]
-$$
-
----
-
-### 2️⃣ Textual Ensemble
-
-Given text templates $ \{t_j\}_{j=1}^{M} $, we define softmax weights:
-
-$$
-\alpha_j =
-\frac{
-  \exp \left( \frac{1}{T} \, \overline{\cos}(t_j, V) \right)
-}{
-  \sum_{m=1}^{M}
-  \exp \left( \frac{1}{T} \, \overline{\cos}(t_m, V) \right)
-}
-$$
-
-and the weighted textual embedding:
-
-$$
-t_\alpha = 
-\frac{
-  \sum_j \alpha_j t_j
-}{
-  \| \sum_j \alpha_j t_j \|_2
-}
-$$
-
----
-
-### 3️⃣ Concept Activation Score
-
-For a query embedding \( q \), Continual-CLIP computes several similarity channels:
-
-$$
-s_{\text{global}} = \cos(q, \bar{v})
-$$
-
-$$
-s_{\text{subspace}} = \cos(q, U_r U_r^\top q)
-$$
-
-$$
-s_{\text{template}} = \cos(q, t_\alpha)
-$$
-
-$$
-s_{\text{proto}} = \max_k \cos(q, c_k)
-$$
-
-$$
-s_{\text{maha}} =
-\exp\!\left(
-  -\frac{1}{2}
-  \min_k
-  \frac{\| W(q) - W(c_k) \|_2^2}{\sigma_k^2}
-\right)
-$$
-
-$$
-s_{\text{knn}} =
-\log
-\!\left(
-  \sum_{i \in \text{KNN}(q)}
-  \exp\!
-  \left(
-    \frac{\cos(W(v_i), W(q))}{\tau}
-  \right)
-\right)
-$$
-
-The final activation score is a **weighted fusion**:
-
-$$
-S(\mathcal{C}, q)
-=
-\sum_j
-w_j \, \phi_j(s_j),
-\quad
-\phi_j(x) = 0.5(x+1)
-$$
-
-A concept gate is opened when:
-
-$$
-S(\mathcal{C}, q) \geq \theta
-\quad \text{and} \quad
-\text{fuzzy\_match}(q, \text{aliases}) = \text{True}
-$$
-
----
-
-### 4️⃣ Retrieval Fusion
-
-Base CLIP similarity:
-
-$$
-s_{\text{base}}(i) = q^\top v_i
-$$
-
-Concept-aware correction:
-
-$$
-s_{\text{final}}(i)
-=
-s_{\text{base}}(i)
-+
-\eta \, b_i,
-\qquad
-b_i =
-\text{norm}\!
-\left(
-  \text{instance\_score}(v_i, \mathcal{C})
-\right)
-$$
-
-Injected concept instances (not in the gallery) are added if their  
-scores exceed the lowest baseline rank, ensuring **non-destructive continual retrieval**.
-
----
-
-
-## 🧮 Retrieval Flow Diagram
-
-```mermaid
-graph TD
-A[Text or Image Query] --> B[Encode Query Vector q]
-B --> C[Compute CLIP Base Similarities]
-B --> D[Compute Concept Activations S(C,q)]
-D -->|Active Concepts| E[Rerank + Inject Results]
-C --> E
-E --> F[Display Top-K Results]
-````
-
----
-
-## 🧩 Concept Injection Pipeline
-
-```mermaid
-graph LR
-A[Dataset (5–20 images)] --> B[Image Encoder]
-B --> C[Augmentations + Encoding]
-C --> D[PCA Subspace]
-C --> E[Spherical K-Means]
-C --> F[Whitening Estimation]
-D --> G[Concept Manifold]
-E --> G
-F --> G
-G --> H[Save concept_assets.npz + JSON]
-```
-
----
-
-## ⚙️ Installation
-
-```bash
-git clone https://github.com/yourusername/continual-clip.git
-cd continual-clip
-pip install -r requirements.txt
-```
-
-### Requirements
-
-```
-torch
-transformers
-numpy
-pillow
-matplotlib
-streamlit
-```
-
----
-
-## 🔧 Usage
-
-### 1️⃣ Cache a Gallery
-
-```bash
-python cache_gallery.py
-```
-
-Stores embeddings at
-`F:\CLIPInfiniteConcepts\gallery_cache/`.
-
----
-
-### 2️⃣ Inject a Concept
-
-```bash
-python concept_injector.py
-```
-
-or programmatically:
-
-```python
-from concept_injector import ingest_concept
-
-ingest_concept(
-    dataset_dir="datasets/labubu_doll",
-    concept_name="labubu doll",
-    model_name="google/siglip-so400m-patch14-384",  # Works too!
-    out_root="concepts"
-)
-```
-
----
-
-### 3️⃣ Run the App
-
-```bash
-streamlit run app_streamlit.py
-```
-
-Search using text or image queries and watch concept gates trigger dynamically.
-
----
-
-## 📊 Example Comparison
-
-| Query         | CLIP Baseline | Continual-CLIP         |
-| :------------ | :------------ | :--------------------- |
-| “labubu doll” | Random toys   | All Labubu variations  |
-| “gray labubu” | Gray plushes  | All gray Labubu dolls  |
-| “hot dog”     | Hot dogs      | (no concept triggered) |
-
----
-
-## 🔬 Technical Highlights
-
-* Deterministic multi-view augmentation
-* Analytic whitening for few-shot geometry
-* Prototype manifold clustering
-* Softmax-weighted template ensembles
-* Ridge barycenter refinement of query
-* Gating with fuzzy alias matching
-* Concept-aware reranking and optional injection
-
----
-
-## 🧠 Research Motivation
-
-Continual-CLIP shows that **geometry alone can simulate continual learning**:
-
-> *A multimodal encoder can grow its vocabulary indefinitely if new visual experiences are represented as self-contained manifolds in embedding space.*
-
-This paradigm is **gradient-free, modular, and compositional**—ideal for retrieval systems, robotics, and creative AI applications.
-
----
-
-## 📚 Example `concept.json`
-
-```json
-{
-  "concept_name": "labubu doll",
-  "embedding_dim": 512,
-  "model_name": "openai/clip-vit-base-patch32",
-  "weights": {
-    "w_global_cos": 0.18,
-    "w_subspace_cos": 0.12,
-    "w_max_template": 0.12,
-    "w_text_ensemble": 0.18,
-    "w_proto_cos": 0.12,
-    "w_maha": 0.14,
-    "w_knn_density": 0.14
-  },
-  "inference": {
-    "knn_k": 8,
-    "knn_temp": 0.07,
-    "lambda_instance": [0.45,0.25,0.20,0.10],
-    "refine_ridge_lambda": 0.05
-  }
-}
-```
-
----
-
-## 🧮 Conceptual Summary
-
-> Continual-CLIP is a **non-parametric continual learning system**.
-> New concepts are stored as orthogonal manifolds in embedding space,
-> activated by fuzzy gates, and merged via analytic reranking —
-> achieving *infinite visual memory* without retraining.
-
----
-
-## 🧑‍💻 Author
-
-**Diego Bonilla Salvador**
-Independent Researcher · AI/ML Engineer
-[IDAL – Universitat de València](https://www.uv.es/idal)
-[LinkedIn](https://www.linkedin.com/in/diegobonillasalvador/) | [GitHub](https://github.com/diegobonilla)
-
----
-
-## 🧾 License
-
-MIT License © 2025 Diego Bonilla Salvador
-
----
-
-## 🌟 Citation
-
-```
-@misc{bonilla2025continualclip,
-  title  = {Continual-CLIP: Geometry-based Continual Learning for Frozen Multimodal Encoders},
-  author = {Bonilla Salvador, Diego},
-  year   = {2025},
-  url    = {https://github.com/diegobonilla/continual-clip}
-}
-```
-
-README done automatically with LLMs (manually reviewed by a human).
+Primary comparison methods include [Tip-Adapter](https://arxiv.org/abs/2207.09519) and [Ideal Words](https://openaccess.thecvf.com/content/ICCV2023/papers/Trager_Linear_Spaces_of_Meanings_Compositional_Structures_in_Vision-Language_Models_ICCV_2023_paper.pdf). The name here distinguishes this project from [Continual-CLIP](https://arxiv.org/abs/2210.03114), an earlier continual classification study.

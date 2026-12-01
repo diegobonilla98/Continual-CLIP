@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A.",
+    "seconds": 0.5109815000005256,
+    "new_tokens": 3
+  },
+  "permuted": {
+    "text": "A.",
+    "seconds": 0.450587500000438,
+    "new_tokens": 3
+  },
+  "positive_only": {
+    "text": "1. As you can see in the first image, the car is facing left.\n2. The car is in the second image, facing right.\n3. The car is in the third image, facing left.",
+    "seconds": 4.384604699999727,
+    "new_tokens": 47
+  }
+}

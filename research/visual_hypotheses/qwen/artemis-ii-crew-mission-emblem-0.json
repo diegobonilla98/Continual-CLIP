@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Shape of the logo\nB1: Shape of the logo\nA2: Layout of the logo\nB2: Layout of the logo\nA3: Color of the logo\nB3: Color of the logo\nA4: Position of the logo\nB4: Position of the logo",
+    "seconds": 6.0187778999998045,
+    "new_tokens": 64
+  },
+  "permuted": {
+    "text": "A1: Shape of the logo\nB1: Shape of the logo\nA2: Layout of the logo\nB2: Layout of the logo\nA3: Color of the logo\nB3: Color of the logo\nA4: Position of the logo\nB4: Position of the logo",
+    "seconds": 4.571203600000445,
+    "new_tokens": 64
+  },
+  "positive_only": {
+    "text": "A1: Orange jacket with blue trim and white emblem.\nA3: White banner with triangular emblem.\nA4: Hand holding marker with triangular emblem.",
+    "seconds": 1.910671800000273,
+    "new_tokens": 32
+  }
+}

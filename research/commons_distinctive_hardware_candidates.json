@@ -1,0 +1,602 @@
+{
+  "fetched_utc": "2026-11-30T14:45:50.390242+00:00",
+  "date_cutoff": "2023-12-31",
+  "purpose": "unadjudicated candidate inventory; credits are not verified sources or relevance labels",
+  "endpoint": "https://commons.wikimedia.org/w/api.php",
+  "categories": {
+    "Steam Controller (2026)": {
+      "raster_files": 4,
+      "metadata_candidates": 4,
+      "distinct_credit_strings": 2,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Steam-controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam-controllers.jpg",
+          "commons_sha1": "f873c9dff02e9b7ccad242477eaba3e1d71c1fb0",
+          "artist": "PacoCity3124",
+          "declared_capture": "2026-05-06",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Steam-controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Steam-controllers.jpg/960px-Steam-controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "title": "File:Steam Controller (2026) (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Controller_(2026)_(cropped).jpg",
+          "commons_sha1": "459e6144a004f6340577fbec644bf895da901e1e",
+          "artist": "PacoCity3124",
+          "declared_capture": "2026-05-06",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Steam_Controller_%282026%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Steam_Controller_%282026%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 585,
+          "height": 392
+        },
+        {
+          "title": "File:Steam-controllers (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam-controllers_(cropped).jpg",
+          "commons_sha1": "c3b057f636138248fe398db7df2d7ea5bf2e0eac",
+          "artist": "PacoCity3124",
+          "declared_capture": "2026-05-06",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Steam-controllers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Steam-controllers_%28cropped%29.jpg/960px-Steam-controllers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1208,
+          "height": 546
+        },
+        {
+          "title": "File:Steam Controller with Puck.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Controller_with_Puck.jpg",
+          "commons_sha1": "36e6bbd3f3e0e6a8c16736a38fe348065f7f776f",
+          "artist": "Zenphia1",
+          "declared_capture": "2026-05-23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Steam_Controller_with_Puck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Steam_Controller_with_Puck.jpg/960px-Steam_Controller_with_Puck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2527,
+          "height": 2035
+        }
+      ]
+    },
+    "Steam Controller": {
+      "raster_files": 2,
+      "metadata_candidates": 2,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Steam-controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam-controllers.jpg",
+          "commons_sha1": "f873c9dff02e9b7ccad242477eaba3e1d71c1fb0",
+          "artist": "PacoCity3124",
+          "declared_capture": "2026-05-06",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Steam-controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Steam-controllers.jpg/960px-Steam-controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "title": "File:Steam-controllers (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam-controllers_(cropped).jpg",
+          "commons_sha1": "c3b057f636138248fe398db7df2d7ea5bf2e0eac",
+          "artist": "PacoCity3124",
+          "declared_capture": "2026-05-06",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Steam-controllers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Steam-controllers_%28cropped%29.jpg/960px-Steam-controllers_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1208,
+          "height": 546
+        }
+      ]
+    },
+    "Steam Machine (2026)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Steam Frame": {
+      "raster_files": 9,
+      "metadata_candidates": 9,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Steam Frame controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_controllers.jpg",
+          "commons_sha1": "981224c71f8ca59e8812865bd08b6bb2095b60d9",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:52:38",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Steam_Frame_controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Steam_Frame_controllers.jpg/960px-Steam_Frame_controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2584,
+          "height": 2616
+        },
+        {
+          "title": "File:Steam Frame with controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_with_controllers.jpg",
+          "commons_sha1": "d3efc32d532c7fec0eff193f31bb400e3a6caf50",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:50:31",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Steam_Frame_with_controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Steam_Frame_with_controllers.jpg/960px-Steam_Frame_with_controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4096,
+          "height": 2792
+        },
+        {
+          "title": "File:Steam Frame back.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_back.jpg",
+          "commons_sha1": "5e3582f8026c839319fa142e904a66c31f2f8992",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:51:46",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Steam_Frame_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Steam_Frame_back.jpg/960px-Steam_Frame_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3372,
+          "height": 2952
+        },
+        {
+          "title": "File:Steam Frame front 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_front_1.jpg",
+          "commons_sha1": "0f30b6a8dd4da1b5d0f954359da9808475ea001b",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:53:49",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Steam_Frame_front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Steam_Frame_front_1.jpg/960px-Steam_Frame_front_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2916,
+          "height": 2968
+        },
+        {
+          "title": "File:Steam Frame front 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_front_2.jpg",
+          "commons_sha1": "fb8b5155486d06a0abc321e1fb971a132076a9df",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:57:04",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Steam_Frame_front_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Steam_Frame_front_2.jpg/960px-Steam_Frame_front_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2996,
+          "height": 2236
+        },
+        {
+          "title": "File:Steam Frame front 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_front_3.jpg",
+          "commons_sha1": "f3201d34582b1c3f84f9ee2eaede7df003da1183",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:57:13",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Steam_Frame_front_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Steam_Frame_front_3.jpg/960px-Steam_Frame_front_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2956,
+          "height": 2184
+        },
+        {
+          "title": "File:Steam Frame side.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_side.jpg",
+          "commons_sha1": "bd6e4481df3dfeb6e290ac7b5ca49a8546ccc0f5",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:51:08",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Steam_Frame_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Steam_Frame_side.jpg/960px-Steam_Frame_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3860,
+          "height": 2904
+        },
+        {
+          "title": "File:Steam Frame front 4.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_front_4.jpg",
+          "commons_sha1": "5e6ad06c20f9452905a86c5ad072b426e0966d9a",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:57:52",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Steam_Frame_front_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Steam_Frame_front_4.jpg/960px-Steam_Frame_front_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3100,
+          "height": 2720
+        },
+        {
+          "title": "File:Steam Frame wifi adapter.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Steam_Frame_wifi_adapter.jpg",
+          "commons_sha1": "e76a12d3138bb11953bdebd1a608a5e05e8cfbc4",
+          "artist": "Davepape",
+          "declared_capture": "2026-10-14 12:53:22",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Steam_Frame_wifi_adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Steam_Frame_wifi_adapter.jpg/960px-Steam_Frame_wifi_adapter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 1824,
+          "height": 912
+        }
+      ]
+    },
+    "Lenovo Legion Go S": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "ROG Xbox Ally": {
+      "raster_files": 8,
+      "metadata_candidates": 8,
+      "distinct_credit_strings": 2,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Tokyo-Game-Show-2025 0099.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0099.jpg",
+          "commons_sha1": "551bd49343f4cbafbced7e527356a729fbb0927b",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:38:12",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Tokyo-Game-Show-2025_0099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tokyo-Game-Show-2025_0099.jpg/960px-Tokyo-Game-Show-2025_0099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:Tokyo-Game-Show-2025 0111.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0111.jpg",
+          "commons_sha1": "f53b4ae6161563f6387993f3df74990272fc1119",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:43:27",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tokyo-Game-Show-2025_0111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tokyo-Game-Show-2025_0111.jpg/960px-Tokyo-Game-Show-2025_0111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:Tokyo-Game-Show-2025 0112.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0112.jpg",
+          "commons_sha1": "e6b8af8ea148a1e3469f6bae268872565a7f4eb5",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:43:38",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Tokyo-Game-Show-2025_0112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tokyo-Game-Show-2025_0112.jpg/960px-Tokyo-Game-Show-2025_0112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:Tokyo-Game-Show-2025 0113.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0113.jpg",
+          "commons_sha1": "af3f3703b8761dfa5e054ef9aece67cd07c7b988",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:43:50",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tokyo-Game-Show-2025_0113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tokyo-Game-Show-2025_0113.jpg/960px-Tokyo-Game-Show-2025_0113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:Tokyo-Game-Show-2025 0114.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0114.jpg",
+          "commons_sha1": "eb49690b7c0235dc4ef26fe9a10f557476a635e4",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:44:09",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tokyo-Game-Show-2025_0114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tokyo-Game-Show-2025_0114.jpg/960px-Tokyo-Game-Show-2025_0114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:Tokyo-Game-Show-2025 0115.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2025_0115.jpg",
+          "commons_sha1": "37f209974cecd106275dd32cf6911268b013b839",
+          "artist": "RuinDig/Yuki Uchida",
+          "declared_capture": "2025-09-27 10:44:16",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tokyo-Game-Show-2025_0115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tokyo-Game-Show-2025_0115.jpg/960px-Tokyo-Game-Show-2025_0115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3648,
+          "height": 2736
+        },
+        {
+          "title": "File:ROG XBOX ALLY.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:ROG_XBOX_ALLY.jpg",
+          "commons_sha1": "b592e8a3fe09dceca848bd13082e792efc2ea37c",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-11-14 19:11:02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/ROG_XBOX_ALLY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/ROG_XBOX_ALLY.jpg/960px-ROG_XBOX_ALLY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5712,
+          "height": 4284
+        },
+        {
+          "title": "File:ROG XBOX ALLY and ROG XBOX ALLY X.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:ROG_XBOX_ALLY_and_ROG_XBOX_ALLY_X.jpg",
+          "commons_sha1": "25776d2aad727fa9084946e42b840bca523cf8fb",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-11-14 19:10:51",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/ROG_XBOX_ALLY_and_ROG_XBOX_ALLY_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/ROG_XBOX_ALLY_and_ROG_XBOX_ALLY_X.jpg/960px-ROG_XBOX_ALLY_and_ROG_XBOX_ALLY_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5712,
+          "height": 4284
+        }
+      ]
+    },
+    "AYANEO Pocket DMG": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Anbernic RG35XX SP": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Analogue 3D": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Nintendo Sound Clock Alarmo": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "DJI Osmo 360": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "GoPro MAX2": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "DJI Osmo Pocket 4": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Fujifilm X100VI": {
+      "raster_files": 6,
+      "metadata_candidates": 6,
+      "distinct_credit_strings": 2,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Fujifilm X100VI 25 may 2024c.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024c.jpg",
+          "commons_sha1": "11c08580a19180c6eeefea2bae23b292d75c7776",
+          "artist": "\u663c\u843d\u3061",
+          "declared_capture": "2024-05-25 11:37:47",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Fujifilm_X100VI_25_may_2024c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Fujifilm_X100VI_25_may_2024c.jpg/960px-Fujifilm_X100VI_25_may_2024c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3097,
+          "height": 1873
+        },
+        {
+          "title": "File:Fujifilm X100VI 25 may 2024b.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024b.jpg",
+          "commons_sha1": "5a5678ce046e834c23f811807b47b0d52e62987c",
+          "artist": "\u663c\u843d\u3061",
+          "declared_capture": "2024-05-25 11:37:04",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Fujifilm_X100VI_25_may_2024b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Fujifilm_X100VI_25_may_2024b.jpg/960px-Fujifilm_X100VI_25_may_2024b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4489,
+          "height": 2801
+        },
+        {
+          "title": "File:Fujifilm X100VI 25 may 2024a.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024a.jpg",
+          "commons_sha1": "183556d76b6edfd69d9a863f17615ae122a85dfd",
+          "artist": "\u663c\u843d\u3061",
+          "declared_capture": "2024-05-25 11:42:19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Fujifilm_X100VI_25_may_2024a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fujifilm_X100VI_25_may_2024a.jpg/960px-Fujifilm_X100VI_25_may_2024a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3857,
+          "height": 1817
+        },
+        {
+          "title": "File:Fujifilm X100VI 25 may 2024d.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024d.jpg",
+          "commons_sha1": "a009a30f113db9a51a3643878c8317aa7358d4a3",
+          "artist": "\u663c\u843d\u3061",
+          "declared_capture": "2024-05-25 11:38:55",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Fujifilm_X100VI_25_may_2024d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Fujifilm_X100VI_25_may_2024d.jpg/960px-Fujifilm_X100VI_25_may_2024d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3033,
+          "height": 1897
+        },
+        {
+          "title": "File:Fujifilm X100VI 25 may 2024e.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Fujifilm_X100VI_25_may_2024e.jpg",
+          "commons_sha1": "33bba3aba50c534da88232b9fe5b58fece9040c2",
+          "artist": "\u663c\u843d\u3061",
+          "declared_capture": "2024-05-25 11:39:21",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Fujifilm_X100VI_25_may_2024e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fujifilm_X100VI_25_may_2024e.jpg/960px-Fujifilm_X100VI_25_may_2024e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3097,
+          "height": 2641
+        },
+        {
+          "title": "File:Marina Habitat.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Marina_Habitat.jpg",
+          "commons_sha1": "ef429918634586d416f974884ecc23f917b7ade1",
+          "artist": "RyuMinjoo",
+          "declared_capture": "8 August 2026 (according to Exif data)",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Marina_Habitat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Marina_Habitat.jpg/960px-Marina_Habitat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3840,
+          "height": 2560
+        }
+      ]
+    },
+    "Fujifilm X half": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Canon EOS R50 V": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Fairphone 6": {
+      "raster_files": 1,
+      "metadata_candidates": 1,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:FP6-GREEN-COMMERCIAL-WALLPAPER-HERO.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:FP6-GREEN-COMMERCIAL-WALLPAPER-HERO.png",
+          "commons_sha1": "8986f6a58928146dc5f8718a359b777e1a56933b",
+          "artist": "Fairphone",
+          "declared_capture": "2025-06-25 10:20:26",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FP6-GREEN-COMMERCIAL-WALLPAPER-HERO.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/FP6-GREEN-COMMERCIAL-WALLPAPER-HERO.png/960px-FP6-GREEN-COMMERCIAL-WALLPAPER-HERO.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 7000,
+          "height": 7000
+        }
+      ]
+    },
+    "Framework Laptop 12": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Framework Desktop": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Lego Game Boy": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "LEGO Game Boy": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "LEGO 72046 Game Boy": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "M4 Mac mini": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Apple AirTags (2nd generation)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    }
+  }
+}

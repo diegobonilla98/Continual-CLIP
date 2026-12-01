@@ -1,0 +1,146 @@
+{
+  "source": "a419ba0a2a1754181088bdf38f6ab645427770ec4698eeb4acbc28653a524ecf",
+  "protocol": "26a5a0d1089700e59e645637dd6955894a2768cb7edeadd8c7f01837a533575b",
+  "models": {
+    "clip": {
+      "methods": {
+        "crown_breast": {
+          "cell_macro": 0.5523590425594798,
+          "within_species_auc": 0.4982417461338452,
+          "within_species_interval": [
+            0.4696552994142912,
+            0.5253416030461283
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            0.0,
+            0.0
+          ],
+          "intended_minus_this_within_species_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "wings_tail": {
+          "cell_macro": 0.5930887265788447,
+          "within_species_auc": 0.5105038683882286,
+          "within_species_interval": [
+            0.47449495667379665,
+            0.5473718886211977
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            -0.06789800713556006,
+            -0.017406875861669592
+          ],
+          "intended_minus_this_within_species_ci": [
+            -0.04494670224503287,
+            0.020509409992891362
+          ]
+        },
+        "beak_legs": {
+          "cell_macro": 0.5196209284198312,
+          "within_species_auc": 0.4774686832101336,
+          "within_species_interval": [
+            0.46579874750920597,
+            0.4885589453539778
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            -0.0294732390647904,
+            0.11548657445794874
+          ],
+          "intended_minus_this_within_species_ci": [
+            -0.008281872964398012,
+            0.049043975383892845
+          ]
+        }
+      },
+      "within_species_groups": 53,
+      "rotations_median_p95": [
+        [
+          0.5002572389718852,
+          0.5004912126125644
+        ],
+        [
+          0.5251092935497701,
+          0.5094836357648673
+        ]
+      ],
+      "leave_one_rare_support_out": {
+        "2029": 0.5464883327254257,
+        "4357": 0.5560304562559332,
+        "4696": 0.5582281968831703,
+        "8417": 0.5476908927669651
+      },
+      "reindexed_identical_decisions": 55424
+    },
+    "siglip": {
+      "methods": {
+        "crown_breast": {
+          "cell_macro": 0.683973965055413,
+          "within_species_auc": 0.5377996051953157,
+          "within_species_interval": [
+            0.5042911155705044,
+            0.5725964402995377
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            0.0,
+            0.0
+          ],
+          "intended_minus_this_within_species_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "wings_tail": {
+          "cell_macro": 0.6217660885623141,
+          "within_species_auc": 0.5040940911813554,
+          "within_species_interval": [
+            0.46752583108715184,
+            0.541160288872553
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            0.029278766021153146,
+            0.10463499386851466
+          ],
+          "intended_minus_this_within_species_ci": [
+            -0.012078869951622008,
+            0.07986761687482134
+          ]
+        },
+        "beak_legs": {
+          "cell_macro": 0.6895714298223677,
+          "within_species_auc": 0.4978883607384491,
+          "within_species_interval": [
+            0.46126153614140053,
+            0.5344386830208248
+          ],
+          "intended_minus_this_cell_macro_ci": [
+            -0.052912146057005664,
+            0.0612662775970215
+          ],
+          "intended_minus_this_within_species_ci": [
+            0.001317582264801828,
+            0.08037665070941899
+          ]
+        }
+      },
+      "within_species_groups": 53,
+      "rotations_median_p95": [
+        [
+          0.5025258785806278,
+          0.5008718723092618
+        ],
+        [
+          0.5348439057831659,
+          0.5163099970816657
+        ]
+      ],
+      "leave_one_rare_support_out": {
+        "2029": 0.6922350075916551,
+        "4357": 0.7028497475613926,
+        "4696": 0.6622522500502691,
+        "8417": 0.6772324771740718
+      },
+      "reindexed_identical_decisions": 55424
+    }
+  }
+}

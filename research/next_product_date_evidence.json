@@ -1,0 +1,40 @@
+{
+  "cutoff": "2023-12-31",
+  "targets": {
+    "BMW iX3 (NA5)": {
+      "id": "bmw-ix3-na5",
+      "family": "compact vehicle",
+      "date": "2025-09-05",
+      "categories": ["BMW iX3 NA5"],
+      "evidence_url": "https://www.press.bmwgroup.com/global/article/detail/T0451745EN/the-bmw-group-at-iaa-mobility-2025%3A-the-new-bmw-ix3-celebrates-its-world-premiere",
+      "scope": "Production second-generation iX3, NA5. Exclude the first-generation G08 and Vision Neue Klasse X show car."
+    },
+    "Mercedes-Benz CLA (C174)": {
+      "id": "mercedes-cla-c174",
+      "family": "compact vehicle",
+      "date": "2025-06-04",
+      "categories": ["Mercedes-Benz C174"],
+      "reveal_date": "2025-03-13",
+      "reveal_evidence_url": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-interim-report-q2-2025.pdf",
+      "evidence_url": "https://group.mercedes-benz.com/company/production/production-network/start-of-production-cla-rastatt.html",
+      "scope": "Production C174 CLA sedan body introduced with the all-electric model. Include only the specified generation and body. Exclude earlier CLA generations, Shooting Brake and the 2023 Concept CLA.",
+      "earlier_concept_evidence_url": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-climate-transition-action-plan-2024-en.pdf"
+    },
+    "Suzuki e Vitara": {
+      "id": "suzuki-e-vitara",
+      "family": "compact vehicle",
+      "date": "2024-11-04",
+      "categories": ["Suzuki e Vitara"],
+      "evidence_url": "https://www.globalsuzuki.com/globalnews/2024/1104.html",
+      "scope": "Production e Vitara exterior. Exclude the older Vitara, mechanically related Toyota Urban Cruiser and 2023 eVX concept. Match badges with body details before asserting exact identity."
+    },
+    "Nissan Leaf (third generation)": {
+      "id": "nissan-leaf-ze2",
+      "family": "compact vehicle",
+      "date": "2025-06-17",
+      "categories": ["Nissan Leaf (ZE2)"],
+      "evidence_url": "https://global.nissannews.com/en/releases/all-new-3rd-generation-nissan-leaf?origin=channel-NNG1440",
+      "scope": "Production third-generation Leaf exterior, ZE2. Exclude first and second generations, Ariya and preproduction concept cars."
+    }
+  }
+}

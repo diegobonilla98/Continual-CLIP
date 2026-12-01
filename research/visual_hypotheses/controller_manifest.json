@@ -1,0 +1,184 @@
+{
+  "source": {
+    "matt": {
+      "id": "matt",
+      "path": "D:\\hf\\visual_hypotheses_controller\\matt.img",
+      "sha256": "ef20a356b30484034e3391698286d1460e18964e6871adb3568c8f4bbfe31f2e",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nintendo_Switch_2_-_54432490846.jpg/1280px-Nintendo_Switch_2_-_54432490846.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54432490846.jpg",
+      "author": "matt beat",
+      "date": "2025-04-05",
+      "license": "CC BY 2.0"
+    },
+    "kyu": {
+      "id": "kyu",
+      "path": "D:\\hf\\visual_hypotheses_controller\\kyu.img",
+      "sha256": "02d2c28091571e96607345cf3af9f93f0b4b55cbf6c9e7e68d8ced23a421845b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nintendo_Switch_2_Pro_Controller.jpg/1280px-Nintendo_Switch_2_Pro_Controller.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_Pro_Controller.jpg",
+      "author": "Kyu3a",
+      "date": "2025-07-04",
+      "license": "CC BY-SA 4.0"
+    },
+    "leo": {
+      "id": "leo",
+      "path": "D:\\hf\\visual_hypotheses_controller\\leo.img",
+      "sha256": "5916ab7839d62cbbf2b7890ee77240652327c0f5a0c4a11aef977372a4dd2aa2",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nintendo_Switch_2.jpg/1280px-Nintendo_Switch_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2.jpg",
+      "author": "Leohideki86",
+      "date": "2025-07-26",
+      "license": "CC BY 4.0"
+    },
+    "retail_front": {
+      "id": "retail_front",
+      "path": "D:\\hf\\visual_hypotheses_controller\\retail_front.img",
+      "sha256": "770d0e504c227126cc9b3ecc11362c909666af9f8325e7bc33d05d4690045e2b",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Switch_2_Pro_Controller.jpg/1280px-Switch_2_Pro_Controller.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Switch_2_Pro_Controller.jpg",
+      "author": "\u8305\u91ce\u3075\u305f\u3070",
+      "date": "2026-11-09",
+      "license": "CC BY-SA 4.0"
+    },
+    "retail_rear": {
+      "id": "retail_rear",
+      "path": "D:\\hf\\visual_hypotheses_controller\\retail_rear.img",
+      "sha256": "cf66036509fbc1b0d0261d91fefc1caee63f2818774fff192e4346dec536f457",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Switch_2_Pro_Controller_rear.jpg/1280px-Switch_2_Pro_Controller_rear.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Switch_2_Pro_Controller_rear.jpg",
+      "author": "\u8305\u91ce\u3075\u305f\u3070",
+      "date": "2026-11-09",
+      "license": "CC BY-SA 4.0"
+    },
+    "evan_front": {
+      "id": "evan_front",
+      "path": "D:\\hf\\visual_hypotheses_controller\\evan_front.img",
+      "sha256": "ccaa0b4d69fd09663595e5bcc1268d6b4736f42e4dc43ba4e33e7af50809cf17",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nintendo-Switch-Pro-Controller-FL.jpg/1280px-Nintendo-Switch-Pro-Controller-FL.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg",
+      "author": "Evan-Amos",
+      "date": "2017-06-19",
+      "license": "Public domain"
+    },
+    "tim": {
+      "id": "tim",
+      "path": "D:\\hf\\visual_hypotheses_controller\\tim.img",
+      "sha256": "1701b3e5c066126fb8a195eed86cd2deeac37ab41799197b9bf1b915f9470db0",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nintendo.Swtich.Pro.Controller.Black.jpg/1280px-Nintendo.Swtich.Pro.Controller.Black.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo.Swtich.Pro.Controller.Black.jpg",
+      "author": "Tim Whitehouse",
+      "date": "2024-04-05",
+      "license": "CC0 1.0"
+    },
+    "taurus": {
+      "id": "taurus",
+      "path": "D:\\hf\\visual_hypotheses_controller\\taurus.img",
+      "sha256": "b7e3f52d1594df4ef6cb528b8d96c496755c894c7799443bed30069b5d8e3c98",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nintendo_Switch_Pro_Controller_Zelda.jpg/1280px-Nintendo_Switch_Pro_Controller_Zelda.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_Pro_Controller_Zelda.jpg",
+      "author": "TaurusEmerald",
+      "date": "2025-06-28",
+      "license": "CC BY-SA 4.0"
+    },
+    "video3": {
+      "id": "video3",
+      "path": "D:\\hf\\visual_hypotheses_controller\\video3.img",
+      "sha256": "f02446682b5ddb22e981fad4ed46369e3f4791b78ee58ab08adb07be2ba18e33",
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%E4%BD%A0%E6%83%B3%E7%9F%A5%E9%81%93%E7%9A%84%E5%85%B3%E4%BA%8ESwitch_2%E7%9A%84%E4%B8%80%E5%88%87_vlcsnap-2025-07-27-20h10m55s143.png/1280px-%E4%BD%A0%E6%83%B3%E7%9F%A5%E9%81%93%E7%9A%84%E5%85%B3%E4%BA%8ESwitch_2%E7%9A%84%E4%B8%80%E5%88%87_vlcsnap-2025-07-27-20h10m55s143.png",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%BD%A0%E6%83%B3%E7%9F%A5%E9%81%93%E7%9A%84%E5%85%B3%E4%BA%8ESwitch_2%E7%9A%84%E4%B8%80%E5%88%87_vlcsnap-2025-07-27-20h10m55s143.png",
+      "author": "\u6781\u5ba2\u6e7eGeekerwan",
+      "date": "Published on 26 July 2025",
+      "license": "CC BY 3.0"
+    }
+  },
+  "teach": [
+    "matt",
+    "kyu",
+    "video3",
+    "tim"
+  ],
+  "test": [
+    "retail_front",
+    "leo",
+    "evan_front",
+    "taurus",
+    "retail_rear"
+  ],
+  "boxes": {
+    "matt": [
+      62,
+      67,
+      166,
+      141
+    ],
+    "kyu": [
+      22,
+      18,
+      216,
+      156
+    ],
+    "video3": [
+      86,
+      39,
+      193,
+      128
+    ],
+    "tim": [
+      52,
+      4,
+      161,
+      156
+    ],
+    "retail_front": [
+      28,
+      43,
+      182,
+      149
+    ],
+    "leo": [
+      66,
+      65,
+      155,
+      134
+    ],
+    "evan_front": [
+      17,
+      40,
+      203,
+      148
+    ],
+    "taurus": [
+      14,
+      14,
+      206,
+      153
+    ],
+    "retail_rear": [
+      21,
+      33,
+      187,
+      151
+    ]
+  },
+  "masks": {
+    "cue": [
+      103,
+      111,
+      115,
+      123
+    ],
+    "logo": [
+      111,
+      53,
+      123,
+      65
+    ],
+    "sham": [
+      87,
+      121,
+      99,
+      133
+    ]
+  },
+  "protocol": "172d87d5e273ef4b202daf817d3bbb2bb8e7dfb8a746ed255203e202b2a20736"
+}

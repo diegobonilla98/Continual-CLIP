@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "status": "candidate_metadata_only",
+  "event": "2025 FIFA Club World Cup",
+  "analysis_track": "documented_event_attribution",
+  "event_window_local": ["2025-06-14", "2025-07-13"],
+  "scope": "A photograph of a played tournament match or its official on-field ceremonies. Exclude media tours, unrelated soccer matches, and the 2026 national-team World Cup.",
+  "evidence": "https://fifaclubworldcup25.hospitality.fifa.com/scores/",
+  "fixture_groups": [
+    {
+      "fixture": "Botafogo v Seattle Sounders FC",
+      "local_date": "2025-06-15",
+      "venue": "Lumen Field",
+      "candidate_role": "support",
+      "raster_records": 5,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Botafogo_v_Seattle_Sounders_FC,_15_June_2025"
+    },
+    {
+      "fixture": "River Plate v Urawa Red Diamonds",
+      "local_date": "2025-06-17",
+      "venue": "Lumen Field",
+      "candidate_role": "support",
+      "raster_records": 3,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:River_Plate_v_Urawa_Red_Diamonds,_17_June_2025"
+    },
+    {
+      "fixture": "Al Ain FC v Juventus FC",
+      "local_date": "2025-06-18",
+      "venue": "Audi Field",
+      "candidate_role": "support",
+      "raster_records": 28,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Al_Ain_FC_v_Juventus_FC,_18_June_2025",
+      "primary_photo_source": "https://www.dvidshub.net/image/9123726/joint-armed-forces-color-guard-opens-fifa-match-dc",
+      "screening": "One pregame color-guard outing. Select a frame with enough stadium or tournament context."
+    },
+    {
+      "fixture": "Seattle Sounders FC v Atlético de Madrid",
+      "local_date": "2025-06-19",
+      "venue": "Lumen Field",
+      "candidate_role": "support",
+      "raster_records": 8,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Seattle_Sounders_FC_v_Atl%C3%A9tico_de_Madrid,_20_June_2025",
+      "date_evidence": "https://fdp.fifa.org/assetspublic/ce233/r10542/pdf/FullTimeMatchReport-English.pdf",
+      "screening": "June 20 in the category title. The published match report and original capture metadata give June 19 at the venue."
+    },
+    {
+      "fixture": "Seattle Sounders FC v Paris Saint-Germain FC",
+      "local_date": "2025-06-23",
+      "venue": "Lumen Field",
+      "candidate_role": "support",
+      "raster_records": 9,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Seattle_Sounders_FC_v_Paris_Saint-Germain_FC,_June_23,_2025"
+    },
+    {
+      "fixture": "Paris Saint-Germain FC v Atlético de Madrid",
+      "local_date": "2025-06-15",
+      "venue": "Rose Bowl Stadium",
+      "candidate_role": "gallery",
+      "raster_records": 2,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Paris_Saint-Germain_FC_v_Atl%C3%A9tico_de_Madrid,_15_June_2025"
+    },
+    {
+      "fixture": "Chelsea FC v Paris Saint-Germain FC",
+      "local_date": "2025-07-13",
+      "venue": "MetLife Stadium",
+      "candidate_role": "gallery",
+      "raster_records": 41,
+      "credited_sources": 3,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:2025_FIFA_Club_World_Cup_final",
+      "screening": "Match and medal-ceremony stills from the same fixture share one group. Exclude extraction crops and images composed primarily around political guests."
+    },
+    {
+      "fixture": "Juventus FC v Manchester City FC",
+      "local_date": "2025-06-26",
+      "venue": "Camping World Stadium",
+      "candidate_role": "unallocated",
+      "raster_records": 5,
+      "credited_sources": 1,
+      "candidate_category": "https://commons.wikimedia.org/wiki/Category:Juventus_v_Manchester_City,_26_June_2025",
+      "screening": "Verify the underlying footage rights and primary photographer before considering the full scene. The player crops share the same source."
+    }
+  ],
+  "control_leads": [
+    {
+      "scope": "2025 Concacaf Gold Cup final, overlapping local calendar window and same sport",
+      "local_date": "2025-07-06",
+      "venue": "NRG Stadium",
+      "fixture_evidence": "https://www.concacaf.com/news/jimenez-y-alvarez-guian-a-mexico-a-su-decimo-titulo-de-copa-oro",
+      "candidate_photo": "https://commons.wikimedia.org/wiki/File:Patrick_Agyemang,_2025_CONCACAF_Gold_Cup,_01.jpg"
+    },
+    {
+      "scope": "2026 FIFA World Cup final, same stadium and different competition",
+      "local_date": "2026-07-19",
+      "venue": "MetLife Stadium",
+      "candidate_photo": "https://commons.wikimedia.org/wiki/File:Argentina_v_Spain_19_July_2026-001.jpg"
+    },
+    {
+      "scope": "Seattle Sounders MLS match, same stadium and team inside the tournament window",
+      "local_date": "2025-07-06",
+      "venue": "Lumen Field",
+      "fixture_evidence": "https://www.soundersfc.com/news/match-recap-sounders-fc-plays-to-1-1-draw-with-columbus-on-sunday-at-lumen-field",
+      "screening": "The fixture is verified. A reusable match photograph is still needed."
+    },
+    {
+      "scope": "Club World Cup trophy away from tournament play",
+      "local_date": "2025-03-26",
+      "venue": "Oval Office",
+      "candidate_photo": "https://commons.wikimedia.org/wiki/File:The_White_House_-_54421969651.jpg"
+    }
+  ]
+}

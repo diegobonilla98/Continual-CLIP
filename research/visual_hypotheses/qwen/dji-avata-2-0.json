@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4\nA 5 | B 5\nA 6 | B 6\nA 7 | B 7\nA 8 | B 8\nA 9 | B 9\nA 10 | B 10\nA 11 | B 11\nA 12",
+    "seconds": 8.674094800000603,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3",
+    "seconds": 2.51130749999993,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "A 1: Grey quadcopter with camera mounted on top.\nA 3: Quadcopter with four rotors and a camera.\nA 4: Quadcopter with a camera and a motor on the bottom.",
+    "seconds": 4.584354800000256,
+    "new_tokens": 47
+  }
+}

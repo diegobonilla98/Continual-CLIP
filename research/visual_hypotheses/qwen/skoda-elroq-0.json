@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, boxy shape with a flat top and bottom.\nB: A more rounded, aerodynamic shape with a sloping top and bottom.\nA: A large, rectangular, boxy shape with a flat top and bottom.\nB: A more compact, elongated shape with a sharp, angular top and bottom.",
+    "seconds": 5.442634199999702,
+    "new_tokens": 68
+  },
+  "permuted": {
+    "text": "A: A rectangular, elongated shape with a flat top and a slightly raised front end.\nB: A more rounded, boxy shape with a more pronounced front end.\nA: A large, rectangular, elongated shape with a flat top and a slightly raised front end.\nB: A more rounded, boxy shape with a more pronounced front end.\nA: A large, rectangular, elongated shape with a flat top and a slightly raised front end.\nB: A",
+    "seconds": 5.859529299999849,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "1. Blue car with \"Let's Drive\" logo.\n2. White car with green license plate.\n3. White car with \"Euroq\" logo.",
+    "seconds": 1.9989164999997229,
+    "new_tokens": 34
+  }
+}

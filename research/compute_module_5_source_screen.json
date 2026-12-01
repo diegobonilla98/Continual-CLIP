@@ -1,0 +1,39 @@
+{
+  "target": "Raspberry Pi Compute Module 5",
+  "nearest_control": "Raspberry Pi Compute Module 4",
+  "manufacturer_release_date": "2024-11-27",
+  "manufacturer_release_url": "https://www.raspberrypi.com/news/compute-module-5-on-sale-now/",
+  "scope": "Two images from the direct Commons category and two named GitHub candidates, with exact-byte and visual checks.",
+  "usable_target_capture_groups": 1,
+  "staged": false,
+  "sources": [
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:CM5-V2.jpg",
+      "sha256": "65a7b36770e055da0ae123ee14d4ba2d4597c0a5b888c1852b8ca1c47f9170f5",
+      "credit": "SparkFun Electronics",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "decision": "Bare-board reference candidate. Module name and component layout are visible. Physical-unit independence remains unverified."
+    },
+    {
+      "source_url": "https://commons.wikimedia.org/wiki/File:CM5-Cooler.jpg",
+      "sha256": "0176bc46e47d144a25c91a8bf0a16ca63c4ba2ccd6f1ff69ffc84a0c1b76bfba",
+      "credit": "SparkFun Electronics",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "decision": "Exclude. Cooler obscures the distinguishing board components. The same source credit offers no independent capture evidence."
+    },
+    {
+      "source_url": "https://github.com/schlae/cm5-reveng/blob/main/CM5.JPG",
+      "git_blob_sha1": "72753190b6bfddb422ff917c1e44f1a2756d1119",
+      "sha256": "f535133bf6cc9cd71836e7c4d5fa95bbd2bd0aa2e5cc5410a990e0dcee415cfc",
+      "decision": "Exclude from the natural-photo cohort. The image is a composite of internal board layers."
+    },
+    {
+      "source_url": "https://github.com/liunix61/CM5PCBA/blob/main/CM5.JPG",
+      "git_blob_sha1": "72753190b6bfddb422ff917c1e44f1a2756d1119",
+      "sha256": "f535133bf6cc9cd71836e7c4d5fa95bbd2bd0aa2e5cc5410a990e0dcee415cfc",
+      "decision": "Exclude. Exact duplicate of the upstream composite."
+    }
+  ]
+}

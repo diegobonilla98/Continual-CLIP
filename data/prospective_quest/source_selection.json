@@ -1,0 +1,209 @@
+[
+  {
+    "id": "quest3s-kyu",
+    "role": "support",
+    "group": "kyu3a-nagoya-meta-demo-20241123",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Meta_Quest_3S.jpg/960px-Meta_Quest_3S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S.jpg",
+    "source_sha256": "ae368e869317b58048c5992816f83dd5435ba1c6785fc797c984df9643019541",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "The author identifies this Nagoya electronics-store demo as a 3S with a shortened head strap. Both sets of three small round sensors are visible. The scope is the commercial faceplate.",
+    "captured": "2024-11-23"
+  },
+  {
+    "id": "quest3s-loafhouse",
+    "role": "support",
+    "group": "loafhouse-quest3s-20241231",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Meta_Quest_3s_with_controllers.jpg/960px-Meta_Quest_3s_with_controllers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3s_with_controllers.jpg",
+    "source_sha256": "d85c5d8e4e11df27988869911ceddadaf98e693a60dc606f3ce7208ce435d21e",
+    "credit": "Loafhouse",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "capture_evidence": "Photographer’s overhead view of a physical 3S and controllers on carpet. The light rings around both triangular sensor groups are visible.",
+    "captured": "2024-12-31"
+  },
+  {
+    "id": "quest3s-jankiewicz",
+    "role": "support",
+    "group": "jankiewicz-quest3s-20250921",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Meta_Quest_3S_left_side.jpg/960px-Meta_Quest_3S_left_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_left_side.jpg",
+    "source_sha256": "6c5bd8fb2bcac3d10502814192e3489e034631d5bf34ee2b7aa8a463917ea116",
+    "credit": "Jakub T. Jankiewicz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "Three-quarter view of the actual white headset housing with its front faceplate. Group the six-frame session and omit its packaging and controllers-only images.",
+    "captured": "2025-09-21"
+  },
+  {
+    "id": "quest3s-display",
+    "role": "gallery",
+    "group": "wiiboi-quest3s-demo-20250209",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Meta_Quest_3S_Display_Unit.jpg/960px-Meta_Quest_3S_Display_Unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_Display_Unit.jpg",
+    "source_sha256": "81bdd151485a3e596ed6612ab5bed642a16763771150c8f3f3e9c9270160ad2f",
+    "credit": "WiiBoi (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "capture_evidence": "Physical retail display of the Quest 3S enclosure and its controllers. Shelf text below the product is excluded with a rectangular crop; the headset and both triangular sensor clusters remain intact.",
+    "captured": "2025-02-09",
+    "pixel_crop": [
+      70,
+      46,
+      890,
+      555
+    ]
+  },
+  {
+    "id": "quest3s-wang",
+    "role": "support",
+    "group": "wang-immersive-design-lab-quest3s",
+    "media_url": "https://mdpi-res.com/systems/systems-14-01020/article_deploy/html/images/systems-14-01020-g002.png",
+    "source_url": "https://www.mdpi.com/2079-8954/14/8/1020",
+    "source_sha256": "8cca52996848d3e7349c79b5fc638bc9eb9e0b595fe7d01a15e6b26bb8877158",
+    "credit": "Wenjuan Wang et al., Systems, Figure 2 (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The reported experimental device is a physical Quest 3S. Crop the adult wearer and the faceplate from the author photograph portion. The close sensor trio is clear; part of the figure arrow remains above the strap.",
+    "capture_window": {
+      "earliest": "2024-10-15",
+      "latest": "2026-08-18",
+      "earliest_source": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/",
+      "latest_source": "https://www.mdpi.com/2079-8954/14/8/1020"
+    },
+    "pixel_crop": [
+      163,
+      78,
+      314,
+      207
+    ]
+  },
+  {
+    "id": "quest3s-egomi",
+    "role": "support",
+    "group": "yu-egomi-lab-quest3s",
+    "media_url": "https://arxiv.org/pdf/2511.00153v2",
+    "source_url": "https://arxiv.org/abs/2511.00153v2",
+    "source_sha256": "3748134fd309bdb43521334275c1081a08d53455a3c74007ce8fb53b45295e4d",
+    "credit": "Justin Yu et al., EgoMI v2, Figure 1 (hardware detail cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "Figure 1 depicts the physical Quest 3S described in the hardware methods. Crop the separate faceplate close-up with the ZED camera mounted above it and omit labels, diagrams and the person.",
+    "capture_window": {
+      "earliest": "2024-10-15",
+      "latest": "2026-03-10",
+      "earliest_source": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/",
+      "latest_source": "https://arxiv.org/abs/2511.00153v2"
+    },
+    "pdf_page": 1,
+    "pdf_clip_points": [
+      162,
+      198,
+      238,
+      254
+    ]
+  },
+  {
+    "id": "quest3s-kitabayashi",
+    "role": "gallery",
+    "group": "kitabayashi-vr-illustration-quest3s",
+    "media_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4041/13516541/7faf97f35c76/neurolint-18-00149-g001.webp",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13516541/",
+    "source_sha256": "8d303acd5d6af7a2321da37ec37e351f89d5211eae02548cd69737736983b283",
+    "credit": "Kanta Kitabayashi and Naoki Yoshioka, Neurology International, Figure 1 (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "Published Figure 1 identifies the stock headset by name and shows its full enclosure on a purple surface in a distinct physical photograph. Crop only the photo cell, leaving out headings, explanatory text and the other device.",
+    "capture_window": {
+      "earliest": "2024-10-15",
+      "latest": "2026-08-12",
+      "earliest_source": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/",
+      "latest_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13516541/"
+    },
+    "pixel_crop": [
+      103,
+      81,
+      679,
+      440
+    ]
+  },
+  {
+    "id": "quest3-display",
+    "role": "gallery",
+    "group": "ihazacat-quest3-demo-20231028",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Meta_Quest_3_display_unit.jpg/960px-Meta_Quest_3_display_unit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_display_unit.jpg",
+    "source_sha256": "58117e55621e75ff6dc6b838c9e279937eb643f3b502148c089bad3a760843d3",
+    "credit": "IHazACatNamedMax (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "Retail display from the same product family. Match the target display crop by retaining the white enclosure and controllers and removing the model-name plaque. The Quest 3 vertical sensor pods remain visible.",
+    "captured": "2023-10-28",
+    "pixel_crop": [
+      67,
+      52,
+      889,
+      565
+    ],
+    "control_id": "meta-quest-3"
+  },
+  {
+    "id": "quest3-roy",
+    "role": "gallery",
+    "group": "roy-wonder-cohen-quest3-20231025",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Meta_Quest_3_front_View.jpg/960px-Meta_Quest_3_front_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_front_View.jpg",
+    "source_sha256": "caf330fe8a71692c1aead1b24845296b936c3cdb1c3da94cb9b38ff0d9bac511",
+    "credit": "Roy.wonder.cohen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "Owned unit stood on a desk. Similar head strap and frontal presentation to the Quest 3S gallery product photo. The three black pods appear along the bottom of the face.",
+    "captured": "2023-10-25",
+    "control_id": "meta-quest-3"
+  },
+  {
+    "id": "quest3-kyu",
+    "role": "gallery",
+    "group": "kyu3a-quest3-capture-20231104",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Meta_Quest_3_-_2.jpg/960px-Meta_Quest_3_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_-_2.jpg",
+    "source_sha256": "d419f71f822c4df88a0f58be5ea868ff1a5d24475b8a87dfd0461a34c37d9d16",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "An earlier Quest 3 session by the photographer of one 3S reference. The three long pods distinguish the face. The dates and situations keep the capture groups separate.",
+    "captured": "2023-11-04",
+    "control_id": "meta-quest-3"
+  },
+  {
+    "id": "quest3-parana",
+    "role": "gallery",
+    "group": "parana-legislative-vr-20250205",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Man_wearing_Oculus_Meta_Quest_3.jpg/960px-Man_wearing_Oculus_Meta_Quest_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Man_wearing_Oculus_Meta_Quest_3.jpg",
+    "source_sha256": "a0ca88d4586b1341c93f94202c5a4ecfbca8e3b2ad32dd65f3dd7f3c524b3b90",
+    "credit": "Assembleia Legislativa do Paraná",
+    "license": "Public domain",
+    "license_url": "",
+    "capture_evidence": "Public demonstration with the Quest 3 worn by an adult. Clearly visible vertical front pods distinguish it even with the faceplate viewed obliquely.",
+    "captured": "2025-02-05",
+    "control_id": "meta-quest-3"
+  },
+  {
+    "id": "quest2-display",
+    "role": "gallery",
+    "group": "kkpcw-quest2-store-20201018",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Oculus_Quest_2_-_2.jpg/960px-Oculus_Quest_2_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oculus_Quest_2_-_2.jpg",
+    "source_sha256": "b55d2b747d09df6c3d2a94b4d4c9fff732ec7e617528b95f6ffaba757d561dbc",
+    "credit": "KKPCW",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "Older same-family white headset with small separate cameras near the corners and a similar physical retail display view. The second angle is the same session.",
+    "captured": "2020-10-18",
+    "control_id": "meta-quest-2"
+  }
+]

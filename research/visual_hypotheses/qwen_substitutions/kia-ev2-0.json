@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the front grille with the front grille of object A.",
+    "seconds": 1.321939100000236,
+    "tokens": 13
+  },
+  "permuted": {
+    "text": "Replace the rear bumper of B with the front bumper of A.",
+    "seconds": 1.4409719999994195,
+    "tokens": 14
+  }
+}

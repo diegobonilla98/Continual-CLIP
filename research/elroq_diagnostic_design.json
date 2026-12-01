@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "status": "exploratory_single_review",
+  "target": "Škoda Elroq",
+  "revealed": "2024-09-25",
+  "reveal_source": "https://www.skoda-storyboard.com/en/press-releases/skoda-auto-releases-teaser-of-all-new-elroq-announces-world-premiere-details/",
+  "production_reference": {
+    "date": "2024-10-01",
+    "url": "https://www.skoda-storyboard.com/en/press-releases/world-premiere-of-the-all-new-skoda-elroq-press-materials-and-highlight-video-available/"
+  },
+  "scope": "Production Elroq exterior. Exclude the Enyaq, Epiq, and standalone styling illustrations.",
+  "design_notes": [
+    "One reviewer screened visible identity and source records before scoring. Group IDs refer to provisional capture sessions.",
+    "Use two held-out target groups and a fixed gallery of four close controls. Average all eligible 1-, 3- and 5-shot choices inside each split. Gallery splits share photos.",
+    "Photographer credit can repeat across dates and events. Auto show editions, time and documented locations support source grouping.",
+    "Both original RGB and grayscale images are scored. Grayscale preserves license-plate text, event graphics and foreground layout.",
+    "Prompts were drafted before scoring these identities. The weight and kernel beta are fixed at the existing demonstration values."
+  ],
+  "prompts": {
+    "real_name": "a photo of a Škoda Elroq",
+    "coarse": "a photo of a Škoda electric SUV",
+    "detailed": "a photo of a compact Škoda electric SUV with a narrow dark strip between high lights, separate low front headlamp clusters, pronounced wheel arches and a short upright tail",
+    "attributes": [
+      "a photo of a compact Škoda electric SUV with a narrow dark strip linking the upper front lights",
+      "a photo of a Škoda electric SUV with a second set of rectangular front headlamps mounted low",
+      "a photo of a compact Škoda electric SUV with dark wheel arch surrounds and a short upright tail"
+    ]
+  },
+  "exclusions": {
+    "asset-5b4cb42411c95d4d0078": "The car is too distant at the cycling race to support exact identification.",
+    "asset-2b8e0443d9b45733f858": "Wide street scene with multiple cars. The target covers little of the image.",
+    "asset-4e22f41b26323c822165": "Cargo compartment without the exterior.",
+    "asset-52c7e1efa2bf3aeca3a2": "Dashboard only."
+  },
+  "photos": [
+    {
+      "id": "asset-003ac24e91fa58b41a74",
+      "sha256": "003ac24e91fa58b41a7450a7b52f33ded8812e6be2d0a79812ed469644cdb268",
+      "date": "2025-05-31",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_MYLE_Festival_2025_DSC_9471.jpg",
+      "role": "positive",
+      "group": "myle-festival-2025",
+      "evidence": "Original MYLE Festival photo. The visible blue Elroq has event livery."
+    },
+    {
+      "id": "asset-4ef88db2d62bc7b9e633",
+      "sha256": "4ef88db2d62bc7b9e633223e4943264ea649b9f46be49252af5b92a48fdc340e",
+      "date": "2024-11-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_Auto_Zuerich_2024_DSC_6555.jpg",
+      "role": "positive",
+      "group": "auto-zurich-2024",
+      "evidence": "Own work at Auto Zürich in 2024. Rear three-quarter view with a model plate."
+    },
+    {
+      "id": "asset-72e1a3ea5b9fbfef98b5",
+      "sha256": "72e1a3ea5b9fbfef98b5af5a7874a7ce09baae8af943c5baac937af5475dcd14",
+      "date": "2025-05-16",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq.jpg",
+      "role": "positive",
+      "group": "jakub-elroq-may2025-street",
+      "evidence": "The own-work source identifies Elroq. It shows a rear street view outside the event sessions."
+    },
+    {
+      "id": "asset-15f34b5f5a3e52f332b5",
+      "sha256": "15f34b5f5a3e52f332b56277a0265e231e8783190ac40af3249becf8d41f90aa",
+      "date": "2025-10-29",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auto_2025,_Zurich_(20251029-P1074368).jpg",
+      "role": "positive",
+      "group": "auto-zurich-2025",
+      "evidence": "Own work from Auto Zürich in 2025, a different edition from the November 2024 capture. The body and lower lamps are visible."
+    },
+    {
+      "id": "asset-71d6496f51111cd21af3",
+      "sha256": "71d6496f51111cd21af37533fc8df3694cddb83914740a60ec672057abfd5c12",
+      "date": "2026-09-27",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-09-27_Hofer_Herbstmarkt_2026_HOF9196_RAW-Export.png",
+      "role": "positive",
+      "group": "hof-autumn-market-2026",
+      "evidence": "Own-work source identifies the Hof Autumn Market. The subject is labeled Elroq on its plate and its front matches the Elroq production exterior."
+    },
+    {
+      "id": "asset-7b53aec27f6c39f1ac4c",
+      "sha256": "7b53aec27f6c39f1ac4c903ad4be40b56706184465c9a85d9a00d4ab80c88ea4",
+      "date": "2026-02-24",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq,_WAW.jpg",
+      "role": "positive",
+      "group": "raf-elroq-warsaw-2026",
+      "evidence": "Source records an Elroq in Warsaw, with a clear street view of the production front."
+    },
+    {
+      "id": "asset-c496c467c5ab7de7f868",
+      "sha256": "c496c467c5ab7de7f8680b90f8326c9ab268ac3ee5be3d44ea3011c745026ea0",
+      "date": "2025-02-09",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Elroq_85_%E2%80%93_f_09022025.jpg",
+      "role": "positive",
+      "group": "m93-elroq-february-2025",
+      "evidence": "Own-work February capture of an Elroq 85. The body is visible from the front and side."
+    },
+    {
+      "id": "asset-c1151dcc0f70316b5788",
+      "sha256": "c1151dcc0f70316b57885c9011bb167330e4d4d5a692492542799fbdf06f4948",
+      "date": "2021-04-18",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_IMG_4130.jpg",
+      "role": "control",
+      "group": "migl-stuttgart-enyaq-april2021",
+      "evidence": "Source identifies the original Enyaq in Stuttgart-Vaihingen. Rear view is a near-model control for Elroq rear shots."
+    },
+    {
+      "id": "asset-517ef62f61e501579d45",
+      "sha256": "517ef62f61e501579d4550c3583c82e43361276375d2827e919e59a1f07a8aa4",
+      "date": "2021-06-18",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_1.jpg",
+      "role": "control",
+      "group": "calreyn-original-enyaq-june2021",
+      "evidence": "Own work from 2021. Its tall closed grille panel and headlamp shape match the original Enyaq front."
+    },
+    {
+      "id": "asset-085fdd5dc9507d11c46e",
+      "sha256": "085fdd5dc9507d11c46e3a8c208cbf8c0e04a8802819d557d0d1c6b1fa8bb5e3",
+      "date": "2025-03-16",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025_%C5%A0koda_Enyaq_DSC_8029.jpg",
+      "role": "control",
+      "group": "migl-facelift-enyaq-esslingen-2025",
+      "evidence": "Own work in Esslingen. The newer Enyaq shares the narrow upper front strip with Elroq."
+    },
+    {
+      "id": "asset-a7c0f9da1f48dc130b8b",
+      "sha256": "a7c0f9da1f48dc130b8bd826aabedc4cb9ff5ba74d1cbb6d29824d9b2cb20779",
+      "date": "2025-06-13",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025_Enyaq_iV.jpg",
+      "role": "control",
+      "group": "ssu-facelift-enyaq-june2025",
+      "evidence": "Own-work June 2025 photo of a facelift Enyaq. Indoor showroom and front three-quarter angle."
+    }
+  ]
+}

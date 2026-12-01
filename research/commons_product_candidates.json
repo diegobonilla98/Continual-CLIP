@@ -1,0 +1,3533 @@
+{
+  "fetched_utc": "2026-11-30T10:10:55.039898+00:00",
+  "date_cutoff": "2023-12-31",
+  "purpose": "unadjudicated candidate inventory; credits are not verified sources or relevance labels",
+  "endpoint": "https://commons.wikimedia.org/w/api.php",
+  "categories": {
+    "Apple Vision Pro": {
+      "raster_files": 66,
+      "metadata_candidates": 63,
+      "distinct_credit_strings": 13,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Apple Vision Pro logo.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_logo.png",
+          "commons_sha1": "61a560da285a4c97a91852ef3ae3b0f3de1643ab",
+          "artist": "Apple Inc.",
+          "declared_capture": "2023-06-05",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:AR- Apple Vision Pro (2023).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:AR-_Apple_Vision_Pro_(2023).png",
+          "commons_sha1": "c62eae7e8cdc97bad0e8e2cf17e5d362e6c5dab4",
+          "artist": "Steve Zhang",
+          "declared_capture": "2023-06-13",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Apple Vision Pro with charger.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_with_charger.jpg",
+          "commons_sha1": "96b1818903414f8c2927e8d2bbda46e2312f44ab",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:49:22",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro charger.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_charger.jpg",
+          "commons_sha1": "233bfe7165ab683e9141cc30e6b11bd106ecece5",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:48:56",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro-2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro-2.jpg",
+          "commons_sha1": "862bb5e80458591b5e35c9216b85f21bd972c5f7",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:48:50",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro device product display table at Apple Sotre.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_device_product_display_table_at_Apple_Sotre.jpg",
+          "commons_sha1": "706fe6d198f3d986dd340f403ee0fc5ab5d79e0f",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:50:34",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:The clear glass of Apple Vision Pro.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:The_clear_glass_of_Apple_Vision_Pro.jpg",
+          "commons_sha1": "fda8eaaad8ab44c98bd20d9c972463c45ca6836c",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:49:03",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:The outer glass of Apple Vision Pro.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:The_outer_glass_of_Apple_Vision_Pro.jpg",
+          "commons_sha1": "6b1d367e25740717619d19591040fe7879a48e3f",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:48:37",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:The outer glass of Apple Vision Pro - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:The_outer_glass_of_Apple_Vision_Pro_-_2.jpg",
+          "commons_sha1": "2596060bd4cab52b0f29cfe607adb1b8a9c4401d",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-02-03 14:48:31",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro with charger (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_with_charger_(cropped).jpg",
+          "commons_sha1": "74146a73c771f0df8b5c1746377266fed65dc246",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "3 February 2024, 14:49:22",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Apple Vision Pro 1 2024-02-09.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_1_2024-02-09.jpg",
+          "commons_sha1": "7abbea2a304bb94407fa01d972110a9890176bf1",
+          "artist": "Fastily",
+          "declared_capture": "2024-02-05 17:45:07",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro 1 2024-02-16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_1_2024-02-16.jpg",
+          "commons_sha1": "73553fa60fca1efc96fd6aaf0fdb41929d2e6a67",
+          "artist": "Fastily",
+          "declared_capture": "2024-02-14 17:13:25",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro 2 2024-02-16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_2_2024-02-16.jpg",
+          "commons_sha1": "bbe88fffbb0991524b303d6a980ed9660a4e7f75",
+          "artist": "Fastily",
+          "declared_capture": "2024-02-14 17:13:19",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro 3 2024-02-16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_3_2024-02-16.jpg",
+          "commons_sha1": "8eefd91d3c39d62b7ca67aca79656349ba3694ef",
+          "artist": "Fastily",
+          "declared_capture": "2024-02-14 17:13:12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro on display.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_on_display.jpg",
+          "commons_sha1": "a624c478a662ec4caef70685f24b08d46aa3c0fa",
+          "artist": "Seasider53",
+          "declared_capture": "2024-04-19 19:17:24",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Battery connector.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Battery_connector.jpg",
+          "commons_sha1": "35556c8c993d75185dd09578226c0693fc024bbc",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:57:10",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Adapter.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Adapter.jpg",
+          "commons_sha1": "8eb72be8322a410217ae36d15ded0b4e6d50af1b",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:59:34",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Battery.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Battery.jpg",
+          "commons_sha1": "7d1afe29ea3502905278bd69eab1994b6a7434a2",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:56:51",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Bottom 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Bottom_2.jpg",
+          "commons_sha1": "1831d8a7c8570a6f487daabf36baee798ceddf7d",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:20:00",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Cover back.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Cover_back.jpg",
+          "commons_sha1": "59caee2a3de222bc667946a526df8e0e1200ae09",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:56:16",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Bottom.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Bottom.jpg",
+          "commons_sha1": "cd8257fd93f3bd58dbc441e6dec3fdca68298f92",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:05:00",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Cover.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Cover.jpg",
+          "commons_sha1": "d4eab31026de1734a41e2eff58d09a31abdbd3c0",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:56:05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Digital crown.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Digital_crown.jpg",
+          "commons_sha1": "9485f0a061f813b5fbdb9be81141e60777884bd7",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:20:17",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Dual loop band.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Dual_loop_band.jpg",
+          "commons_sha1": "32630887ff390452cde73ffd3e4c5cd91eda1690",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:04:15",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Eyes.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Eyes.jpg",
+          "commons_sha1": "49918e0d1e0a342d4c3d4bec1d7e6e5fb212e133",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:47:26",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Facing left.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Facing_left.jpg",
+          "commons_sha1": "0e2ee43bf1362fbb2baf7d597b15fb7271d77771",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:14:10",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Facing right portrait.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Facing_right_portrait.jpg",
+          "commons_sha1": "355fe1bb468625af97fb6a010eea01d0452f0cf4",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:21:02",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Front detail.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Front_detail.jpg",
+          "commons_sha1": "5af668cf3d9321611f64e686afdaf4728092a6cb",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:05:11",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Facing right.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Facing_right.jpg",
+          "commons_sha1": "4b8bd8ff0d2c736da3d4dae9daeb1e940fb5cd5d",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:13:49",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Front screen.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Front_screen.jpg",
+          "commons_sha1": "49f723327970d5223662993af2bf6192338b8934",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:17:43",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Goggles 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Goggles_1.jpg",
+          "commons_sha1": "f04addf744e6c1aef55c0989a8c7a418b215d258",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:15:31",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro for demo in Apple Store Nagoya - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_for_demo_in_Apple_Store_Nagoya_-_2.jpg",
+          "commons_sha1": "6aac56b28d9074fb72fdafe7819011a050dc58a8",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 20:03:08",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_1.jpg",
+          "commons_sha1": "fc82e828018fa08e4a83e642c6792a12ad8db516",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:39:02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro for demo in Apple Store Nagoya - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_for_demo_in_Apple_Store_Nagoya_-_1.jpg",
+          "commons_sha1": "958eed5d89edede4b919773a20f8991de6eb98fa",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 20:02:34",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_2.jpg",
+          "commons_sha1": "820373c300e0ae263a700cb1495cf590ee4fc57a",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:39:08",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_3.jpg",
+          "commons_sha1": "e8ae2de07193a281987e636c285116ef3b13da18",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:39:16",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 4.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_4.jpg",
+          "commons_sha1": "46e9671893a671f05657d5b5a532f63d5da7c515",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:39:20",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 6.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_6.jpg",
+          "commons_sha1": "2bddae3baaffadbbe042d0c3ab0750fa52384c6a",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:40:55",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro in Apple Store Nagoya - 5.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_in_Apple_Store_Nagoya_-_5.jpg",
+          "commons_sha1": "b16e649cda862bd6b3355602268e88dad4f35cc1",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:40:03",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Battery of Apple Vision Pro.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Battery_of_Apple_Vision_Pro.jpg",
+          "commons_sha1": "3a19dd99ce2d7d0a35c02ac2573cc8394446c430",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-07-07 18:40:58",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:At London 2024 395.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:At_London_2024_395.jpg",
+          "commons_sha1": "3b70ff1315cf459d632d9454ab9aa2c47d0259a1",
+          "artist": "Photograph by Mike Peel ( www.mikepeel.net ).",
+          "declared_capture": "2024-10-13",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:At London 2024 396.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:At_London_2024_396.jpg",
+          "commons_sha1": "31ecb735c4100d8123585c28e6c61bf47a257250",
+          "artist": "Photograph by Mike Peel ( www.mikepeel.net ).",
+          "declared_capture": "2024-10-13",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro on display in Toronto, Canada - Aug 2024.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_on_display_in_Toronto,_Canada_-_Aug_2024.jpg",
+          "commons_sha1": "5cae0d0c6b7d79b69a54b5fe1eabd2dec713888c",
+          "artist": "LR.127",
+          "declared_capture": "2024-08-31",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro on a Table.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_on_a_Table.jpg",
+          "commons_sha1": "e0b2127974dbabd09140b770b3c73adb78add0ce",
+          "artist": "Horaciotorrendell",
+          "declared_capture": "2025-06-18",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro at Fairview Mall Apple Store, June 16 2025.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_at_Fairview_Mall_Apple_Store,_June_16_2025.jpg",
+          "commons_sha1": "37971a7a3639b92eb989bf769d0997c74ea85dee",
+          "artist": "Dillan Payne",
+          "declared_capture": "2025-06-16 18:34:05",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro with Solo Knit Band.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_with_Solo_Knit_Band.jpg",
+          "commons_sha1": "0db7f3f4ae2dfd37b231660ff548aa2fbbfe3303",
+          "artist": "BobSmith810",
+          "declared_capture": "2024-02-16 19:56:52",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro (M5, 2025) with Dual Knit Band on Display.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_(M5,_2025)_with_Dual_Knit_Band_on_Display.jpg",
+          "commons_sha1": "f3b86d7b73faee5709a0b6f1b3d5d250a61d26b1",
+          "artist": "AzureSaturn",
+          "declared_capture": "2025-12-23",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Vision Pro (M5, 2025) with Dual Knit Band on Display (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_(M5,_2025)_with_Dual_Knit_Band_on_Display_(cropped).jpg",
+          "commons_sha1": "0a7996bb681970824600738ebd002671d0a42763",
+          "artist": "AzureSaturn",
+          "declared_capture": "2025-12-23",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Goggles 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Goggles_2.jpg",
+          "commons_sha1": "88d952f37c1095d9c488dd82c8ae15c8c272d273",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:15:45",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Light seal.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Light_seal.jpg",
+          "commons_sha1": "e51171bb81179d64f539093becf534f7f27023ee",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:57:48",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Light Seal Cushion.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Light_Seal_Cushion.jpg",
+          "commons_sha1": "6efe6b53f9b83cb63e7de6e8f3fd1f567ccea56f",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:03:05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Side left.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Side_left.jpg",
+          "commons_sha1": "ae51ddba5e65c5d7bbf2330a759707bc9388f69b",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:18:29",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Side right.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Side_right.jpg",
+          "commons_sha1": "efd96fd0de1fd25b3f3c4beccad9f11fdee64009",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:18:08",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Power connector.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Power_connector.jpg",
+          "commons_sha1": "55e8f1ac56518d35dfb2cd120b37d1aafc6c1aea",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:05:40",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Solo Knit Band 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Solo_Knit_Band_1.jpg",
+          "commons_sha1": "525f5cb7e9bf20367b86af9983f6f81379da4ff0",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:58:45",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Solo Knit Band 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Solo_Knit_Band_2.jpg",
+          "commons_sha1": "f44dcd1be5c174c7927b1d08a1a31ccae2cb031b",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:58:58",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Top 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Top_2.jpg",
+          "commons_sha1": "a744c93377ffd9f82aeed95b939885514efb4df9",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:19:52",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Top button.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Top_button.jpg",
+          "commons_sha1": "4d0654a1bd7ae9e793082de7e89a7624c62c2ffc",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:20:26",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Travel case closed.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Travel_case_closed.jpg",
+          "commons_sha1": "e3f6d5b19429fec218819b8a09d2717c806ff197",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:01:10",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Top.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Top.jpg",
+          "commons_sha1": "d3b88b406f3f3f04f2228ec454dd905b7310b0ef",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:04:46",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Travel case filled.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Travel_case_filled.jpg",
+          "commons_sha1": "12dc97843840e761588e30504eb293159d320f5a",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:02:09",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Travel pouch.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Travel_pouch.jpg",
+          "commons_sha1": "572a8bc7d32393d23a347c6476cbca7344b19e15",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:00:07",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Travel case inside.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Travel_case_inside.jpg",
+          "commons_sha1": "cf214704023e379287f85e991047cf8b605a00be",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 11:00:57",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Vision Pro - Vision Pro - Light seal 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Vision_Pro_-_Vision_Pro_-_Light_seal_2.jpg",
+          "commons_sha1": "e96cdfd7c221b17e9b95cd3b4f80d210fec98a88",
+          "artist": "Hay Kranen",
+          "declared_capture": "2024-04-26 10:57:55",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:VisionOS 2 Logo.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:VisionOS_2_Logo.png",
+          "commons_sha1": "0faf8a288c2974916a3d1ca452b286b388b3dee9",
+          "artist": "Apple Inc.",
+          "declared_capture": "2024-06-21",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:VisionOS 26.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:VisionOS_26.png",
+          "commons_sha1": "00506d60adfd40b3e154e77249010ae584a7a86c",
+          "artist": "Nikopol-h",
+          "declared_capture": "2025-06-18",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Meta Quest 3S": {
+      "raster_files": 7,
+      "metadata_candidates": 7,
+      "distinct_credit_strings": 4,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Meta Quest 3S.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S.jpg",
+          "commons_sha1": "d15865d8f0c494a6ea97cb926a8c8a6a325005d7",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-11-23 19:31:37",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3s with controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3s_with_controllers.jpg",
+          "commons_sha1": "cb89c69af705aecbcbbe18cb69d30e947ad3f5ce",
+          "artist": "Loafhouse",
+          "declared_capture": "2024-12-31 20:00:17",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3S Display Unit.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_Display_Unit.jpg",
+          "commons_sha1": "45d1c608da6c8d29d239272fc23453d5d5691d06",
+          "artist": "WiiBoi",
+          "declared_capture": "2025-02-09 20:16:13",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3S controllers.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_controllers.jpg",
+          "commons_sha1": "82b2509b630975c86c12457315c5e9190df73769",
+          "artist": "Jakub T. Jankiewicz",
+          "declared_capture": "2025-09-21 14:57:23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3s with inner box.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3s_with_inner_box.jpg",
+          "commons_sha1": "abf69b91a896de17b7391e5e8407d63834a421ad",
+          "artist": "Jakub T. Jankiewicz",
+          "declared_capture": "2025-09-21 14:56:52",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3S left side.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_left_side.jpg",
+          "commons_sha1": "11337e228df3e9db023cff303acbbb203597d2a1",
+          "artist": "Jakub T. Jankiewicz",
+          "declared_capture": "2025-09-21 14:58:00",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Meta Quest 3S right side.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3S_right_side.jpg",
+          "commons_sha1": "aeafa11b8f017f489f4673df0bb2a1e903c44ba0",
+          "artist": "Jakub T. Jankiewicz",
+          "declared_capture": "2025-09-21 14:58:24",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Nintendo Switch 2": {
+      "raster_files": 106,
+      "metadata_candidates": 90,
+      "distinct_credit_strings": 15,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.35.490.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.35.490.png",
+          "commons_sha1": "1773755dfe230a188e112df9608db0157a389c52",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.36.989.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.36.989.png",
+          "commons_sha1": "bd92ebbd7a5f867f5cf5ff0ca05db8917e0880ec",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.39.085.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.39.085.png",
+          "commons_sha1": "8de3f021ee9cde197e2826715a30249381ef267e",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.41.120.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.41.120.png",
+          "commons_sha1": "d4b91da10b59532f6b087029ad03772f5df36a32",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.58.765.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.58.765.png",
+          "commons_sha1": "2589626f078ba4af6c694679e5a5d26ac7a1811d",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.45.232.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.45.232.png",
+          "commons_sha1": "5254f9fc9581a2141f384da8c23f6313e9faaf6b",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.01.03.147.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.01.03.147.png",
+          "commons_sha1": "c87717dbc1ece9a26d7c313f6a371a76e591844c",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.01.55.901.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.01.55.901.png",
+          "commons_sha1": "6bfe64c9ff8272effc34cb00de0a56b60b564702",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.01.04.094.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.01.04.094.png",
+          "commons_sha1": "0f5e906816e9511e085db8203ca25919afbf7105",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.02.28.764.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.02.28.764.png",
+          "commons_sha1": "b20c4c2bb1f7fc845ceb0ec3c909f5a8ba1b20c8",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.02.31.393.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.02.31.393.png",
+          "commons_sha1": "fa2c75a79166a411f0e5cb00f8700afb93722197",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.04.32.058.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.04.32.058.png",
+          "commons_sha1": "b71c5072efc546381629f474bcd9320d613f64f0",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.04.50.461.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.04.50.461.png",
+          "commons_sha1": "714e9f152f513d59b0b28c4cb56b8760dbe70fad",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.06.42.197.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.06.42.197.png",
+          "commons_sha1": "d41d685f32af15758d00e13938a0205250e36b37",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.04.36.001.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.04.36.001.png",
+          "commons_sha1": "cb45826ba9657fca553621dc3279f2ccc6eed845",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.26.51.122.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.26.51.122.png",
+          "commons_sha1": "5c0ec5878c1f02a3c8858a1b873dfb624c1b1fcb",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.30.35.907.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.30.35.907.png",
+          "commons_sha1": "ef93754e4b3d3a271b8216041c2d4065c5ee9900",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.35.01.443.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.35.01.443.png",
+          "commons_sha1": "c27901833656b88854ff1fbff78ecad0f42a0fb1",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54431639637.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54431639637.jpg",
+          "commons_sha1": "fb47d98509e73b43435cf17cacf1ae5a6790ea0f",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 13:37:31",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54432490841.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54432490841.jpg",
+          "commons_sha1": "77ac31cf8d4b702bafb1044ff76a9baf043da28c",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 13:37:30",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.39.085 (cropped).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.39.085_(cropped).png",
+          "commons_sha1": "c0077c761489e37f659d931c04803ceb1b1b0815",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:I ACTUALLY Played The Nintendo Switch 2 (Hands On Preview) videoplayback-00.00.39.085 (cropped, transparent background).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:I_ACTUALLY_Played_The_Nintendo_Switch_2_(Hands_On_Preview)_videoplayback-00.00.39.085_(cropped,_transparent_background).png",
+          "commons_sha1": "f5cb0b4f10924acfec6824cc696b93c18d3bb85e",
+          "artist": "PhillyBeatzU",
+          "declared_capture": "2025-04-04",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54432490851.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54432490851.jpg",
+          "commons_sha1": "2f68090dd5b5be73846a8fd8a19cf1984a7d84c4",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 13:37:30",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54432810326.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54432810326.jpg",
+          "commons_sha1": "4bc4b24aafe9f0d0b07a6d443c0cb1420004d7e2",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:52",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54433004044.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54433004044.jpg",
+          "commons_sha1": "99331355a31958d5666613a24e5d76d6879a1a37",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:53",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54431955622.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54431955622.jpg",
+          "commons_sha1": "dd1e53f7358182b51e9d82a6e0df2009fc70a227",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:48",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54432810206.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54432810206.jpg",
+          "commons_sha1": "8d4c3515478e731c73733b1c9708b9b41156ea93",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:48",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 54433004044 (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_54433004044_(cropped).jpg",
+          "commons_sha1": "9337c56936b3c82390336d5e4ad1bf548fd59b1f",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:53",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4495 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4495_RAW-Export.png",
+          "commons_sha1": "8b0e03ae762204e948baf9be11d2341e4a60ab12",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4484 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4484_RAW-Export.png",
+          "commons_sha1": "8d69ee8c2140c7d497d5bbe59cffe65becdb25d6",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4489 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4489_RAW-Export.png",
+          "commons_sha1": "1a4e12b27da9947a2ad5b4303a353d2e746da0f9",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4501 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4501_RAW-Export.png",
+          "commons_sha1": "87e65ef3c8ea802feda7131744bc9b2719ad6d21",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Dreifaltigkeit der Nintendo Switch (2) 20250606 HOF5608 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Dreifaltigkeit_der_Nintendo_Switch_(2)_20250606_HOF5608_RAW-Export.png",
+          "commons_sha1": "ae6d5dbaa47d619531931549fbb6c990609988a8",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Hong Kong Tramways 64(113) to Kennedy Town 07-06-2025.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_64(113)_to_Kennedy_Town_07-06-2025.jpg",
+          "commons_sha1": "0628418d6361e37f3c7b11d22bee76bc7bf683db",
+          "artist": "LN9267",
+          "declared_capture": "2025-06-07 13:50:31",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 1+2 20250606 HOF5639 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_1%2B2_20250606_HOF5639_RAW-Export.png",
+          "commons_sha1": "624a685154f8167fc4cd67746704733d0f39eb6e",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 1+2 20250606 HOF5641 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_1%2B2_20250606_HOF5641_RAW-Export.png",
+          "commons_sha1": "39d0bbebedeb4604e47f4e36f38f55d75f17c259",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 (54572259061).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_(54572259061).jpg",
+          "commons_sha1": "791506742f0969aa1de81de557185e5d509ca963",
+          "artist": "Masahiko OHKUBO",
+          "declared_capture": "2025-06-07",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_1.jpg",
+          "commons_sha1": "020fcb159367abe074fc6a7fef59acb05615ad11",
+          "artist": "Kyu3a",
+          "declared_capture": "4 July 2025, 21:28:19",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_-_2.jpg",
+          "commons_sha1": "8e06d529150f2ed7a21eeaa80bed68f337f642de",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-07-04 21:28:03",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:InclusiveGameLab Current Console Generation CC-BY-SA.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Current_Console_Generation_CC-BY-SA.jpg",
+          "commons_sha1": "300a44f57532d44ba442f51643b7337f01196154",
+          "artist": "InclusiveGameLab",
+          "declared_capture": "2026-02-23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:InclusiveGameLab Person-in-Wheelchair-Playing-Mario-Kart-World 02 CC-BY-SA.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-in-Wheelchair-Playing-Mario-Kart-World_02_CC-BY-SA.jpg",
+          "commons_sha1": "5b1ec7dede22ae93eb01d301474589632a85eaaa",
+          "artist": "InclusiveGameLab",
+          "declared_capture": "2026-02-23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:InclusiveGameLab Person-in-Wheelchair-Playing-Mario-Kart-World 01 CC-BY-SA.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-in-Wheelchair-Playing-Mario-Kart-World_01_CC-BY-SA.jpg",
+          "commons_sha1": "8880999b776e08207c6a1020dc7c3d317fc44ff2",
+          "artist": "InclusiveGameLab",
+          "declared_capture": "2026-02-23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:2026-04-15 Tomodachi Life Wo Tr\u00e4ume wahr werden HOF5759 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:2026-04-15_Tomodachi_Life_Wo_Tr%C3%A4ume_wahr_werden_HOF5759_RAW-Export.png",
+          "commons_sha1": "e48c1c567de9a7071668b7baf334e38aa4510b1a",
+          "artist": "PantheraLeo1359531 \ud83d\ude3a ( talk )",
+          "declared_capture": "2026-04-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Inside of Switch 2 Dock.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Inside_of_Switch_2_Dock.jpg",
+          "commons_sha1": "899288353f1f879955e2c86173f4823df638012a",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:51:31",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Game card slot of Switch 2 - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Game_card_slot_of_Switch_2_-_1.jpg",
+          "commons_sha1": "3bf60a0aae349eb16589a19b4491bf63b556442a",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:38:16",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Child plays video game on Nintendo Switch while sitting on a couch.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Child_plays_video_game_on_Nintendo_Switch_while_sitting_on_a_couch.jpg",
+          "commons_sha1": "2765950b35611b84de72d5aaeb1d8037e7c78be4",
+          "artist": "Shixart1985",
+          "declared_capture": "2026-06-06 12:48:59",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 GameCube Controller and Joy-con wheels.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_GameCube_Controller_and_Joy-con_wheels.jpg",
+          "commons_sha1": "a2db1a13d47f8c3127c44b8bacbcd518a3734284",
+          "artist": "matt beat",
+          "declared_capture": "2025-04-05 17:23:44",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4599 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4599_RAW-Export.png",
+          "commons_sha1": "60cfb177bb8da262ac1ae0b4ca56785052e8a655",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4674 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4674_RAW-Export.png",
+          "commons_sha1": "00a63f0cc0db329dae630c8d15f3a8e92ddd515d",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4677 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4677_RAW-Export.png",
+          "commons_sha1": "07c53b64bbaddd541d251913d425cb239f003e6b",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4681 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4681_RAW-Export.png",
+          "commons_sha1": "08ac94e93a33a4b289e1133d1b903691e1977bd8",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4687 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4687_RAW-Export.png",
+          "commons_sha1": "cdf47806c25ce197aedba89fb2295e43715995d8",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4715 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4715_RAW-Export.png",
+          "commons_sha1": "4c732351ca642fe1da7ea7fc70f6979cd4599e75",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4735 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4735_RAW-Export.png",
+          "commons_sha1": "a17416a20c7d39f12f633e4477a2eef7160e359e",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4739 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4739_RAW-Export.png",
+          "commons_sha1": "fb937647d84dadf439fc9e37a85806d54865f816",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4745 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4745_RAW-Export.png",
+          "commons_sha1": "803465c846b40b9709a8f04a5c22f5070a2835fd",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4747 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4747_RAW-Export.png",
+          "commons_sha1": "cfd4030a01651bed27a1536e4ffc2032998affed",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4758 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4758_RAW-Export.png",
+          "commons_sha1": "ef9c40b1480e0ce2c423c5a6a61aa2544356e1a2",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4954 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4954_RAW-Export.png",
+          "commons_sha1": "51cf00e039da6737cd2c685ec2c2af889f982711",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 console in handheld mode.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_console_in_handheld_mode.png",
+          "commons_sha1": "725c667d0ebd4e29cb0fbf308499cfdffee09101",
+          "artist": "AOMAF2024 from Wedel, Germany",
+          "declared_capture": "2025-06-05",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5616 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5616_RAW-Export.png",
+          "commons_sha1": "12c0256a58e06b7c22d93b885e4c00800698acab",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5611 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5611_RAW-Export.png",
+          "commons_sha1": "7616bcc4d8fb3d99c0cf3834a9ed01a49452a5ac",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5620 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5620_RAW-Export.png",
+          "commons_sha1": "6689a16648337da9ec43cb5186e5458cd4a4b80d",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5626 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5626_RAW-Export.png",
+          "commons_sha1": "8ff12255801f20b1994d193661ca0b6f66c12ac8",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5627 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5627_RAW-Export.png",
+          "commons_sha1": "2f3a59272d1e8f35b4e23e3215f078eef12191f1",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5628 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5628_RAW-Export.png",
+          "commons_sha1": "91631dce41d2588eb45c42897d96e24761516944",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5629 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5629_RAW-Export.png",
+          "commons_sha1": "3b6f6e09e4fc069bc8d6e3264f09a4150b45b110",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250606 HOF5630 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250606_HOF5630_RAW-Export.png",
+          "commons_sha1": "595c9c4f19a419768dac213b07d9f5270655d33c",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Konsole IR 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Konsole_IR_20250606.png",
+          "commons_sha1": "f71f70451709fcdbe2973d1ddca1bf945fd74eaa",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 in Docking Console.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Docking_Console.jpg",
+          "commons_sha1": "17b46c3cd7da0c9576e1aede61cf043fcac719aa",
+          "artist": "Crisco 1492",
+          "declared_capture": "2025-06-06 17:16:45",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 in Handheld Mode.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+          "commons_sha1": "211c57e540cf50159bb3545859f1ad3d7bac0ebf",
+          "artist": "Crisco 1492",
+          "declared_capture": "2025-06-06 17:02:14",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 in mode \"handheld\".png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_mode_%22handheld%22.png",
+          "commons_sha1": "1f984901fa20e42e8fbc073c43cb7d9cb973e869",
+          "artist": "AOMAF2024 from Wedel, Germany",
+          "declared_capture": "2025-06-05",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 nach erstem Start 20250606 HOF5645 RAW-Export.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_nach_erstem_Start_20250606_HOF5645_RAW-Export.png",
+          "commons_sha1": "60e9772313a0270910e1a064a3b348e9bc69286c",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Konsole IL 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Konsole_IL_20250606.png",
+          "commons_sha1": "0404c75e3d0f79e27099924f1be7c24240621fdc",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Konsole VR 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Konsole_VR_20250606.png",
+          "commons_sha1": "a18b04b76758a1435cd5b398c52d2520ca3b8ff1",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Konsole VL 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Konsole_VL_20250606.png",
+          "commons_sha1": "e18d2a4c3a09f2b41b643c81971fdbaa179e4e7c",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 \u2013 Tischmodus 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606.png",
+          "commons_sha1": "cbc4cc6348004d456666af8a1f826b484e0ed68b",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 \u2013 Tischmodus 20250606 02.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606_02.png",
+          "commons_sha1": "5cb67113eb3b3c6da1e850ca59147a727ab8832d",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 handheld mode - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_handheld_mode_-_2.jpg",
+          "commons_sha1": "0663f183840062c3984d2ab0c0a6c0215b99fd37",
+          "artist": "Kyu3a",
+          "declared_capture": "5 July 2025, 21:30:00",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 handheld mode - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_handheld_mode_-_1.jpg",
+          "commons_sha1": "9a41192816e40d5a26fba32c8bf1e91d81e433ca",
+          "artist": "Kyu3a",
+          "declared_capture": "5 July 2025, 21:24:12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 im Elektrofachhandel 20250704.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_im_Elektrofachhandel_20250704.jpg",
+          "commons_sha1": "25968b55185b102a37d3a2dbcdcab0355b052ce1",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "4 July 2025 (according to Exif data)",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 preview at Jewel Changi Airport 20250713 155524.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_preview_at_Jewel_Changi_Airport_20250713_155524.jpg",
+          "commons_sha1": "c768455cba928393037c741e76d0060d1060a1e0",
+          "artist": "ZKang123",
+          "declared_capture": "2025-07-13 15:55:24",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 preview at Jewel Changi Airport 20250713 155445.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_preview_at_Jewel_Changi_Airport_20250713_155445.jpg",
+          "commons_sha1": "988cd2879665bd5b243bf78c18a6c241abe20a18",
+          "artist": "ZKang123",
+          "declared_capture": "2025-07-13 15:54:45",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 preview at Jewel Changi Airport 20250713 155457.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_preview_at_Jewel_Changi_Airport_20250713_155457.jpg",
+          "commons_sha1": "6fe6b357426f9fe40266a581aaa2000cf548fc0e",
+          "artist": "ZKang123",
+          "declared_capture": "2025-07-13 15:54:57",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 preview at Jewel Changi Airport 20250713 155515.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_preview_at_Jewel_Changi_Airport_20250713_155515.jpg",
+          "commons_sha1": "962bb60261b5ba08667d0a55db3b4fa0d5fb4eb4",
+          "artist": "ZKang123",
+          "declared_capture": "2025-07-13 15:55:15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 in Handheld Mode.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.png",
+          "commons_sha1": "b9376c5cbe1a8a68618a3de0da090ffc965a9eaf",
+          "artist": "Crisco 1492",
+          "declared_capture": "Taken on 6 June 2025, 17:02:14",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 20250605 HOF4745 RAW-Export (cropped).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_20250605_HOF4745_RAW-Export_(cropped).png",
+          "commons_sha1": "60939f1baf1bd2828bb808f2690e137b147c03da",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 NVIDIA SoC GMLX30-A1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_NVIDIA_SoC_GMLX30-A1.jpg",
+          "commons_sha1": "27965ed34681ceaf73d52e764e6fee63bf7f434e",
+          "artist": "Bechology",
+          "declared_capture": "2025-12-27 23:59:51",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 section from Gameline at SM Mall of Asia (2026-01-18).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_section_from_Gameline_at_SM_Mall_of_Asia_(2026-01-18).jpg",
+          "commons_sha1": "8631fe308562c4726163cf9a26fbfd3fb496f582",
+          "artist": "Wide Awake!",
+          "declared_capture": "2026-01-18 16:16:25",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 equipment at Nintendo Pop-Up Store London (2) - November 2025.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_equipment_at_Nintendo_Pop-Up_Store_London_(2)_-_November_2025.jpg",
+          "commons_sha1": "ee1ac4c6dcfe7187dec265f33701adb3d767ce98",
+          "artist": "Captain Galaxy",
+          "declared_capture": "14 November 2025",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 equipment at Nintendo Pop-Up Store London (1) - November 2025.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_equipment_at_Nintendo_Pop-Up_Store_London_(1)_-_November_2025.jpg",
+          "commons_sha1": "4eea12bf66b11530e4b0c9b98f81ac1dc26bcfcc",
+          "artist": "Captain Galaxy",
+          "declared_capture": "14 November 2025",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 MicroSD Express card slot - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_MicroSD_Express_card_slot_-_3.jpg",
+          "commons_sha1": "94f83bdc68c331d8cc12d21c53c4ebfa7b5cacee",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 07:23:54",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 MicroSD Express card slot - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_MicroSD_Express_card_slot_-_2.jpg",
+          "commons_sha1": "9ec79ec1028dbf3c9f3af281db9f3f83e548a312",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 07:24:35",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 MicroSD Express card slot - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_MicroSD_Express_card_slot_-_1.jpg",
+          "commons_sha1": "226e9d02778631c4d503b4b5cf06df99336c805e",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:54:02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Nintendo Switch 2 motherboard and NVIDIA SoC.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_motherboard_and_NVIDIA_SoC.jpg",
+          "commons_sha1": "326d48b6099aa939ae22a1af96efcab6778c529b",
+          "artist": "Bechology",
+          "declared_capture": "2026-06-15 04:46:38",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2 NVIDIA Tegra T239 SoC GMLX30-A1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_NVIDIA_Tegra_T239_SoC_GMLX30-A1.jpg",
+          "commons_sha1": "a87ed6526a4d5c7594ba088c0494f425c41301f2",
+          "artist": "Bechology",
+          "declared_capture": "2026-09-13 21:10:59",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Switch 1 vs Switch 2 Game Card.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Switch_1_vs_Switch_2_Game_Card.png",
+          "commons_sha1": "f0c7c6bdc793677bf1a5b578a7def8de6ca21126",
+          "artist": "Dscn1977",
+          "declared_capture": "2025-04-22",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Spieleequipment 20250605.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Spieleequipment_20250605.png",
+          "commons_sha1": "37ad6326313fce84d6e15f37b3a7e138a8e05c35",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-05",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Nintendo Switch 2-Konsole VR Kickstand 20250606.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2-Konsole_VR_Kickstand_20250606.png",
+          "commons_sha1": "972cca05fb8ae55c262b775d2ae9c21ebaca474b",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-06",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u00d6ffnungen f\u00fcr Hitze durch die GPU (Nintendo Switch 2) 20250607.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%C3%96ffnungen_f%C3%BCr_Hitze_durch_die_GPU_(Nintendo_Switch_2)_20250607.png",
+          "commons_sha1": "59483e8d26e91e382dccb23990c32521bb023674",
+          "artist": "PantheraLeo1359531",
+          "declared_capture": "2025-06-07",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u4e2d\u53e4\u3067\u58f2\u3063\u3066\u305f Switch 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8F%A4%E3%81%A7%E5%A3%B2%E3%81%A3%E3%81%A6%E3%81%9F_Switch_2.jpg",
+          "commons_sha1": "353441735b5d1421e2170ec6b0363926c0562907",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-12-08 22:28:43",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:The Nintendo Switch 2 section from Gameline at the Mitsukoshi BGC (2026-01-17).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:The_Nintendo_Switch_2_section_from_Gameline_at_the_Mitsukoshi_BGC_(2026-01-17).jpg",
+          "commons_sha1": "0f7d4f3daa5832f0cc24645025a225910a250a65",
+          "artist": "Wide Awake!",
+          "declared_capture": "2026-01-17 17:40:36",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:USB ports of Switch 2 Dock.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:USB_ports_of_Switch_2_Dock.jpg",
+          "commons_sha1": "53b4cc8e9980bb0fbb9eccc93e2090d214e45fb2",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:13:22",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Top-side USB-C port of Switch 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Top-side_USB-C_port_of_Switch_2.jpg",
+          "commons_sha1": "c580b1c39e337a9328b529191e7f5a7a36d88d9d",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:16:25",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Switch 2 on desk.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Switch_2_on_desk.jpg",
+          "commons_sha1": "912ed62163ed1595b329597967bc94b144724a95",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:16:54",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:Underside USB-C port of Switch 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Underside_USB-C_port_of_Switch_2.jpg",
+          "commons_sha1": "691710d5a9144a1ce23f31d111629a48542b2b8a",
+          "artist": "Kyu3a",
+          "declared_capture": "11 May 2026, 00:16:29",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        }
+      ]
+    },
+    "PlayStation 5 Pro": {
+      "raster_files": 25,
+      "metadata_candidates": 25,
+      "distinct_credit_strings": 3,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:\u3010PS5 Pro\u5f00\u7bb1\u8bc4\u6d4b\u30117000\u5143\uff01\u4e16\u754c\u6700\u5f3a\u4e3b\u673a\uff0c\u503c\u5f97\u4e70\u5417\uff1f\u4e28\u5c0f\u5b81\u5b50 (2160p 60fps AV1-128kbit AAC)-00.01.48.800.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90PS5_Pro%E5%BC%80%E7%AE%B1%E8%AF%84%E6%B5%8B%E3%80%917000%E5%85%83%EF%BC%81%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E4%B8%BB%E6%9C%BA%EF%BC%8C%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97%EF%BC%9F%E4%B8%A8%E5%B0%8F%E5%AE%81%E5%AD%90_(2160p_60fps_AV1-128kbit_AAC)-00.01.48.800.png",
+          "commons_sha1": "c456428566c2494d34a3e5934e5bbe667b74b1f8",
+          "artist": "\u5c0f\u5b81\u5b50 XNZ",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010PS5 Pro\u5f00\u7bb1\u8bc4\u6d4b\u30117000\u5143\uff01\u4e16\u754c\u6700\u5f3a\u4e3b\u673a\uff0c\u503c\u5f97\u4e70\u5417\uff1f\u4e28\u5c0f\u5b81\u5b50 (2160p 60fps AV1-128kbit AAC)-00.01.51.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90PS5_Pro%E5%BC%80%E7%AE%B1%E8%AF%84%E6%B5%8B%E3%80%917000%E5%85%83%EF%BC%81%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E4%B8%BB%E6%9C%BA%EF%BC%8C%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97%EF%BC%9F%E4%B8%A8%E5%B0%8F%E5%AE%81%E5%AD%90_(2160p_60fps_AV1-128kbit_AAC)-00.01.51.600.png",
+          "commons_sha1": "9bfa80ffc62574f20b107afdf4d6020f512a6e5d",
+          "artist": "\u5c0f\u5b81\u5b50 XNZ",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010PS5 Pro\u5f00\u7bb1\u8bc4\u6d4b\u30117000\u5143\uff01\u4e16\u754c\u6700\u5f3a\u4e3b\u673a\uff0c\u503c\u5f97\u4e70\u5417\uff1f\u4e28\u5c0f\u5b81\u5b50 (2160p 60fps AV1-128kbit AAC)-00.02.00.400.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90PS5_Pro%E5%BC%80%E7%AE%B1%E8%AF%84%E6%B5%8B%E3%80%917000%E5%85%83%EF%BC%81%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E4%B8%BB%E6%9C%BA%EF%BC%8C%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97%EF%BC%9F%E4%B8%A8%E5%B0%8F%E5%AE%81%E5%AD%90_(2160p_60fps_AV1-128kbit_AAC)-00.02.00.400.png",
+          "commons_sha1": "b536cf2fd139bec0a552ad4a5219fdedf13ab9e1",
+          "artist": "\u5c0f\u5b81\u5b50 XNZ",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010PS5 Pro\u5f00\u7bb1\u8bc4\u6d4b\u30117000\u5143\uff01\u4e16\u754c\u6700\u5f3a\u4e3b\u673a\uff0c\u503c\u5f97\u4e70\u5417\uff1f\u4e28\u5c0f\u5b81\u5b50 (2160p 60fps AV1-128kbit AAC)-00.02.38.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90PS5_Pro%E5%BC%80%E7%AE%B1%E8%AF%84%E6%B5%8B%E3%80%917000%E5%85%83%EF%BC%81%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E4%B8%BB%E6%9C%BA%EF%BC%8C%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97%EF%BC%9F%E4%B8%A8%E5%B0%8F%E5%AE%81%E5%AD%90_(2160p_60fps_AV1-128kbit_AAC)-00.02.38.000.png",
+          "commons_sha1": "192f30403a7c6fc010561cfbe473f843545128da",
+          "artist": "\u5c0f\u5b81\u5b50 XNZ",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010PS5 Pro\u5f00\u7bb1\u8bc4\u6d4b\u30117000\u5143\uff01\u4e16\u754c\u6700\u5f3a\u4e3b\u673a\uff0c\u503c\u5f97\u4e70\u5417\uff1f\u4e28\u5c0f\u5b81\u5b50 (2160p 60fps AV1-128kbit AAC)-00.03.38.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90PS5_Pro%E5%BC%80%E7%AE%B1%E8%AF%84%E6%B5%8B%E3%80%917000%E5%85%83%EF%BC%81%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E4%B8%BB%E6%9C%BA%EF%BC%8C%E5%80%BC%E5%BE%97%E4%B9%B0%E5%90%97%EF%BC%9F%E4%B8%A8%E5%B0%8F%E5%AE%81%E5%AD%90_(2160p_60fps_AV1-128kbit_AAC)-00.03.38.000.png",
+          "commons_sha1": "d0cb6b4f8563f8807442172feb440242452e1c35",
+          "artist": "\u5c0f\u5b81\u5b50 XNZ",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.06.00.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.06.00.000.png",
+          "commons_sha1": "d7e44583f6be29b7968a8d9b11b7f84f5e53e95d",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.06.12.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.06.12.000.png",
+          "commons_sha1": "44f27f81c79c05be9ca3a3ef15a2784befd38ae1",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.04.48.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.04.48.000.png",
+          "commons_sha1": "0e477fba4fba81ed3c230002eaca0bbce20535b3",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.06.49.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.06.49.600.png",
+          "commons_sha1": "49d40d63c18524dec859b46010c846f3d19e6569",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.06.53.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.06.53.600.png",
+          "commons_sha1": "66d135b7777176c0ac665d843fec98e4848ddb23",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.10.25.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.10.25.600.png",
+          "commons_sha1": "0f58dfa95777373c151a2b34f8aacd53534ef1df",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.10.33.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.10.33.600.png",
+          "commons_sha1": "5ea0352f858ba57992ee5c81bcab839c55460f43",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.10.03.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.10.03.200.png",
+          "commons_sha1": "08833c1d5164762a883f9a260adbf0f7d1cd501d",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u3010\u963f\u91d1\u751f\u6d3b\u3011\u6700\u65b0PS5 Pro \u958b\u7bb1\u5916\u89c0\u4ecb\u7d39!\u00bf \u548cPS5\u7684\u5dee\u7570!\u00bf (2160p 60fps AV1-128kbit AAC)-00.11.07.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E9%98%BF%E9%87%91%E7%94%9F%E6%B4%BB%E3%80%91%E6%9C%80%E6%96%B0PS5_Pro_%E9%96%8B%E7%AE%B1%E5%A4%96%E8%A7%80%E4%BB%8B%E7%B4%B9!%C2%BF_%E5%92%8CPS5%E7%9A%84%E5%B7%AE%E7%95%B0!%C2%BF_(2160p_60fps_AV1-128kbit_AAC)-00.11.07.200.png",
+          "commons_sha1": "344aa16b52874f882681dd89498ed26ea9600ffb",
+          "artist": "\u963f\u91d1\u751f\u6d3b",
+          "declared_capture": "2024-11-08",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.00.19.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.00.19.200.png",
+          "commons_sha1": "a9314d7fd6573752ca030d74ec3eaf90f8ff4406",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.01.03.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.01.03.200.png",
+          "commons_sha1": "a743185b2e15095e67284a1baeeae9ff5e94212b",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.00.51.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.00.51.200.png",
+          "commons_sha1": "26973469606eebce84cbbca9bb7b07081dc7d9b1",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.02.06.400.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.02.06.400.png",
+          "commons_sha1": "1541128ee804a41b714621e92cd7387568f875a2",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.02.23.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.02.23.200.png",
+          "commons_sha1": "4b1a1b417a3af77724bba493b18f8dba68e468a1",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.02.26.400.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.02.26.400.png",
+          "commons_sha1": "b14fd3a5da1e98aee04485915a673edc07f5a2b6",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.16.05.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.16.05.600.png",
+          "commons_sha1": "d8e5997766fb739c5c1ad5bb931a31a2ceed2482",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.16.07.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.16.07.200.png",
+          "commons_sha1": "f2e3d4b541a0c221354035dd5f8951e06a2d277a",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.21.10.800.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.21.10.800.png",
+          "commons_sha1": "bbfcfec9cf027e2765bfb4fe0c974366398c0c7d",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Video \u00fcber die PS5 Pro (BeatEmUps) (2160p 60fps VP9-128kbit AAC)-00.21.00.800.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Video_%C3%BCber_die_PS5_Pro_(BeatEmUps)_(2160p_60fps_VP9-128kbit_AAC)-00.21.00.800.png",
+          "commons_sha1": "c2eea70c67396822f905f4c2877d93f029521e56",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:PlayStation 5 Pro no disc drive.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:PlayStation_5_Pro_no_disc_drive.jpg",
+          "commons_sha1": "2f68bbc58e75185619a745c4716fb2fda81dab76",
+          "artist": "BeatEmUps",
+          "declared_capture": "2024-11-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "iPhone 16": {
+      "raster_files": 36,
+      "metadata_candidates": 34,
+      "distinct_credit_strings": 6,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Acting of Camera control button of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Acting_of_Camera_control_button_of_iPhone_16.jpg",
+          "commons_sha1": "1dcc68c9f478faff44028a01ebf6e2c087cd229b",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-20 19:18:54",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Action button and Volume control button of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Action_button_and_Volume_control_button_of_iPhone_16.jpg",
+          "commons_sha1": "34bb54f4fc597837fbf5ce6f054ffb15a24056c8",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-20 19:18:33",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back of iPhone 16 Blue model.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_Blue_model.jpg",
+          "commons_sha1": "557fa5f5a5a207409d7d74af2319eb3c69fe8233",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-20 19:18:36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Acting of Camera control button of iPhone 16 - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Acting_of_Camera_control_button_of_iPhone_16_-_1.jpg",
+          "commons_sha1": "1cdb6f028f24da1d540177a592bc0d55a307bdd0",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:32:25",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Acting of Camera control button of iPhone 16 - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Acting_of_Camera_control_button_of_iPhone_16_-_2.jpg",
+          "commons_sha1": "2495bb1f6e9a21f8df58d8fc0b58281a3c31e8a5",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:32:30",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Acting of Camera control button of iPhone 16 - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Acting_of_Camera_control_button_of_iPhone_16_-_3.jpg",
+          "commons_sha1": "e00b390a580ff953667ed71d66ef6b6c6b01d834",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:32:57",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera control button of iPhone 16 - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_control_button_of_iPhone_16_-_2.jpg",
+          "commons_sha1": "e4a639722c282f6f0f87f4d79c457f76ce14a63a",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:33:21",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera control button of iPhone 16 - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_control_button_of_iPhone_16_-_1.jpg",
+          "commons_sha1": "ae98ec6d97b570e44ad13d8770a346fc26e99871",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:33:21",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera control button of iPhone 16 - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_control_button_of_iPhone_16_-_3.jpg",
+          "commons_sha1": "1121290cccb32bbaffd0af530b991598df688d0f",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-23 19:33:24",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16.jpg",
+          "commons_sha1": "a14651cdc308db301e0326faa7f9439b95eaee1a",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-28 19:03:04",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 16 series in Apple Store Nagoya Sakae.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_series_in_Apple_Store_Nagoya_Sakae.jpg",
+          "commons_sha1": "4fed0d4a7644428ca56fa8527978a4861e131efa",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-28 19:01:20",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_of_iPhone_16.jpg",
+          "commons_sha1": "33f10e0e621cf9a33d77a6c16eaea33e29e63e71",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-28 19:02:49",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:About iPhone 16 Ultramarine.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:About_iPhone_16_Ultramarine.jpg",
+          "commons_sha1": "a18ea6baafd37f2d7d1b988a2d1a32c6e8047546",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back view of iPhone 16 Ultramarine.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_16_Ultramarine.jpg",
+          "commons_sha1": "bd77d0a9b29b82ce5949f4725e2b8c6bb1b780e7",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera button test of iPhone 16 Ultramarine.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_button_test_of_iPhone_16_Ultramarine.jpg",
+          "commons_sha1": "636a912bd47c3380dce51019b427df162f46c1f8",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-02",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:About iPhone 16 in Pink.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:About_iPhone_16_in_Pink.jpg",
+          "commons_sha1": "fa387e8caa26629f6390cc7f98cadbf41e0534d5",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-01",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Left view of iPhone 16 in Pink.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Left_view_of_iPhone_16_in_Pink.jpg",
+          "commons_sha1": "9c6f8dac3875ac5042386578e5889703683af2b6",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-01",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back view of iPhone 16 in Pink.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_view_of_iPhone_16_in_Pink.jpg",
+          "commons_sha1": "a14b2c727b667e71e9f34119b52f05933974fb72",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-01",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Right view of iPhone 16 in Pink.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Right_view_of_iPhone_16_in_Pink.jpg",
+          "commons_sha1": "d12fd6a4cdb82ce63f3bcae41827922a0e608fe5",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2024-10-01",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back Camera of iPhone 16 - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_Camera_of_iPhone_16_-_1.jpg",
+          "commons_sha1": "a5b8ac45815cc9b9ce7db32f2ec928b29deda2c0",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:33:05",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back Camera of iPhone 16 - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_Camera_of_iPhone_16_-_2.jpg",
+          "commons_sha1": "5342511552cdf6b09575db3f45d0f0fe258835d8",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:33:08",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Action Button and Volume Control buttons of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Action_Button_and_Volume_Control_buttons_of_iPhone_16.jpg",
+          "commons_sha1": "802ff0e22ac6a3457ec510a747e356d123c3f223",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:44:58",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Back of iPhone 16 - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Back_of_iPhone_16_-_2.jpg",
+          "commons_sha1": "ccacae7e9f31364bdb084a9ae45eca8969bb330d",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 07:28:40",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Front camera of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Front_camera_of_iPhone_16.jpg",
+          "commons_sha1": "86ff525baa45b97facb1845846ae37a590850914",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:44:47",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Side button and Camera Control of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Side_button_and_Camera_Control_of_iPhone_16.jpg",
+          "commons_sha1": "03a7ccb429c5be9e4ca6bb729a391a7d0c661235",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:44:20",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:USB type-C of iPhone 16.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:USB_type-C_of_iPhone_16.jpg",
+          "commons_sha1": "ac644d3b6955c7f9265332072e18192e599cc640",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-10-11 06:45:13",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:My iPhone.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:My_iPhone.png",
+          "commons_sha1": "4610cd2f289cb4e9660322c1552b0696d01c8d46",
+          "artist": "Trenth224",
+          "declared_capture": "2024-10-31",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 16 (54251031797).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_(54251031797).jpg",
+          "commons_sha1": "18021b6d994a650fc102941dc18240f2382a2302",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2025-01-07",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 16 (54251926561).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_(54251926561).jpg",
+          "commons_sha1": "4399a38f4f5a37b2a922b03742bce58157bde92e",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2025-01-07",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 16 (54251926606).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_(54251926606).jpg",
+          "commons_sha1": "bb094e41e69baa64ab189d074136a37f6a604e52",
+          "artist": "\u30e1\u30a4\u30c9\u7406\u4e16",
+          "declared_capture": "2025-01-07",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Iphone 16 mit Display.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Iphone_16_mit_Display.jpg",
+          "commons_sha1": "af846922a5e72a8f546945ff768d33df31c1470b",
+          "artist": "Burkhard M\u00fccke",
+          "declared_capture": "2025-02-01 10:26:48",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Iphone16 at Softbank Aeon Town Higashi-Osaka.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Iphone16_at_Softbank_Aeon_Town_Higashi-Osaka.jpg",
+          "commons_sha1": "619e1dd3432fedf49ac966a3d858428667a68983",
+          "artist": "Mr.\u3061\u3085\u3089\u3055\u3093",
+          "declared_capture": "20 March 2025 (according to Exif data)",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": false
+        },
+        {
+          "title": "File:IPhone 16 Ultramarine Rear.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_Ultramarine_Rear.png",
+          "commons_sha1": "c8638d392ef5b1082a91df4730eca759aee45d88",
+          "artist": "Padgriffin",
+          "declared_capture": "2025-08-02",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 16 packaging (2025-12-01).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_16_packaging_(2025-12-01).jpg",
+          "commons_sha1": "02a6cf110b104263ed1a424255bb87422f04704f",
+          "artist": "Olgierd Rudak",
+          "declared_capture": "2025-12-01 13:11:29",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple iPad 11 gen. & Apple iPhone 16 (still in a box) (2025-12-02).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_iPad_11_gen._%26_Apple_iPhone_16_(still_in_a_box)_(2025-12-02).jpg",
+          "commons_sha1": "3b6900cbe872d2c2c861b96f4f4a026edd2f8448",
+          "artist": "Olgierd Rudak",
+          "declared_capture": "2025-12-02 13:55:17",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Phone Assembly Line.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Phone_Assembly_Line.jpg",
+          "commons_sha1": "6b200107e62bb1cece233058c436935248e9bb4b",
+          "artist": "Encik Tekateki",
+          "declared_capture": "2022-07-29 13:27:44",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": false
+        }
+      ]
+    },
+    "iPhone 17": {
+      "raster_files": 32,
+      "metadata_candidates": 32,
+      "distinct_credit_strings": 6,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:\u73b0\u573a\u628a\u73a9iPhone 17\u7cfb\u5217\u65b0\u673a\uff1a\u4f18\u7f3a\u70b9\u5168\u90e8\u8bb2\u6e05\uff01 (20250910)-00.00.08.967.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_(20250910)-00.00.08.967.png",
+          "commons_sha1": "790683abfd159bf5e5ef1b48d2115d7bce9f0f62",
+          "artist": "\u6781\u5ba2\u6e7eGeekerwan",
+          "declared_capture": "2025-09-10",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u73b0\u573a\u628a\u73a9iPhone 17\u7cfb\u5217\u65b0\u673a\uff1a\u4f18\u7f3a\u70b9\u5168\u90e8\u8bb2\u6e05\uff01 (20250910)-00.00.40.303.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_(20250910)-00.00.40.303.png",
+          "commons_sha1": "f6265fe2f9fe16adb76061efb3b026575271d06e",
+          "artist": "\u6781\u5ba2\u6e7eGeekerwan",
+          "declared_capture": "2025-09-10",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u73b0\u573a\u628a\u73a9iPhone 17\u7cfb\u5217\u65b0\u673a\uff1a\u4f18\u7f3a\u70b9\u5168\u90e8\u8bb2\u6e05\uff01 (20250910)-00.01.16.303.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_(20250910)-00.01.16.303.png",
+          "commons_sha1": "947f096711feb001f689bfcd4802ef62ab34b3db",
+          "artist": "\u6781\u5ba2\u6e7eGeekerwan",
+          "declared_capture": "2025-09-10",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 launch at Apple TRX Malaysia 19.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_launch_at_Apple_TRX_Malaysia_19.jpg",
+          "commons_sha1": "c8f5415721705e100ca0cba357b6b50816baad0d",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 launch at Apple TRX Malaysia 62.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_launch_at_Apple_TRX_Malaysia_62.jpg",
+          "commons_sha1": "7caf610737433317b950f393275e03f6296bc887",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 launch at Apple TRX Malaysia 64.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_launch_at_Apple_TRX_Malaysia_64.jpg",
+          "commons_sha1": "c2458fb1947567edd390859af113c41bead8d488",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 launch at Apple TRX Malaysia 65.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_launch_at_Apple_TRX_Malaysia_65.jpg",
+          "commons_sha1": "91dfa7c39914fab820da54fa0454d047d3608147",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Black iPhone 17.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Black_iPhone_17.jpg",
+          "commons_sha1": "1c6686d0d4cd63c434688b23a4cf2767ecbca7c1",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:White iPhone 17.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:White_iPhone_17.jpg",
+          "commons_sha1": "26d8fbb7f3f64cac50e73ba3146871c9b19e2024",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Sage iPhone 17.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Sage_iPhone_17.jpg",
+          "commons_sha1": "ee335bed43989c06fd5b94eb92902e879216255a",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Mist Blue iPhone 17.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Mist_Blue_iPhone_17.jpg",
+          "commons_sha1": "e77b9b057ca76284d493791d644810bbf57df4ce",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Lavender iPhone 17.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Lavender_iPhone_17.jpg",
+          "commons_sha1": "6e66bd921eb5c7206cc0cae986c727b90cf58237",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 6.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_6.jpg",
+          "commons_sha1": "281a06b19a321f6825282eae8564eb7c206c9278",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:41:00",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_2.jpg",
+          "commons_sha1": "a0166e059b21bf0af5d0954ed470a594040583b3",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:40:42",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 1.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_1.jpg",
+          "commons_sha1": "a7982711348cca0d932f29b06ee8d3b73eeb426b",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:40:34",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_3.jpg",
+          "commons_sha1": "a6af62596585739281088e2401f8e4bab8f4317a",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:40:47",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 4.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_4.jpg",
+          "commons_sha1": "9f9c7314952a74dbde6124465278e1d5dc76df31",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:40:51",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Mist Blue) - 5.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Mist_Blue)_-_5.jpg",
+          "commons_sha1": "75c2f8aa3c1052b42a3f47a32043c8ecd1efc914",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:40:54",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 Series and Air and 16e.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_Series_and_Air_and_16e.jpg",
+          "commons_sha1": "b0a22d9580fe4fe03161428ad5491527302cd10c",
+          "artist": "Kyu3a",
+          "declared_capture": "2025-09-19 19:34:09",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17, iPhone XR.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17,_iPhone_XR.jpg",
+          "commons_sha1": "76851aa6444a147f21425ecd25387154a513d25e",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2025-09-27 16:51:23",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 unboxing.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_unboxing.jpg",
+          "commons_sha1": "2a1e496603ced5e390ec0ace45a8c612902827b2",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2025-09-27 16:48:59",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Lavender iPhone 17 (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Lavender_iPhone_17_(cropped).jpg",
+          "commons_sha1": "4300f8f0f87a3912181450fa1b18c8407f880f54",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Sage iPhone 17 (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Sage_iPhone_17_(cropped).jpg",
+          "commons_sha1": "6b2c2208318dc24ef4534620c4b78bb1938ee22c",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Mist Blue iPhone 17 (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Mist_Blue_iPhone_17_(cropped).jpg",
+          "commons_sha1": "127ede15e62e07def50428d30f1b9f98f912d181",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:White iPhone 17 (cropped).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:White_iPhone_17_(cropped).jpg",
+          "commons_sha1": "addf2eb24891cbc8a2decc68eb1e729f23dd09a5",
+          "artist": "Ahmad Ali Karim",
+          "declared_capture": "2025-09-19",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 about screen (Oct 1, 2025).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_about_screen_(Oct_1,_2025).jpg",
+          "commons_sha1": "294cf9f065db9426901a498f9da63d76b8ca69aa",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2025-10-01 16:30:05",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 backside (Lavender) (Oct 1, 2025).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_backside_(Lavender)_(Oct_1,_2025).jpg",
+          "commons_sha1": "dad85e980182127bdac135118105e388535e2ddc",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2025-10-01 16:29:46",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17, Air, 17 Pro, and Pro max.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17,_Air,_17_Pro,_and_Pro_max.jpg",
+          "commons_sha1": "34bc84ea88417f825cfb8ce9f3d4f0eaf70520c8",
+          "artist": "Premeditated",
+          "declared_capture": "2025-10-12 13:24:03",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:IPhone 17 (Lavender) - Backside.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Lavender)_-_Backside.jpg",
+          "commons_sha1": "002c52663a12a5d633aacae98ecec850d2179004",
+          "artist": "AzureSaturn",
+          "declared_capture": "2025-12-23",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple iPhone 17 Silicone Case (Black) unboxing.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_17_Silicone_Case_(Black)_unboxing.jpg",
+          "commons_sha1": "11c2fe1ac80e02ff32d1cf57886218218e7e26cd",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2026-03-01 14:14:25",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple iPhone 17 Silicone Case (Black) rear.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_17_Silicone_Case_(Black)_rear.jpg",
+          "commons_sha1": "5c4620c64771c08aaba283865ea2c7a864bf0542",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2026-03-01 14:12:22",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple iPhone 17 Silicone Case (Black).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_17_Silicone_Case_(Black).jpg",
+          "commons_sha1": "80b2d60e5ea2be822b19769b403888d6827ce7e7",
+          "artist": "\u8305\u91ce\u3075\u305f\u3070",
+          "declared_capture": "2026-03-01 14:12:15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Google Pixel 9": {
+      "raster_files": 15,
+      "metadata_candidates": 15,
+      "distinct_credit_strings": 3,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.00.04.400.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.00.04.400.png",
+          "commons_sha1": "34b188277fe714b13df9b3cb3615799aeaa9911c",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.00.12.400.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.00.12.400.png",
+          "commons_sha1": "9ea39883e207a5d84ba09430647b4d285801d323",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.00.42.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.00.42.000.png",
+          "commons_sha1": "225e2fdc8c5315957efb605b25477218bfa08176",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.00.50.800.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.00.50.800.png",
+          "commons_sha1": "2349620b5e3c69df747b3c8886f8f41baad83158",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.00.11.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.00.11.600.png",
+          "commons_sha1": "b2df1482e7d55af3fa641fc3310e05d7065bc985",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.01.44.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.01.44.000.png",
+          "commons_sha1": "87c75814105fca683190a3be569321ba70656e9b",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.02.08.000.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.08.000.png",
+          "commons_sha1": "ebaeea899e9b4f134dd25dd26fed52fe48504b4a",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.02.11.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.11.600.png",
+          "commons_sha1": "4a60fc54ebf5eef1c6f774297f4ce9ae28dce8a0",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.02.23.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.23.600.png",
+          "commons_sha1": "0229e15955b935b098ca2710e000106509e1644a",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.02.27.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.02.27.600.png",
+          "commons_sha1": "eba0f9ba7fc6fbd2670568e293912fd8451a83fa",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9 & Pixel 9 Pro Hands-On Impressions (ShoAndTech) (2160p 24fps VP9 LQ-160kbit Opus)-00.04.07.600.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9_%26_Pixel_9_Pro_Hands-On_Impressions_(ShoAndTech)_(2160p_24fps_VP9_LQ-160kbit_Opus)-00.04.07.600.png",
+          "commons_sha1": "d2a470acfe72a42a22f007dc5ee0474d0beafef2",
+          "artist": "ShoAndTech",
+          "declared_capture": "2024-08-13",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Pixel 9.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Pixel_9.jpg",
+          "commons_sha1": "673518f5e4835c1b2b920ac00d9da9c1b7558fb5",
+          "artist": "Miyako Fujimiya",
+          "declared_capture": "2024-08-13 15:49:20",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera of Google Pixel 9 - 3.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_of_Google_Pixel_9_-_3.jpg",
+          "commons_sha1": "635b100909fcf772caa27f640acb729295b4e819",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-04 19:22:01",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera of Google Pixel 9 - 4.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_of_Google_Pixel_9_-_4.jpg",
+          "commons_sha1": "09ef7dbbb7bca811447b324ccd59824ac686e3e9",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-04 19:22:04",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Camera of Google Pixel 9 - 5.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Camera_of_Google_Pixel_9_-_5.jpg",
+          "commons_sha1": "b745f86388c47b001a571cd053c34d4dc9b04dc7",
+          "artist": "Kyu3a",
+          "declared_capture": "2024-09-04 19:22:12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Google Pixel 10": {
+      "raster_files": 1,
+      "metadata_candidates": 1,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Taipei Syntrend Store, Taiwan Mobile 20251019.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Taipei_Syntrend_Store,_Taiwan_Mobile_20251019.jpg",
+          "commons_sha1": "7cf0a22c3eeba0b0a73cbfaf9a3a2f81934adec4",
+          "artist": "Solomon203",
+          "declared_capture": "2025-10-19 14:01:09",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Samsung Galaxy S25": {
+      "raster_files": 18,
+      "metadata_candidates": 18,
+      "distinct_credit_strings": 3,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.07.47.789.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.07.47.789.png",
+          "commons_sha1": "14f184bf5e32caaf630dea88f4e4d1d6e342c820",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.00.03.900.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.03.900.png",
+          "commons_sha1": "db40f312f57a0227fa9266b791d930da6d298d16",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.07.27.789.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.07.27.789.png",
+          "commons_sha1": "ce0b0a46774ac0289478bc0b7f6f7dd02287f2ea",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.07.19.789.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.07.19.789.png",
+          "commons_sha1": "61e4f4ada3a922987cf949d9b4478e1d2dc4b7be",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.06.59.789.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.06.59.789.png",
+          "commons_sha1": "fca3d90b45bcd8e16678fa373394cf827d37dd79",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.06.43.789.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.06.43.789.png",
+          "commons_sha1": "72fdd851a7726581b2088a766c3871a616c52aa4",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.54.196.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.54.196.png",
+          "commons_sha1": "ad06beba4e4d9e075db66a41c5b29aa908a3e05f",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.53.461.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.53.461.png",
+          "commons_sha1": "667ba9b6eab8ef6494713b20e0e089c316a00b50",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.45.561.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.45.561.png",
+          "commons_sha1": "15a545000a7710bb55702c83f24b182c9638e0db",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.35.661.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.35.661.png",
+          "commons_sha1": "7864b52ba954497657fca96c0820517d366ec8ce",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.41.261.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.41.261.png",
+          "commons_sha1": "b5236c5f0383a79260f1a1bf180a80f27d7e4e67",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.05.31.661.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.05.31.661.png",
+          "commons_sha1": "5e25d3f621389b42529effa3dbc35dc5d745620a",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.00.07.100.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.07.100.png",
+          "commons_sha1": "0281cf4e9124e2ca907a72a5d4ef9bfbbda95104",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86\uff1f (2160p 50fps VP9-96kbit AAC)-00.00.05.200.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.05.200.png",
+          "commons_sha1": "b1660f692324aea109ea19d625dd1bfa5ef7b7b8",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:20250124 \uc0bc\uc131 \uac24\ub7ed\uc2dc s25.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:20250124_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_s25.jpg",
+          "commons_sha1": "92a78da46fc4a5fb1244f517a0ffad01aaa4c15c",
+          "artist": "Striker9498",
+          "declared_capture": "2025-01-24 16:08:25",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:\u7b2c\u4e00\u624b\uff01Samsung Galaxy S25\u7cfb\u5217\u62ff\u5230\u4e86\uff1a5\u4e2a\u5347\u7ea7\uff01S Pen\u4e0d\u652f\u6301\u84dd\u7259\u4e86.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86.jpg",
+          "commons_sha1": "a7708facb7fac16f614e40f2174cae2d0f7e8bde",
+          "artist": "\u53ef\u6069Ke En",
+          "declared_capture": "2025-01-22",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Galaxy S25 Black.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Galaxy_S25_Black.png",
+          "commons_sha1": "9cf52db97e3868e09ae650cc821cc83ae7818a36",
+          "artist": "Mandy Harper",
+          "declared_capture": "2025-04-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Galaxy S25 Black (front).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Galaxy_S25_Black_(front).png",
+          "commons_sha1": "db99f20a284f0b947235e4041fe546debe15ba58",
+          "artist": "Mandy Harper",
+          "declared_capture": "2025-04-16",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "Samsung Galaxy Z Fold7": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Apple Watch Series 10": {
+      "raster_files": 35,
+      "metadata_candidates": 35,
+      "distinct_credit_strings": 2,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Apple Watch (42mm & 46mm).jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(42mm_%26_46mm).jpeg",
+          "commons_sha1": "0232f6a34fb1c7a69a99623cfcd2d759490ecbeb",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (42mm & 46mm).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(42mm_%26_46mm).jpg",
+          "commons_sha1": "84f877dfc33c93806739fb78c76375de6a041ca0",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (black & gold).jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).jpeg",
+          "commons_sha1": "73dcc34d36f79a593f1bd88aaab3f9a37795ef49",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (black & gold).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).jpg",
+          "commons_sha1": "9db29603b292c9f6abd22ec4a106ed224ab1aec2",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (aluminum & titanium).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(aluminum_%26_titanium).jpg",
+          "commons_sha1": "72f5e228840e1e36ba3fab0fb218b6531736a9d8",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple smartwatch.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_smartwatch.jpeg",
+          "commons_sha1": "b51d336ed830c675ad600982189db717ee51c66a",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple smartwatch.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_smartwatch.jpg",
+          "commons_sha1": "a9d9a333568a3aa980eadff181c6ca61df678fa8",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watches.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watches.jpeg",
+          "commons_sha1": "6c48909a151432cea73fae0c078a29201dcca1d5",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watches.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watches.jpg",
+          "commons_sha1": "309f3d4333aedd7cf72528813656345a33914e8d",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple-Watch.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple-Watch.jpeg",
+          "commons_sha1": "3c998922cfee2f6a480d6d32a7c47d4a6caba727",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple-Watch.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple-Watch.jpg",
+          "commons_sha1": "60b64e0a66236bc104ebe5c88eda9c3a564828a6",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple-Watch.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple-Watch.JPG",
+          "commons_sha1": "678194379d05661b3765df069fea257eecfc4f3d",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch 10.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_10.jpeg",
+          "commons_sha1": "7b3eebca7b8498634f7b57d1442d3e52da574515",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch 10.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_10.jpg",
+          "commons_sha1": "a1d5e0d0c02c70def04f2d9575d211a69a909a5d",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch 10.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_10.JPG",
+          "commons_sha1": "687b92fe235ce6af918c74fc9a954a34db549305",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple watch.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_watch.jpeg",
+          "commons_sha1": "7b144c64c22522853680138582acda203ce7af61",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple watch.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_watch.jpg",
+          "commons_sha1": "3cdc833c15ec11149374941fd84797aefc2edc72",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple watch.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_watch.JPG",
+          "commons_sha1": "0c7346c777fc9894fe1c67f28fe153bd684450d7",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series 10.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpeg",
+          "commons_sha1": "9120fbf985e1720be4f6da74c2b0c3d174cb8c90",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series 10.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.jpg",
+          "commons_sha1": "2cd7c6823fcf4d0a717d6065d420f3e14eb7db58",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series 10.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.JPG",
+          "commons_sha1": "7d8d2f8ade683940e800dfa9fcd5009afcd95091",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series.jpeg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series.jpeg",
+          "commons_sha1": "05ceef7aeefce7770de5c8402cd9a68ab7a0696e",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series.jpg",
+          "commons_sha1": "88fa28ac6f2e4320a4db81bc03278c03822ff878",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series.JPG",
+          "commons_sha1": "207234ed66a1965c0adb0658701b17a2760ddba2",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (42mm & 46mm).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(42mm_%26_46mm).png",
+          "commons_sha1": "9a6005b8f0292a156235fa90183fc55f78656705",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (black & gold).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(black_%26_gold).png",
+          "commons_sha1": "5bced5578a162732c5101167cd99a92220658c50",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch (aluminum & titanium).png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_(aluminum_%26_titanium).png",
+          "commons_sha1": "c1891407d3187fb70d1b972303cd96b7a5f9ecac",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple smartwatch.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_smartwatch.png",
+          "commons_sha1": "f8b3c78caf0f3129304a4cce853acf10b4b5c61a",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watches.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watches.png",
+          "commons_sha1": "c81f233fd1b6460ac94d3103caa89d964750c942",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple-Watch.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple-Watch.png",
+          "commons_sha1": "5796d02ab3b5704be550474cbf04f5eaca29004e",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch 10.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_10.png",
+          "commons_sha1": "c6686056ced3870509737aa09efca3b0b4bfda98",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple watch.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_watch.png",
+          "commons_sha1": "9aa0b9fb4202e37eeadebc36a5d7b180c1d07613",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series 10.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series_10.png",
+          "commons_sha1": "d2a40657403e3259cde43406418b2e62138e9404",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch Series.png",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_Series.png",
+          "commons_sha1": "3d3c0e42557451a01e331acf39ba5d6c9dd647e9",
+          "artist": "KK IN HK",
+          "declared_capture": "2024-12-15",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true
+        },
+        {
+          "title": "File:Apple Watch S10. (54037613714).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Apple_Watch_S10._(54037613714).jpg",
+          "commons_sha1": "5550f29173b07aa1ef1c4d547a2ed7a213bc55c3",
+          "artist": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+          "declared_capture": "2024-09-21 11:03",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "metadata_candidate": true
+        }
+      ]
+    },
+    "AirPods 4": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "AirPods Pro 3": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Mac mini (M4)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Rabbit R1": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    }
+  }
+}

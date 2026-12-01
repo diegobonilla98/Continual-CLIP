@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A person holding a torch\nB: A person holding a stick",
+    "seconds": 1.5595997999998872,
+    "new_tokens": 16
+  },
+  "permuted": {
+    "text": "A: A torch held by a person.\nB: A torch held by a person.\nA: A torch held by a person.\nB: A torch held by a person.\nA: A torch held by a person.\nB: A torch held by a person.\nA: A torch held by a person.\nB: A torch held by a person.\nA: A torch held by a person.\nB: A torch held by a person.\nA: A torch held by",
+    "seconds": 8.603861099999449,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Flame, torch, crowd.",
+    "seconds": 0.7297847999998339,
+    "new_tokens": 8
+  }
+}

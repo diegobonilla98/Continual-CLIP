@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [headlights] with [headlights].",
+    "seconds": 1.1769029000006412,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace [blue color] with [gray color].",
+    "seconds": 1.1834773000000496,
+    "tokens": 11
+  }
+}

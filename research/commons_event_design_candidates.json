@@ -1,0 +1,250 @@
+{
+  "fetched_utc": "2026-11-30T14:56:08.164350+00:00",
+  "date_cutoff": "2023-12-31",
+  "purpose": "unadjudicated candidate inventory; credits are not verified sources or relevance labels",
+  "endpoint": "https://commons.wikimedia.org/w/api.php",
+  "categories": {
+    "Tina and Milo": {
+      "raster_files": 2,
+      "metadata_candidates": 2,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Mascottes dans la fanzone de Milan 2026.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Mascottes_dans_la_fanzone_de_Milan_2026.jpg",
+          "commons_sha1": "db2d74d3afdb09d72aceebd492da3a2cd6cfbd3a",
+          "artist": "Alex Sirac",
+          "declared_capture": "2026-02-12 13:40:12",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mascottes_dans_la_fanzone_de_Milan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Mascottes_dans_la_fanzone_de_Milan_2026.jpg/960px-Mascottes_dans_la_fanzone_de_Milan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4000,
+          "height": 3000
+        },
+        {
+          "title": "File:Mascottes dans la fanzone de Milan 2026 2.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Mascottes_dans_la_fanzone_de_Milan_2026_2.jpg",
+          "commons_sha1": "50a065375902d6db8f37d437719967844f4053c8",
+          "artist": "Alex Sirac",
+          "declared_capture": "2026-02-12 13:37:36",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mascottes_dans_la_fanzone_de_Milan_2026_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mascottes_dans_la_fanzone_de_Milan_2026_2.jpg/960px-Mascottes_dans_la_fanzone_de_Milan_2026_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 4000,
+          "height": 3000
+        }
+      ]
+    },
+    "Tina (mascot)": {
+      "raster_files": 1,
+      "metadata_candidates": 1,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:2026-02-12 Short-track at the Olympics 04.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:2026-02-12_Short-track_at_the_Olympics_04.jpg",
+          "commons_sha1": "901151f464072ffcd65d8f7c0ba9e7f7d626768b",
+          "artist": "Alex Sirac",
+          "declared_capture": "2026-02-12 21:21:23",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/2026-02-12_Short-track_at_the_Olympics_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2026-02-12_Short-track_at_the_Olympics_04.jpg/960px-2026-02-12_Short-track_at_the_Olympics_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3000,
+          "height": 4000
+        }
+      ]
+    },
+    "Milo (mascot)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Maple, Zayu and Clutch": {
+      "raster_files": 6,
+      "metadata_candidates": 6,
+      "distinct_credit_strings": 1,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Clutch Brazil V Morocco 13 June 2026-25.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Clutch_Brazil_V_Morocco_13_June_2026-25.jpg",
+          "commons_sha1": "583d47a44f975e1ff9aa0c998d13046fd7c9e5dd",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-06-13 17:39:37",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Clutch_Brazil_V_Morocco_13_June_2026-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Clutch_Brazil_V_Morocco_13_June_2026-25.jpg/960px-Clutch_Brazil_V_Morocco_13_June_2026-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3333,
+          "height": 5000
+        },
+        {
+          "title": "File:Maple Brazil V Morocco 13 June 2026-24.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Maple_Brazil_V_Morocco_13_June_2026-24.jpg",
+          "commons_sha1": "46697ea538dc70877a41abb6a6cdda0980541111",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-06-13 17:39:35",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Maple_Brazil_V_Morocco_13_June_2026-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Maple_Brazil_V_Morocco_13_June_2026-24.jpg/960px-Maple_Brazil_V_Morocco_13_June_2026-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3333,
+          "height": 5000
+        },
+        {
+          "title": "File:Maple Brazil V Morocco 13 June 2026-27.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Maple_Brazil_V_Morocco_13_June_2026-27.jpg",
+          "commons_sha1": "377f399af91e0449e1539736351497bb1a0eaba6",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-06-13 17:39:40",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Maple_Brazil_V_Morocco_13_June_2026-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Maple_Brazil_V_Morocco_13_June_2026-27.jpg/960px-Maple_Brazil_V_Morocco_13_June_2026-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3333,
+          "height": 5000
+        },
+        {
+          "title": "File:Maple Zayu Clutch Brazil V Morocco 13 June 2026-22.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Maple_Zayu_Clutch_Brazil_V_Morocco_13_June_2026-22.jpg",
+          "commons_sha1": "d968b3f5c976c8622e5e11e5dd9937b3b76390eb",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-06-13 17:39:25",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Maple_Zayu_Clutch_Brazil_V_Morocco_13_June_2026-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Maple_Zayu_Clutch_Brazil_V_Morocco_13_June_2026-22.jpg/960px-Maple_Zayu_Clutch_Brazil_V_Morocco_13_June_2026-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5000,
+          "height": 3333
+        },
+        {
+          "title": "File:Zayu Brazil V Morocco 13 June 2026-23.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Zayu_Brazil_V_Morocco_13_June_2026-23.jpg",
+          "commons_sha1": "a15d52b13c52633b9a01351a10172d8b9428c726",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-06-13 17:39:33",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Zayu_Brazil_V_Morocco_13_June_2026-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Zayu_Brazil_V_Morocco_13_June_2026-23.jpg/960px-Zayu_Brazil_V_Morocco_13_June_2026-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 3333,
+          "height": 5000
+        },
+        {
+          "title": "File:France v Morocco 9 July 2026-114.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:France_v_Morocco_9_July_2026-114.jpg",
+          "commons_sha1": "249705dccf05ce9b69535ad13cc2e7af7aa47eab",
+          "artist": "Bryan Berlin",
+          "declared_capture": "2026-07-09 16:46:27",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "metadata_candidate": true,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/France_v_Morocco_9_July_2026-114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/France_v_Morocco_9_July_2026-114.jpg/960px-France_v_Morocco_9_July_2026-114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 5000,
+          "height": 3333
+        }
+      ]
+    },
+    "Maple (mascot)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Zayu (mascot)": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "Clutch (mascot)": {
+      "raster_files": 3,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": [
+        {
+          "title": "File:Clutch-Halloween-2005.jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Clutch-Halloween-2005.jpg",
+          "commons_sha1": "378b39cfd6087a8aa929788690a0f46347669652",
+          "artist": "Evb-wiki at English Wikipedia",
+          "declared_capture": "10 April 2007 (original upload date)",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": false,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Clutch-Halloween-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Clutch-Halloween-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 463,
+          "height": 360
+        },
+        {
+          "title": "File:Houston rockets mascot.JPG",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:Houston_rockets_mascot.JPG",
+          "commons_sha1": "da631c052eb098327aa892c09eaabe3f7efbf7f9",
+          "artist": "Pkantz",
+          "declared_capture": "2013-11-01 19:17:35",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "metadata_candidate": false,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Houston_rockets_mascot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Houston_rockets_mascot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "width": 859,
+          "height": 1301
+        },
+        {
+          "title": "File:2018 Hoops for Troops (4898073).jpg",
+          "metadata_url": "https://commons.wikimedia.org/wiki/File:2018_Hoops_for_Troops_(4898073).jpg",
+          "commons_sha1": "fe24dfc8a5de02e9a5d8f371c9402ffdc1c16f86",
+          "artist": "U.S. Navy photo by Mass Communication Specialist 3rd Class Michael DiGabriele/RELEASED",
+          "declared_capture": "Taken on 8 November 2018, 19:00:00",
+          "license": "Public domain",
+          "license_url": "",
+          "metadata_candidate": false,
+          "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2018_Hoops_for_Troops_%284898073%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "review_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2018_Hoops_for_Troops_%284898073%29.jpg/960px-2018_Hoops_for_Troops_%284898073%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    },
+    "2025 FIFA Club World Cup trophy": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "2026 Winter Olympic torch": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    },
+    "2026 Winter Olympic medals": {
+      "raster_files": 0,
+      "metadata_candidates": 0,
+      "distinct_credit_strings": 0,
+      "search_truncated": false,
+      "files": []
+    }
+  }
+}

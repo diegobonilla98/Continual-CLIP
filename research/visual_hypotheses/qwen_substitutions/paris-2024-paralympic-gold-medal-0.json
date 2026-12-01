@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [gold color] with [gold color] and [red ribbon] with [gold ribbon].",
+    "seconds": 2.0547973000002457,
+    "tokens": 21
+  },
+  "permuted": {
+    "text": "Replace [the red ribbon] with [the blue ribbon].",
+    "seconds": 1.331736699999965,
+    "tokens": 13
+  }
+}

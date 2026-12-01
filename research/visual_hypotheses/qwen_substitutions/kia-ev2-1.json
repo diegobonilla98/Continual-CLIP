@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the blue color of object B with black.",
+    "seconds": 1.1970406000000366,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace [black wheels] with [black wheels].",
+    "seconds": 1.0938248000002204,
+    "tokens": 11
+  }
+}

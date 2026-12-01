@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Camera angle.",
+    "seconds": 0.5598141999998916,
+    "tokens": 4
+  },
+  "permuted": {
+    "text": "Camera angle.",
+    "seconds": 0.5397811000002548,
+    "tokens": 4
+  }
+}

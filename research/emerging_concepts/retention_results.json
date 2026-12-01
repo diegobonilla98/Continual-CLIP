@@ -1,0 +1,266 @@
+{
+  "manifest": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "source": "a07a884991ba223dcbf478a4d4677750f888d7e333a28e2c70e8dc72c2bc5ffc",
+  "models": {
+    "clip": {
+      "registrations": 28,
+      "orders": [
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 13,
+          "previously_correct_identity_lost": 6,
+          "competitive_old_positive_decisions": 780
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 15,
+          "previously_correct_identity_lost": 9,
+          "competitive_old_positive_decisions": 797
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 9,
+          "previously_correct_identity_lost": 5,
+          "competitive_old_positive_decisions": 740
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 9,
+          "previously_correct_identity_lost": 5,
+          "competitive_old_positive_decisions": 757
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 9,
+          "previously_correct_identity_lost": 4,
+          "competitive_old_positive_decisions": 764
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 6,
+          "previously_correct_identity_lost": 3,
+          "competitive_old_positive_decisions": 748
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 5,
+          "previously_correct_identity_lost": 4,
+          "competitive_old_positive_decisions": 785
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 12,
+          "previously_correct_identity_lost": 7,
+          "competitive_old_positive_decisions": 771
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 15,
+          "previously_correct_identity_lost": 6,
+          "competitive_old_positive_decisions": 791
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 4,
+          "previously_correct_identity_lost": 2,
+          "competitive_old_positive_decisions": 765
+        }
+      ],
+      "canonical_names_resolved": 28,
+      "ordinary_probe_false_routes": 0,
+      "ordinary_probes": 5,
+      "protected_catalog_size": 148,
+      "full_catalog_size": 184,
+      "true_relevant_withdrawn": 7,
+      "true_relevant_total": 64,
+      "full_catalog_pre_withdrawal_map": 0.0712065850815772,
+      "full_catalog_after_all_withdrawals_map": 0.07422012918579184,
+      "legacy_species_unchanged_rankings": 48,
+      "legacy_species_query_count": 48,
+      "legacy_images": 1536,
+      "legacy_image_false_accept_any_unscoped_rule": 1.0,
+      "legacy_image_promoted_to_product_by_unscoped_raw_cosine": 0.9967447916666666,
+      "per_rule_budget": {
+        "selected_directions": 3,
+        "folds_one_chronological_registration_each": true
+      },
+      "timing": {
+        "gallery_rows_tiled": 100000,
+        "single_cpu_thread": true,
+        "baseline": [
+          8.852899999965302,
+          15.105864999736689
+        ],
+        "property": [
+          33.791349999773956,
+          50.321679999956345
+        ],
+        "paired_added_ms_p50_p95": [
+          24.384750000308486,
+          41.198350000240666
+        ]
+      },
+      "legacy_feature_sha256": "b286cd373d222f549b928813a3fc3963c603e3db6b394a92f0ffd90f5b92534f"
+    },
+    "siglip": {
+      "registrations": 28,
+      "orders": [
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 3,
+          "previously_correct_identity_lost": 2,
+          "competitive_old_positive_decisions": 780
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 3,
+          "previously_correct_identity_lost": 3,
+          "competitive_old_positive_decisions": 797
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 1,
+          "previously_correct_identity_lost": 0,
+          "competitive_old_positive_decisions": 740
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 3,
+          "previously_correct_identity_lost": 1,
+          "competitive_old_positive_decisions": 757
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 4,
+          "previously_correct_identity_lost": 1,
+          "competitive_old_positive_decisions": 764
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 3,
+          "previously_correct_identity_lost": 2,
+          "competitive_old_positive_decisions": 748
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 2,
+          "previously_correct_identity_lost": 1,
+          "competitive_old_positive_decisions": 785
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 1,
+          "relevance_withdrawal_events": 1,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 2,
+          "previously_correct_identity_lost": 1,
+          "competitive_old_positive_decisions": 771
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 6,
+          "previously_correct_identity_lost": 4,
+          "competitive_old_positive_decisions": 791
+        },
+        {
+          "fixed_rank_changes": 0,
+          "dynamic_ap_losses": 0,
+          "relevance_withdrawal_events": 0,
+          "invented_alias_failures": 0,
+          "competitive_winner_changes": 3,
+          "previously_correct_identity_lost": 3,
+          "competitive_old_positive_decisions": 765
+        }
+      ],
+      "canonical_names_resolved": 28,
+      "ordinary_probe_false_routes": 0,
+      "ordinary_probes": 5,
+      "protected_catalog_size": 148,
+      "full_catalog_size": 184,
+      "true_relevant_withdrawn": 7,
+      "true_relevant_total": 64,
+      "full_catalog_pre_withdrawal_map": 0.09424649720915058,
+      "full_catalog_after_all_withdrawals_map": 0.08975156780650208,
+      "legacy_species_unchanged_rankings": 48,
+      "legacy_species_query_count": 48,
+      "legacy_images": 1536,
+      "legacy_image_false_accept_any_unscoped_rule": 1.0,
+      "legacy_image_promoted_to_product_by_unscoped_raw_cosine": 1.0,
+      "per_rule_budget": {
+        "selected_directions": 3,
+        "folds_one_chronological_registration_each": true
+      },
+      "timing": {
+        "gallery_rows_tiled": 100000,
+        "single_cpu_thread": true,
+        "baseline": [
+          11.88519999982418,
+          17.128329999991355
+        ],
+        "property": [
+          46.05170000013459,
+          52.83254999967539
+        ],
+        "paired_added_ms_p50_p95": [
+          33.49465000019336,
+          41.45258499984266
+        ]
+      },
+      "legacy_feature_sha256": "6e2fbb734b064927f85a20e12cd152d10e12655382d387a29d3451a75cf52b91"
+    }
+  }
+}

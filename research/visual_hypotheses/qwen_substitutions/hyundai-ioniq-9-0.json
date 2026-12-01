@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [the front grille] with [the front grille].",
+    "seconds": 1.3861761999996816,
+    "tokens": 13
+  },
+  "permuted": {
+    "text": "Replace the circular wheel with a square wheel.",
+    "seconds": 1.1280389000003197,
+    "tokens": 10
+  }
+}

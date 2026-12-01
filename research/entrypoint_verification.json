@@ -1,0 +1,58 @@
+{
+  "openai/clip-vit-base-patch32": {
+    "embedding_space": {
+      "model": "openai/clip-vit-base-patch32",
+      "weights_revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+      "processor_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "dimension": 512,
+      "representation": "projected-pooled-fp32-unit-v1",
+      "transformers": "5.9.0",
+      "torch": "2.11.0",
+      "torchvision": "0.26.0",
+      "tokenizers": "0.22.2",
+      "pillow": "11.3.0"
+    },
+    "native_cosine_error": 2.384185793236071e-09,
+    "eligible": 16,
+    "support_count": 5,
+    "text_routed": [
+      "vexal"
+    ],
+    "image_result_count": 16,
+    "index_seconds_with_load": 2.075915100000202,
+    "register_seconds_with_load": 0.9905278000005637,
+    "database_bytes": 45056,
+    "catalog_device_score_error": 8.940696716308594e-08
+  },
+  "google/siglip-base-patch16-224": {
+    "embedding_space": {
+      "model": "google/siglip-base-patch16-224",
+      "weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+      "processor_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+      "dimension": 768,
+      "representation": "projected-pooled-fp32-unit-v1",
+      "transformers": "5.9.0",
+      "torch": "2.11.0",
+      "torchvision": "0.26.0",
+      "tokenizers": "0.22.2",
+      "pillow": "11.3.0"
+    },
+    "native_cosine_error": 3.4748248028959594e-09,
+    "eligible": 16,
+    "support_count": 5,
+    "text_routed": [
+      "vexal"
+    ],
+    "image_result_count": 16,
+    "index_seconds_with_load": 1.4436075000003257,
+    "register_seconds_with_load": 0.9665937999998278,
+    "database_bytes": 81920,
+    "catalog_device_score_error": 2.9802322387695312e-08
+  },
+  "streamlit": {
+    "caption": "16 eligible images \u00b7 Memory: vexal",
+    "images": 16,
+    "images_after_new_enrollment": 15,
+    "cuda_images": 15
+  }
+}

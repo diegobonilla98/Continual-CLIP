@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the camera lens on the back of object B with the camera lens on the back of object A.",
+    "seconds": 2.310828499999843,
+    "tokens": 22
+  },
+  "permuted": {
+    "text": "Replace the gray color of object B with the gold color of object A.",
+    "seconds": 1.8249997000002622,
+    "tokens": 16
+  }
+}

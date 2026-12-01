@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: Circular button\nB: Square button\nA: Circular button\nB: Square button\nA: Circular button\nB: Square button",
+    "seconds": 2.7630568999993557,
+    "new_tokens": 30
+  },
+  "permuted": {
+    "text": "A1: Buttons layout\nB1: Buttons color\nA2: Joystick orientation\nB2: Joystick color\nA3: Controller size\nB3: Controller size\nA4: Controller shape\nB4: Controller shape",
+    "seconds": 4.908774000000449,
+    "new_tokens": 50
+  },
+  "positive_only": {
+    "text": "A 2: Circular button, rectangular buttons, directional pad\nA 3: Circular button, rectangular buttons, directional pad\nA 4: Circular button, rectangular buttons, directional pad",
+    "seconds": 3.3528754999997545,
+    "new_tokens": 39
+  }
+}

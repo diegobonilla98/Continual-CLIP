@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: Triangle-shaped badge with a blue and white design\nB: Circular patch with a blue and white design\nA: Patch with a blue and white design\nB: Patch with a blue and white design\nA: Triangle-shaped badge with a blue and white design\nB: Circular patch with a blue and white design\nA: Patch with a blue and white design\nB: Patch with a blue and white design",
+    "seconds": 6.482236199999534,
+    "new_tokens": 86
+  },
+  "permuted": {
+    "text": "A: Triangle-shaped badge with a blue and white design\nB: Circular badge with a blue and white design\nA: Embroidered patch on a space suit\nB: Sticker on a wall\nA: Embroidered patch on a space suit\nB: Sticker on a wall",
+    "seconds": 6.561900000000605,
+    "new_tokens": 61
+  },
+  "positive_only": {
+    "text": "Triangle, triangular, triangular",
+    "seconds": 0.9176899000003687,
+    "new_tokens": 6
+  }
+}

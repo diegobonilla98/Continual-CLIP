@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "design_sha256": "1ee86dd6733de042c67013bcc6dc902edee0c60b5262fae0fa8c9eac74275cb9",
+  "regions": {
+    "photo-d29276f15dc05b00b1f09c09": {
+      "sha256": "d29276f15dc05b00b1f09c0914f79331836ab62c3579af0895bd34639eb8be7b",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          499,
+          624
+        ],
+        [
+          544,
+          624
+        ],
+        [
+          544,
+          668
+        ],
+        [
+          499,
+          668
+        ]
+      ],
+      "sham_offset": [
+        36,
+        -54
+      ]
+    },
+    "photo-12f74a5b2e4a204d3d28e05e": {
+      "sha256": "12f74a5b2e4a204d3d28e05e9546010d246bbc06a1296bc0958342b84f60b31b",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          626,
+          410
+        ],
+        [
+          657,
+          429
+        ],
+        [
+          632,
+          452
+        ],
+        [
+          602,
+          432
+        ]
+      ],
+      "sham_offset": [
+        58,
+        -3
+      ]
+    },
+    "photo-d12adce6497a04cf1a0b1f78": {
+      "sha256": "d12adce6497a04cf1a0b1f78cb66b4cee9e540edc18579ea1b33b60cd74095b6",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          228,
+          412
+        ],
+        [
+          262,
+          412
+        ],
+        [
+          262,
+          446
+        ],
+        [
+          228,
+          446
+        ]
+      ],
+      "sham_offset": [
+        27,
+        -39
+      ]
+    },
+    "photo-782a2d30e2fd91202339d438": {
+      "sha256": "782a2d30e2fd91202339d4380c4d352aa348493f533b645f439df9ec5a2c629a",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          509,
+          811
+        ],
+        [
+          565,
+          811
+        ],
+        [
+          565,
+          868
+        ],
+        [
+          509,
+          868
+        ]
+      ],
+      "sham_offset": [
+        41,
+        -59
+      ]
+    },
+    "photo-ab9227887d23ea67289db5b3": {
+      "sha256": "ab9227887d23ea67289db5b3fb782615b142e3eea655c118f090be301d27ed24",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          571,
+          261
+        ],
+        [
+          602,
+          261
+        ],
+        [
+          602,
+          291
+        ],
+        [
+          571,
+          291
+        ]
+      ],
+      "sham_offset": [
+        35,
+        -27
+      ]
+    },
+    "photo-dadcbd2cdb4792e02d4f73ee": {
+      "sha256": "dadcbd2cdb4792e02d4f73eefc7f2e1f0bb28d63ffe5f162b19d589e85d43725",
+      "cue": "Pico 2 generation digit",
+      "generation_polygon": [
+        [
+          190,
+          188
+        ],
+        [
+          225,
+          188
+        ],
+        [
+          225,
+          222
+        ],
+        [
+          190,
+          222
+        ]
+      ],
+      "sham_offset": [
+        38,
+        22
+      ]
+    },
+    "photo-c32a798dc9b361ac53576365": {
+      "sha256": "c32a798dc9b361ac535763652a40ac284c88defecac8c604c8ecc741afb017fa",
+      "cue": "Visible part of Pico 2 digit beside the crossing wire",
+      "generation_polygon": [
+        [
+          696,
+          1187
+        ],
+        [
+          710,
+          1187
+        ],
+        [
+          710,
+          1272
+        ],
+        [
+          637,
+          1272
+        ]
+      ],
+      "sham_offset": [
+        89,
+        143
+      ]
+    },
+    "photo-47befb9f314e38a07f2d6649": {
+      "sha256": "47befb9f314e38a07f2d6649b078d11698ab16a31aaaeac9c7dc1086278e5c1f",
+      "cue": "Pico 2 W generation and revision suffix",
+      "generation_polygon": [
+        [
+          173,
+          81
+        ],
+        [
+          193,
+          81
+        ],
+        [
+          193,
+          90
+        ],
+        [
+          173,
+          90
+        ]
+      ],
+      "sham_offset": [
+        22,
+        -3
+      ]
+    },
+    "photo-b9f1a6cb7969e57656d286d4": {
+      "sha256": "b9f1a6cb7969e57656d286d4717d6d6c191719bc6fb160c993c27e7c12aa70b7",
+      "cue": "Original Pico printed year",
+      "generation_polygon": [
+        [
+          395,
+          219
+        ],
+        [
+          436,
+          198
+        ],
+        [
+          444,
+          211
+        ],
+        [
+          404,
+          235
+        ]
+      ],
+      "sham_offset": [
+        -64,
+        37
+      ]
+    },
+    "photo-dc480cddfd94a287d7505e23": {
+      "sha256": "dc480cddfd94a287d7505e23d250c4f9e85ff6cb186cefb53e70bb1b5cbefe9d",
+      "cue": "Original Pico printed year",
+      "generation_polygon": [
+        [
+          387,
+          335
+        ],
+        [
+          435,
+          292
+        ],
+        [
+          452,
+          310
+        ],
+        [
+          400,
+          356
+        ]
+      ],
+      "sham_offset": [
+        -75,
+        63
+      ]
+    }
+  }
+}

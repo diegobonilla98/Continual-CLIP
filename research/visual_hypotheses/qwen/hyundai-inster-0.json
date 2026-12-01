@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1: A rectangular, boxy shape with a sloping roofline and a prominent front grille.\nA 2: A more angular, boxy shape with a sharp front grille and a sloping roofline.\nA 3: A more rounded, boxy shape with a gentle front grille and a sloping roofline.\nB 4: A more angular, boxy shape with a sharp front grille and a sharp roofline.",
+    "seconds": 7.11923410000054,
+    "new_tokens": 91
+  },
+  "permuted": {
+    "text": "A 1: A rectangular, boxy shape with a sloping roofline and a prominent front grille.\nB 3: A more angular, boxy shape with a sharp front grille and a sloping roofline.\nA 4: A sleek, aerodynamic shape with a low profile and a curved roofline.\nB 4: A more boxy, rectangular shape with a flat roofline and a more angular front grille.",
+    "seconds": 4.898968299999979,
+    "new_tokens": 89
+  },
+  "positive_only": {
+    "text": "- Orange SUV\n- Two headlights\n- Two wheels",
+    "seconds": 0.7557237999999415,
+    "new_tokens": 12
+  }
+}

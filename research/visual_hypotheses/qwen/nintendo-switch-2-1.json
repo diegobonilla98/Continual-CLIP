@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 3\nA 2 | B 4\nA 4 | B 1",
+    "seconds": 1.858180000000175,
+    "new_tokens": 24
+  },
+  "permuted": {
+    "text": "A1: The screen size\nA2: The color scheme\nA3: The design of the controller buttons\nB1: The screen size\nB2: The color scheme\nB3: The design of the controller buttons",
+    "seconds": 3.820082899999761,
+    "new_tokens": 48
+  },
+  "positive_only": {
+    "text": "- Black rectangular screen\n- Black rectangular buttons\n- Black rectangular grip",
+    "seconds": 1.441908699999658,
+    "new_tokens": 15
+  }
+}

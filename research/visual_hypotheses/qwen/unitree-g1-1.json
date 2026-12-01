@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 3.1910062999995716,
+    "new_tokens": 32
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3",
+    "seconds": 2.47426809999979,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "A 1: A robot with a human-like arm and head.\nA 2: A humanoid robot with a cat-like head and tail.\nA 4: A robot with a human-like body and legs.",
+    "seconds": 3.4108953000004476,
+    "new_tokens": 44
+  }
+}

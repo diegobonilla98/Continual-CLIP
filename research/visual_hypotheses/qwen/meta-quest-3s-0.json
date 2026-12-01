@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1: Circular buttons\nB 3: Circular buttons\nA 4: Circular buttons",
+    "seconds": 2.507276400000592,
+    "new_tokens": 21
+  },
+  "permuted": {
+    "text": "A 1: Circular buttons\nB 2: Circular buttons\nA 3: Circular buttons\nB 4: Circular buttons",
+    "seconds": 2.9130191000003833,
+    "new_tokens": 28
+  },
+  "positive_only": {
+    "text": "1. Circular buttons\n2. Circular lenses\n3. Circular sensors",
+    "seconds": 1.556444900000315,
+    "new_tokens": 15
+  }
+}

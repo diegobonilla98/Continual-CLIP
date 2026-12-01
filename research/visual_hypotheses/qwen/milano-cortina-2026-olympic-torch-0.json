@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A torch carrier in a white jacket and hat.\nB: A person holding a sign with the text \"SHOWPIZZ.COM\" and a pizza logo.\nA: A torch with flames.\nB: A person holding a sign with the text \"SHOWPIZZ.COM\" and a pizza logo.\nA: A torch with flames.\nB: A person holding a sign with the text \"SHOWPIZZ.COM\" and a pizza logo.\nA: A torch with flames.",
+    "seconds": 8.145886100000098,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A torch carrier in a white jacket and hat.\nB: A torch carrier in a pink jacket and hat.\nA: A torch with flames.\nB: A torch without flames.\nA: A person holding a torch.\nB: A person holding a different object.",
+    "seconds": 4.174151499999425,
+    "new_tokens": 56
+  },
+  "positive_only": {
+    "text": "A torch is held by a person.",
+    "seconds": 0.7155308999999761,
+    "new_tokens": 9
+  }
+}

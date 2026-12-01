@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular box with rounded corners\nB: A square box with sharp corners\nA: A circular object with a flat base\nB: A circular object with a raised rim\nA: A cylindrical object with a flat top\nB: A cylindrical object with a raised top",
+    "seconds": 4.65016629999991,
+    "new_tokens": 58
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3",
+    "seconds": 2.138796899999761,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "A 1: Rear view with \"Suzuki e-Vitara\" and \"Fiat 500\" logos.\nA 3: Tent attached to the car.\nA 4: Rear view with \"Suzuki e-Vitara\" and \"Fiat 500\" logos.",
+    "seconds": 3.468442000000323,
+    "new_tokens": 65
+  }
+}

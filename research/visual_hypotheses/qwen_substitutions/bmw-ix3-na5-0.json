@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the black grille with the blue grille.",
+    "seconds": 0.9722781999998915,
+    "tokens": 10
+  },
+  "permuted": {
+    "text": "Replace the black grille with the blue grille.",
+    "seconds": 1.0174046000001908,
+    "tokens": 10
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Paint.",
+    "seconds": 0.4527649999999994,
+    "tokens": 3
+  },
+  "permuted": {
+    "text": "Color.",
+    "seconds": 0.4846183999998175,
+    "tokens": 3
+  }
+}

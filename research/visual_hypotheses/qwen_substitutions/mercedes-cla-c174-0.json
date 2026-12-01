@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the black color of B with the red color of A.",
+    "seconds": 1.479773799999748,
+    "tokens": 14
+  },
+  "permuted": {
+    "text": "Replace the red car's black roof with the black roof of the black car.",
+    "seconds": 1.6804711000004318,
+    "tokens": 17
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "project_clip_text": "AttributeError: 'BaseModelOutputWithPooling' object has no attribute 'norm'",
+  "project_clip_image": "AttributeError: 'BaseModelOutputWithPooling' object has no attribute 'norm'",
+  "project_siglip": "RuntimeError: You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above report!",
+  "augmentation_samples_by_pythonhashseed": [
+    "982406",
+    "185399"
+  ],
+  "exact_scan_sort_cpu_ms_p50_p95": {
+    "1000": [
+      0.07539999978689593,
+      0.10036999992735218
+    ],
+    "10000": [
+      1.5078999999786902,
+      2.3297499996715487
+    ],
+    "100000": [
+      16.54389999976047,
+      18.933620000052542
+    ]
+  },
+  "gallery_bytes_100k": 204800000,
+  "centroid_fit_5shot_us_p50_p95": [
+    10.7,
+    11.309999999999997
+  ],
+  "cub_clip_train_test_max_and_pairs_above_098": [
+    0.989208459854126,
+    1
+  ],
+  "cub_siglip_train_test_max_and_pairs_above_098": [
+    0.9807870984077454,
+    1
+  ]
+}

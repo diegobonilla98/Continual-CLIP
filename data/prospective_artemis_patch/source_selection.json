@@ -1,0 +1,208 @@
+[
+  {
+    "id": "crew-unveiling",
+    "role": "support",
+    "group": "artemis-jsc-emblem-unveiling-20250402",
+    "captured": "2025-04-02",
+    "capture_evidence": "The crew holds the small emblem at Johnson Space Center. NASA records this capture as the April 2 unveiling.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Crew_Holds_Mission_Patch_(jsc2025e034746).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Artemis_II_Crew_Holds_Mission_Patch_%28jsc2025e034746%29.jpg/960px-Artemis_II_Crew_Holds_Mission_Patch_%28jsc2025e034746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "93055e43c77cbacf646405ffb3b399a5820eddd627fdd31e5349e22d080f5cde",
+    "credit": "NASA/Robert Markowitz",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      185,
+      125,
+      792,
+      602
+    ]
+  },
+  {
+    "id": "vab-projection",
+    "role": "support",
+    "group": "artemis-ksc-vab-emblem-projection-20250404",
+    "captured": "2025-04-04",
+    "capture_evidence": "The emblem is projected on the Vehicle Assembly Building. Other photos from this date and projection are one capture group.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Mission_Patch_on_VAB_(KSC-20250404-PH-KLS01_0033).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Artemis_II_Mission_Patch_on_VAB_%28KSC-20250404-PH-KLS01_0033%29.jpg/960px-Artemis_II_Mission_Patch_on_VAB_%28KSC-20250404-PH-KLS01_0033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "134f20e99c29b2c8072c12f009bbf995398ae575d6a6ee44150f247c66cb1dae",
+    "credit": "NASA/Kim Shiflett",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      200,
+      580,
+      770,
+      1320
+    ]
+  },
+  {
+    "id": "team-banner",
+    "role": "support",
+    "group": "artemis-ksc-vab-emblem-banner-20250410",
+    "captured": "2025-04-10",
+    "capture_evidence": "Physical team banner outside High Bay 3. This is a printed banner, distinct from the April 4 projection.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Mission_Patch_Group_Photo_(KSC-20250410-PH-GEB01_0004).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Artemis_II_Mission_Patch_Group_Photo_%28KSC-20250410-PH-GEB01_0004%29.jpg/960px-Artemis_II_Mission_Patch_Group_Photo_%28KSC-20250410-PH-GEB01_0004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "7324a3c97587485052d6de566f92d2388810b810278da86dd192fa92ea640425",
+    "credit": "NASA/Glenn Benson",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      300,
+      3,
+      665,
+      319
+    ]
+  },
+  {
+    "id": "preflight-suits",
+    "role": "support",
+    "group": "artemis-ksc-january-preflight-20260117",
+    "captured": "2026-01-17",
+    "capture_evidence": "Embroidery on orange flight suits. Use only this shoot for crew-worn flight suit patches because the same suits can recur across later shoots.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Preflight_(NHQ202601170116).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Artemis_II_Preflight_%28NHQ202601170116%29.jpg/960px-Artemis_II_Preflight_%28NHQ202601170116%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "27ee2a1f07fadd051980fc74030ef78fa1768ffac726872eb8feb814a8e87f83",
+    "credit": "NASA/Joel Kowsky",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      120,
+      60,
+      807,
+      543
+    ]
+  },
+  {
+    "id": "signed-wall",
+    "role": "support",
+    "group": "artemis-ksc-crew-quarters-emblem-20260330",
+    "captured": "2026-03-30",
+    "capture_evidence": "Christina Koch signs next to a printed decal in the Kennedy crew quarters, eleven months after the same photographer documented the outdoor projection.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Crew_Zap_The_Wall_and_Patch_at_Walkout_(KSC-20260330-PH-KLS01_0055).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Artemis_II_Crew_Zap_The_Wall_and_Patch_at_Walkout_%28KSC-20260330-PH-KLS01_0055%29.jpg/960px-Artemis_II_Crew_Zap_The_Wall_and_Patch_at_Walkout_%28KSC-20260330-PH-KLS01_0055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "af99a3342068fb5722816c291925e8772b032cea2101e3a0ed3ef3c2ef21eab3",
+    "credit": "NASA/Kim Shiflett",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      535,
+      75,
+      884,
+      352
+    ]
+  },
+  {
+    "id": "recovery-crew-emblem",
+    "role": "gallery",
+    "group": "artemis-pacific-recovery-emblem-20260410",
+    "captured": "2026-04-10",
+    "capture_evidence": "A recovery team holds a large emblem placard. The large placard and the small handheld unveiling emblem are distinct artifacts.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_Splashdown_and_Recovery_Operations_(KSC-20260410-KED01-0013).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Artemis_II_Splashdown_and_Recovery_Operations_%28KSC-20260410-KED01-0013%29.jpg/960px-Artemis_II_Splashdown_and_Recovery_Operations_%28KSC-20260410-KED01-0013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "bff02e3cac1d39baa1422d3f091aea796fa4b30b3a0d2539858b10316c635b6f",
+    "credit": "NASA/Kevin Davis",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      307,
+      178,
+      619,
+      458
+    ]
+  },
+  {
+    "id": "jpl-operations-display",
+    "role": "gallery",
+    "group": "artemis-jpl-ops-emblem-20260401",
+    "captured": "2026-04-01",
+    "capture_evidence": "JPL's control room display before launch. Wikimedia records public-domain status and NASA/JPL-Caltech attribution.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Artemis_II_mission_patch_appears_in_the_center_screen_of_the_Space_Flight_Operations_Facility_at_NASA%E2%80%99s_Jet_Propulsion_Laboratory_in_Southern_California_on_April_(supporting-artemis-ii-from-jpls-space-flight-operations-facility).jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Artemis_II_mission_patch_appears_in_the_center_screen_of_the_Space_Flight_Operations_Facility_at_NASA%E2%80%99s_Jet_Propulsion_Laboratory_in_Southern_California_on_April_%28supporting-artemis-ii-from-jpls-space-flight-operations-facility%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_sha256": "f4679831880a10d70650232ffd23f819c115fdb51a160a08932e1bad4eefb9fc",
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "license_url": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+    "pixel_crop": [
+      324,
+      138,
+      648,
+      439
+    ]
+  },
+  {
+    "id": "countdown-jacket",
+    "role": "gallery",
+    "group": "artemis-ksc-countdown-jacket-20260806",
+    "captured": "2026-08-06",
+    "capture_evidence": "A staff jacket bears multiple mission emblems during an Artemis III exercise. The partly covered Artemis II embroidery shows the Moon, blue Earth and red stroke.",
+    "source_url": "https://www.nasa.gov/image-article/artemis-mission-patches/",
+    "media_url": "https://www.nasa.gov/wp-content/uploads/2026/08/ksc-20260806-ph-rcr01-0010orig.jpg?w=2048",
+    "source_sha256": "1f76ea87a8b12017b8e024745b98bc361097ab44a9d4ccbe3ad9c83f7d2524b2",
+    "credit": "NASA/Clayton Rougelot",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      1240,
+      299,
+      2048,
+      1140
+    ]
+  },
+  {
+    "id": "artemis-program-iss",
+    "role": "gallery",
+    "group": "artemis-iss-meir-program-patch-20260330",
+    "captured": "2026-03-30",
+    "capture_evidence": "The caption mentions Artemis II. The patch photographed in the ISS cupola shows the general Artemis program mark.",
+    "source_url": "https://www.nasa.gov/image-article/godspeed-artemis-ii/",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Godspeed%2C_Artemis_II%21_%28godspeed-artemis-ii%29.jpg/960px-Godspeed%2C_Artemis_II%21_%28godspeed-artemis-ii%29.jpg",
+    "source_sha256": "22017d9dcd1afde47af33e3672bb245fad5ee8ee058eccdaaa02fa0ab2138482",
+    "credit": "NASA/Jessica Meir",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      304,
+      176,
+      613,
+      515
+    ],
+    "control_id": "artemis-program-emblem"
+  },
+  {
+    "id": "apollo8-flown-silk",
+    "role": "gallery",
+    "group": "artemis-flightday6-apollo-silk-20260406",
+    "captured": "2026-04-06",
+    "capture_evidence": "A crop from a NASA live camera frame of the Artemis II crew displaying the Apollo 8 silk emblem inside Orion. The target crew emblem is absent from the crop.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_II_crew_holding_the_original_Apollo_patch_printed_on_silk.png",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Artemis_II_crew_holding_the_original_Apollo_patch_printed_on_silk.png",
+    "source_sha256": "a573c3eec60f6c7b752cc252734dbdd3d58a47582bcfee641934807ed4265fc2",
+    "credit": "NASA",
+    "license": "Public domain",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "pixel_crop": [
+      1740,
+      610,
+      2450,
+      1130
+    ],
+    "control_id": "apollo-8-mission-emblem"
+  },
+  {
+    "id": "apollo11-armstrong-suit",
+    "role": "gallery",
+    "group": "plait-armstrong-suit-20150720",
+    "captured": "2015-07-20",
+    "capture_evidence": "Photograph of the embroidered Apollo 11 patch on Neil Armstrong’s suit at the Smithsonian Udvar-Hazy Center.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Neil-Armstrong-Apollo-11-spacesuit-mission-patch.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Neil-Armstrong-Apollo-11-spacesuit-mission-patch.jpg",
+    "source_sha256": "3a9184232ba57ea75bde74ee6463df08ba11401ffe2c63fa2f95c8bf838ecc9f",
+    "credit": "Phil Plait (file optimization and metadata by Gazebo)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "control_id": "apollo-11-mission-emblem"
+  }
+]

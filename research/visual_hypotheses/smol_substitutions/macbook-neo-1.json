@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace: visible feature of B\nWith: visible feature of A\n\nA is a laptop with a screen and keyboard. B is a laptop with a screen and keyboard.",
+    "seconds": 3.4996713999998974,
+    "tokens": 36
+  },
+  "permuted": {
+    "text": "Replace: visible feature of B with visible feature of A.\nAnswer: Screen.",
+    "seconds": 1.8438370000003488,
+    "tokens": 18
+  }
+}

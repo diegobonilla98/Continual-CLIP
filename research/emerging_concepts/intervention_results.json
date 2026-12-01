@@ -1,0 +1,1712 @@
+{
+  "manifest": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "protocol": "46cddccad82db2c15832faf54ee9fdd5a16edcabcf4e392308c0d24a8996e953",
+  "source": "74bfe53e72607fa5ac801ef1071a9bcca71eecdbc0f82d64d4e5780602687acb",
+  "masks": "85d9eb8a8064d43c58dcd8adf3e313af4f5cebb30a35d16c038eaf413bae691a",
+  "models": {
+    "clip": {
+      "staged": {
+        "primary": {
+          "rgb_centroid": {
+            "estimate": {
+              "point": 0.680730158718427,
+              "ci": [
+                0.5932836656670919,
+                0.7592342156631002
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_augmented": {
+            "estimate": {
+              "point": 0.6960158737614042,
+              "ci": [
+                0.614144449572612,
+                0.7748849795169783
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed": {
+            "estimate": {
+              "point": 0.5870793683599856,
+              "ci": [
+                0.5291951919238463,
+                0.6502277033331642
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_centroid_removed": {
+            "estimate": {
+              "point": 0.6896984134549184,
+              "ci": [
+                0.6059064820407638,
+                0.7728801680044411
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed_removed": {
+            "estimate": {
+              "point": 0.5910285745231877,
+              "ci": [
+                0.5472219976665563,
+                0.6376565105624922
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_centroid_random": {
+            "estimate": {
+              "point": 0.6816158730654491,
+              "ci": [
+                0.5943397400861842,
+                0.760429803465352
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed_random": {
+            "estimate": {
+              "point": 0.5873015903912838,
+              "ci": [
+                0.5307023754020279,
+                0.6499982164566005
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid": {
+            "estimate": {
+              "point": 0.5870285746171362,
+              "ci": [
+                0.4994740770818695,
+                0.6897651444398762
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_augmented": {
+            "estimate": {
+              "point": 0.590285716609444,
+              "ci": [
+                0.4868528165023742,
+                0.6991768576406846
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed": {
+            "estimate": {
+              "point": 0.6062412731803599,
+              "ci": [
+                0.521528508521385,
+                0.6914317563669747
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid_removed": {
+            "estimate": {
+              "point": 0.5954190494270553,
+              "ci": [
+                0.5034236413149323,
+                0.6985198387189044
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed_removed": {
+            "estimate": {
+              "point": 0.6135873047612962,
+              "ci": [
+                0.5278222079432933,
+                0.6883739160398746
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid_random": {
+            "estimate": {
+              "point": 0.5863841300601051,
+              "ci": [
+                0.5019360962662814,
+                0.6924469322391279
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed_random": {
+            "estimate": {
+              "point": 0.609822225516183,
+              "ci": [
+                0.5281942370907484,
+                0.6966908810558361
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          }
+        },
+        "same_session": {
+          "rgb_centroid": {
+            "estimate": {
+              "point": 0.8333333333333334,
+              "ci": [
+                0.575,
+                0.975
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_augmented": {
+            "estimate": {
+              "point": 0.8500000000000001,
+              "ci": [
+                0.6375000000000001,
+                0.9772727272727273
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed": {
+            "estimate": {
+              "point": 0.6840740740740742,
+              "ci": [
+                0.5303703703703704,
+                0.8113462962962963
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_centroid_removed": {
+            "estimate": {
+              "point": 0.8714285714285714,
+              "ci": [
+                0.6125,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed_removed": {
+            "estimate": {
+              "point": 0.6983068783068782,
+              "ci": [
+                0.5026785714285714,
+                0.8594179894179894
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_centroid_random": {
+            "estimate": {
+              "point": 0.8365079365079365,
+              "ci": [
+                0.5821428571428572,
+                0.9785714285714285
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed_random": {
+            "estimate": {
+              "point": 0.6840740740740742,
+              "ci": [
+                0.5291666666666667,
+                0.81
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid": {
+            "estimate": {
+              "point": 0.6777777777777777,
+              "ci": [
+                0.45,
+                0.8636363636363636
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_augmented": {
+            "estimate": {
+              "point": 0.6722222222222222,
+              "ci": [
+                0.44375,
+                0.86
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed": {
+            "estimate": {
+              "point": 0.6528571428571428,
+              "ci": [
+                0.45444444444444443,
+                0.8446564153439152
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid_removed": {
+            "estimate": {
+              "point": 0.6440740740740741,
+              "ci": [
+                0.43266666666666664,
+                0.8477777777777777
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed_removed": {
+            "estimate": {
+              "point": 0.6335978835978835,
+              "ci": [
+                0.46322751322751327,
+                0.807936507936508
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid_random": {
+            "estimate": {
+              "point": 0.6777777777777777,
+              "ci": [
+                0.45,
+                0.86
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed_random": {
+            "estimate": {
+              "point": 0.6539682539682539,
+              "ci": [
+                0.4610044642857143,
+                0.850297619047619
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          }
+        },
+        "per_identity": {
+          "macbook-neo": {
+            "rgb_centroid": 0.35000000447034835,
+            "rgb_augmented": 0.15000000447034836,
+            "rgb_signed": 0.7416666731238365,
+            "rgb_centroid_removed": 0.19166667237877846,
+            "rgb_signed_removed": 0.7083333373069763,
+            "rgb_centroid_random": 0.35000000447034835,
+            "rgb_signed_random": 0.7416666731238365,
+            "gray_centroid": 0.5500000089406967,
+            "gray_augmented": 0.675,
+            "gray_signed": 0.7333333343267441,
+            "gray_centroid_removed": 0.8333333373069763,
+            "gray_signed_removed": 0.9416666686534881,
+            "gray_centroid_random": 0.5583333417773246,
+            "gray_signed_random": 0.7333333343267441
+          },
+          "skoda-elroq": {
+            "rgb_centroid": 0.07500000223517418,
+            "rgb_augmented": 0.07500000223517418,
+            "rgb_signed": 0.4000000037252903,
+            "rgb_centroid_removed": 0.0833333358168602,
+            "rgb_signed_removed": 0.5333333343267441,
+            "rgb_centroid_random": 0.07500000223517418,
+            "rgb_signed_random": 0.3833333358168602,
+            "gray_centroid": 0.0,
+            "gray_augmented": 0.0,
+            "gray_signed": 0.17500000521540643,
+            "gray_centroid_removed": 0.10000000298023223,
+            "gray_signed_removed": 0.29166667312383654,
+            "gray_centroid_random": 0.0,
+            "gray_signed_random": 0.17500000521540643
+          },
+          "hyundai-ioniq-9": {
+            "rgb_centroid": 0.3375,
+            "rgb_augmented": 0.35,
+            "rgb_signed": 0.7458333358168602,
+            "rgb_centroid_removed": 0.2916666679084301,
+            "rgb_signed_removed": 0.7833333402872086,
+            "rgb_centroid_random": 0.34583333432674407,
+            "rgb_signed_random": 0.7458333358168602,
+            "gray_centroid": 0.37499999850988386,
+            "gray_augmented": 0.4124999985098839,
+            "gray_signed": 0.6916666716337204,
+            "gray_centroid_removed": 0.41249999925494196,
+            "gray_signed_removed": 0.7541666686534881,
+            "gray_centroid_random": 0.35833333134651185,
+            "gray_signed_random": 0.6916666716337204
+          },
+          "bmw-ix3-na5": {
+            "rgb_centroid": 0.775,
+            "rgb_augmented": 0.7,
+            "rgb_signed": 0.5916666731238365,
+            "rgb_centroid_removed": 0.7000000029802322,
+            "rgb_signed_removed": 0.4416666768491268,
+            "rgb_centroid_random": 0.775,
+            "rgb_signed_random": 0.5916666731238365,
+            "gray_centroid": 0.6250000037252903,
+            "gray_augmented": 0.6750000059604645,
+            "gray_signed": 0.5083333410322666,
+            "gray_centroid_removed": 0.6166666716337204,
+            "gray_signed_removed": 0.35000000670552256,
+            "gray_centroid_random": 0.6250000037252903,
+            "gray_signed_random": 0.5000000074505806
+          },
+          "mercedes-cla-c174": {
+            "rgb_centroid": 0.8499999955296517,
+            "rgb_augmented": 0.9666666656732559,
+            "rgb_signed": 0.5166666805744171,
+            "rgb_centroid_removed": 0.8833333313465118,
+            "rgb_signed_removed": 0.5166666775941848,
+            "rgb_centroid_random": 0.8499999955296517,
+            "rgb_signed_random": 0.500000013411045,
+            "gray_centroid": 0.6583333432674408,
+            "gray_augmented": 0.9333333313465119,
+            "gray_signed": 0.4000000074505806,
+            "gray_centroid_removed": 0.8666666656732559,
+            "gray_signed_removed": 0.44166667610406873,
+            "gray_centroid_random": 0.6500000104308128,
+            "gray_signed_random": 0.40833334177732467
+          },
+          "suzuki-e-vitara": {
+            "rgb_centroid": 0.76,
+            "rgb_augmented": 0.74,
+            "rgb_signed": 0.83,
+            "rgb_centroid_removed": 0.75,
+            "rgb_signed_removed": 0.87,
+            "rgb_centroid_random": 0.755,
+            "rgb_signed_random": 0.835,
+            "gray_centroid": 0.46,
+            "gray_augmented": 0.56,
+            "gray_signed": 0.78,
+            "gray_centroid_removed": 0.58,
+            "gray_signed_removed": 0.785,
+            "gray_centroid_random": 0.465,
+            "gray_signed_random": 0.775
+          },
+          "nissan-leaf-ze2": {
+            "rgb_centroid": 0.75,
+            "rgb_augmented": 0.7999999940395355,
+            "rgb_signed": 0.31666667610406873,
+            "rgb_centroid_removed": 0.7833333313465118,
+            "rgb_signed_removed": 0.3333333425223827,
+            "rgb_centroid_random": 0.75,
+            "rgb_signed_random": 0.31666667610406873,
+            "gray_centroid": 0.6250000149011612,
+            "gray_augmented": 0.6250000149011612,
+            "gray_signed": 0.5166666731238365,
+            "gray_centroid_removed": 0.6750000089406967,
+            "gray_signed_removed": 0.5750000059604645,
+            "gray_centroid_random": 0.6250000149011612,
+            "gray_signed_random": 0.5166666731238365
+          },
+          "nintendo-switch-2": {
+            "rgb_centroid": 0.899999988079071,
+            "rgb_augmented": 0.9249999910593033,
+            "rgb_signed": 0.45833334028720857,
+            "rgb_centroid_removed": 0.9416666597127914,
+            "rgb_signed_removed": 0.45833334177732465,
+            "rgb_centroid_random": 0.899999988079071,
+            "rgb_signed_random": 0.4500000089406967,
+            "gray_centroid": 0.7999999940395355,
+            "gray_augmented": 0.8249999910593033,
+            "gray_signed": 0.5833333417773247,
+            "gray_centroid_removed": 0.8333333253860473,
+            "gray_signed_removed": 0.6583333417773247,
+            "gray_centroid_random": 0.7999999940395355,
+            "gray_signed_random": 0.5833333417773247
+          },
+          "xiaomi-yu7": {
+            "rgb_centroid": 0.7888889004786809,
+            "rgb_augmented": 0.755555569132169,
+            "rgb_signed": 0.7044444531202316,
+            "rgb_centroid_removed": 0.7644444564978282,
+            "rgb_signed_removed": 0.7600000083446503,
+            "rgb_centroid_random": 0.7866666783889135,
+            "rgb_signed_random": 0.7088888972997666,
+            "gray_centroid": 0.5888889044523239,
+            "gray_augmented": 0.5444444626569748,
+            "gray_signed": 0.5800000088910262,
+            "gray_centroid_removed": 0.5444444616635641,
+            "gray_signed_removed": 0.5933333458999793,
+            "gray_centroid_random": 0.5688889056444169,
+            "gray_signed_random": 0.582222231477499
+          },
+          "zeekr-7x": {
+            "rgb_centroid": 0.5166666805744171,
+            "rgb_augmented": 0.48333333631356556,
+            "rgb_signed": 0.3700000057617823,
+            "rgb_centroid_removed": 0.4766666769981384,
+            "rgb_signed_removed": 0.4533333400885264,
+            "rgb_centroid_random": 0.5066666781902314,
+            "rgb_signed_random": 0.3700000057617823,
+            "gray_centroid": 0.2333333395421505,
+            "gray_augmented": 0.2000000034769376,
+            "gray_signed": 0.46333333998918536,
+            "gray_centroid_removed": 0.14666666959722838,
+            "gray_signed_removed": 0.496666673819224,
+            "gray_centroid_random": 0.2366666726768017,
+            "gray_signed_random": 0.46333333998918536
+          },
+          "leapmotor-b10": {
+            "rgb_centroid": 0.8999999860922495,
+            "rgb_augmented": 0.8999999860922495,
+            "rgb_signed": 0.6033333381017049,
+            "rgb_centroid_removed": 0.8999999860922495,
+            "rgb_signed_removed": 0.6733333339293798,
+            "rgb_centroid_random": 0.8999999860922495,
+            "rgb_signed_random": 0.6066666702429454,
+            "gray_centroid": 0.8333333353201549,
+            "gray_augmented": 0.8500000019868215,
+            "gray_signed": 0.7133333325386048,
+            "gray_centroid_removed": 0.8533333321412404,
+            "gray_signed_removed": 0.7866666654745738,
+            "gray_centroid_random": 0.8333333333333334,
+            "gray_signed_random": 0.7199999968210856
+          },
+          "hyundai-inster": {
+            "rgb_centroid": 0.0,
+            "rgb_augmented": 0.0,
+            "rgb_signed": 0.3,
+            "rgb_centroid_removed": 0.0,
+            "rgb_signed_removed": 0.3,
+            "rgb_centroid_random": 0.0,
+            "rgb_signed_random": 0.3,
+            "gray_centroid": 0.1,
+            "gray_augmented": 0.0,
+            "gray_signed": 0.5,
+            "gray_centroid_removed": 0.0,
+            "gray_signed_removed": 0.5,
+            "gray_centroid_random": 0.1,
+            "gray_signed_random": 0.5
+          },
+          "mac-mini-2024": {
+            "rgb_centroid": 0.6714285748345511,
+            "rgb_augmented": 0.7000000068119594,
+            "rgb_signed": 0.57142857419593,
+            "rgb_centroid_removed": 0.657142858845847,
+            "rgb_signed_removed": 0.5857142867786543,
+            "rgb_centroid_random": 0.6714285748345511,
+            "rgb_signed_random": 0.5738095251577241,
+            "gray_centroid": 0.6428571428571429,
+            "gray_augmented": 0.6428571428571429,
+            "gray_signed": 0.554761905329568,
+            "gray_centroid_removed": 0.6333333304950169,
+            "gray_signed_removed": 0.5476190435034888,
+            "gray_centroid_random": 0.6428571428571429,
+            "gray_signed_random": 0.5571428571428572
+          },
+          "byd-bd11": {
+            "rgb_centroid": 0.5357142759220941,
+            "rgb_augmented": 0.5976190452064787,
+            "rgb_signed": 0.5166666695049831,
+            "rgb_centroid_removed": 0.5714285633393696,
+            "rgb_signed_removed": 0.5500000008514949,
+            "rgb_centroid_random": 0.5428571322134563,
+            "rgb_signed_random": 0.5142857159887041,
+            "gray_centroid": 0.1595238121492522,
+            "gray_augmented": 0.13095238485506602,
+            "gray_signed": 0.5357142908232553,
+            "gray_centroid_removed": 0.19047619381121228,
+            "gray_signed_removed": 0.5642857215234212,
+            "gray_centroid_random": 0.1595238121492522,
+            "gray_signed_random": 0.5428571492433548
+          },
+          "kia-ev2": {
+            "rgb_centroid": 0.98,
+            "rgb_augmented": 0.98,
+            "rgb_signed": 0.775,
+            "rgb_centroid_removed": 0.955,
+            "rgb_signed_removed": 0.74,
+            "rgb_centroid_random": 0.98,
+            "rgb_signed_random": 0.775,
+            "gray_centroid": 0.68,
+            "gray_augmented": 0.66,
+            "gray_signed": 0.845,
+            "gray_centroid_removed": 0.635,
+            "gray_signed_removed": 0.83,
+            "gray_centroid_random": 0.69,
+            "gray_signed_random": 0.84
+          },
+          "unitree-g1": {
+            "rgb_centroid": 0.6500000193715095,
+            "rgb_augmented": 0.7000000178813934,
+            "rgb_signed": 0.6222222357988357,
+            "rgb_centroid_removed": 0.661111131310463,
+            "rgb_signed_removed": 0.6555555701255799,
+            "rgb_centroid_random": 0.6500000193715095,
+            "rgb_signed_random": 0.633333346247673,
+            "gray_centroid": 0.4833333492279053,
+            "gray_augmented": 0.5000000171363354,
+            "gray_signed": 0.5722222372889518,
+            "gray_centroid_removed": 0.5500000171363354,
+            "gray_signed_removed": 0.7055555731058121,
+            "gray_centroid_random": 0.47222223579883577,
+            "gray_signed_random": 0.5777777925133705
+          },
+          "meta-quest-3s": {
+            "rgb_centroid": 0.72,
+            "rgb_augmented": 0.66,
+            "rgb_signed": 0.62,
+            "rgb_centroid_removed": 0.715,
+            "rgb_signed_removed": 0.6,
+            "rgb_centroid_random": 0.725,
+            "rgb_signed_random": 0.625,
+            "gray_centroid": 0.82,
+            "gray_augmented": 0.78,
+            "gray_signed": 0.725,
+            "gray_centroid_removed": 0.795,
+            "gray_signed_removed": 0.705,
+            "gray_centroid_random": 0.825,
+            "gray_signed_random": 0.725
+          },
+          "adidas-trionda": {
+            "rgb_centroid": 0.3349999988079071,
+            "rgb_augmented": 0.3283333313465118,
+            "rgb_signed": 0.5083333373069763,
+            "rgb_centroid_removed": 0.34666666626930237,
+            "rgb_signed_removed": 0.4600000023841858,
+            "rgb_centroid_random": 0.3349999988079071,
+            "rgb_signed_random": 0.5016666710376739,
+            "gray_centroid": 0.3566666662693024,
+            "gray_augmented": 0.37333333015441894,
+            "gray_signed": 0.3033333346247673,
+            "gray_centroid_removed": 0.395,
+            "gray_signed_removed": 0.2933333343267441,
+            "gray_centroid_random": 0.3566666662693024,
+            "gray_signed_random": 0.31000000089406965
+          },
+          "paris-2024-olympic-gold-medal": {
+            "rgb_centroid": 0.9333333253860474,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.7750000059604645,
+            "rgb_centroid_removed": 0.9249999940395355,
+            "rgb_signed_removed": 0.7833333373069763,
+            "rgb_centroid_random": 0.9333333253860474,
+            "rgb_signed_random": 0.7750000059604645,
+            "gray_centroid": 0.9333333253860474,
+            "gray_augmented": 0.9666666626930237,
+            "gray_signed": 0.7166666746139526,
+            "gray_centroid_removed": 0.9583333283662796,
+            "gray_signed_removed": 0.7750000044703483,
+            "gray_centroid_random": 0.9333333253860474,
+            "gray_signed_random": 0.7333333402872085
+          },
+          "paris-2024-paralympic-gold-medal": {
+            "rgb_centroid": 0.705,
+            "rgb_augmented": 0.825,
+            "rgb_signed": 0.65,
+            "rgb_centroid_removed": 0.795,
+            "rgb_signed_removed": 0.65,
+            "rgb_centroid_random": 0.71,
+            "rgb_signed_random": 0.65,
+            "gray_centroid": 0.815,
+            "gray_augmented": 0.76,
+            "gray_signed": 0.675,
+            "gray_centroid_removed": 0.59,
+            "gray_signed_removed": 0.635,
+            "gray_centroid_random": 0.815,
+            "gray_signed_random": 0.68
+          },
+          "artemis-ii-crew-mission-emblem": {
+            "rgb_centroid": 0.4888888974984487,
+            "rgb_augmented": 0.4888888974984487,
+            "rgb_signed": 0.47777778704961144,
+            "rgb_centroid_removed": 0.5111111203829447,
+            "rgb_signed_removed": 0.4888888955116272,
+            "rgb_centroid_random": 0.5222222328186035,
+            "rgb_signed_random": 0.47777778704961144,
+            "gray_centroid": 0.5333333472410838,
+            "gray_augmented": 0.3777777850627899,
+            "gray_signed": 0.48888889451821643,
+            "gray_centroid_removed": 0.41111111640930176,
+            "gray_signed_removed": 0.4111111174027125,
+            "gray_centroid_random": 0.5333333472410838,
+            "gray_signed_random": 0.47777778406937915
+          },
+          "nintendo-joy-con-2": {
+            "rgb_centroid": 0.625,
+            "rgb_augmented": 0.6500000029802322,
+            "rgb_signed": 0.8666666656732559,
+            "rgb_centroid_removed": 0.6333333343267441,
+            "rgb_signed_removed": 0.8916666656732559,
+            "rgb_centroid_random": 0.625,
+            "rgb_signed_random": 0.8749999970197677,
+            "gray_centroid": 0.7666666656732559,
+            "gray_augmented": 0.7666666656732559,
+            "gray_signed": 0.9166666656732559,
+            "gray_centroid_removed": 0.8,
+            "gray_signed_removed": 0.941666667163372,
+            "gray_centroid_random": 0.7666666656732559,
+            "gray_signed_random": 0.9166666656732559
+          },
+          "raspberry-pi-pico-2": {
+            "rgb_centroid": 0.3333333333333333,
+            "rgb_augmented": 0.3333333333333333,
+            "rgb_signed": 0.4,
+            "rgb_centroid_removed": 0.31666666666666665,
+            "rgb_signed_removed": 0.4166666666666667,
+            "rgb_centroid_random": 0.3333333333333333,
+            "rgb_signed_random": 0.4,
+            "gray_centroid": 0.3,
+            "gray_augmented": 0.3,
+            "gray_signed": 0.36666666666666664,
+            "gray_centroid_removed": 0.3333333333333333,
+            "gray_signed_removed": 0.43333333333333335,
+            "gray_centroid_random": 0.3,
+            "gray_signed_random": 0.38333333333333336
+          },
+          "china-railway-cr400af-s": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 0.85,
+            "rgb_signed": 0.75,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.55,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.75,
+            "gray_centroid": 0.75,
+            "gray_augmented": 0.75,
+            "gray_signed": 1.0,
+            "gray_centroid_removed": 0.75,
+            "gray_signed_removed": 0.85,
+            "gray_centroid_random": 0.75,
+            "gray_signed_random": 1.0
+          },
+          "iphone-air": {
+            "rgb_centroid": 0.8,
+            "rgb_augmented": 0.75,
+            "rgb_signed": 0.2,
+            "rgb_centroid_removed": 0.9,
+            "rgb_signed_removed": 0.45,
+            "rgb_centroid_random": 0.8,
+            "rgb_signed_random": 0.2,
+            "gray_centroid": 0.5,
+            "gray_augmented": 0.45,
+            "gray_signed": 0.1,
+            "gray_centroid_removed": 0.55,
+            "gray_signed_removed": 0.2,
+            "gray_centroid_random": 0.5,
+            "gray_signed_random": 0.15
+          },
+          "samsung-galaxy-s25-ultra": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.5916666619479656,
+            "rgb_centroid_removed": 0.9833333313465118,
+            "rgb_signed_removed": 0.591666666418314,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.5916666619479656,
+            "gray_centroid": 0.8999999970197677,
+            "gray_augmented": 0.9249999910593033,
+            "gray_signed": 0.5333333440124989,
+            "gray_centroid_removed": 0.9166666567325592,
+            "gray_signed_removed": 0.5166666746139527,
+            "gray_centroid_random": 0.8999999970197677,
+            "gray_signed_random": 0.5250000111758709
+          },
+          "milano-cortina-2026-olympic-torch": {
+            "rgb_centroid": 0.3,
+            "rgb_augmented": 0.6,
+            "rgb_signed": 0.95,
+            "rgb_centroid_removed": 0.4,
+            "rgb_signed_removed": 0.8,
+            "rgb_centroid_random": 0.3,
+            "rgb_signed_random": 0.95,
+            "gray_centroid": 0.5,
+            "gray_augmented": 0.55,
+            "gray_signed": 1.0,
+            "gray_centroid_removed": 0.65,
+            "gray_signed_removed": 1.0,
+            "gray_centroid_random": 0.5,
+            "gray_signed_random": 1.0
+          },
+          "dji-avata-2": {
+            "rgb_centroid": 0.699999992052714,
+            "rgb_augmented": 0.6666666666666666,
+            "rgb_signed": 0.7111111044883728,
+            "rgb_centroid_removed": 0.6722222248713176,
+            "rgb_signed_removed": 0.7555555502573649,
+            "rgb_centroid_random": 0.6888888835906982,
+            "rgb_signed_random": 0.7111111044883728,
+            "gray_centroid": 0.6111111243565878,
+            "gray_augmented": 0.6111111243565878,
+            "gray_signed": 0.7777777711550394,
+            "gray_centroid_removed": 0.6111111243565878,
+            "gray_signed_removed": 0.7444444338480631,
+            "gray_centroid_random": 0.6111111243565878,
+            "gray_signed_random": 0.7777777711550394
+          }
+        }
+      },
+      "masked_development": {
+        "MacBook Neo": {
+          "folds": 420,
+          "photos": 11,
+          "design": "3db8a413c7de725cdcf9d1d46d8faaa6b2bb99a10f17f9471d737ec81edf1f5e",
+          "mean": {
+            "rgb_centroid": 0.48095238425192377,
+            "rgb_augmented": 0.4666666692566304,
+            "rgb_signed": 0.8198412723129704,
+            "rgb_centroid_removed": 0.44682540031416074,
+            "rgb_signed_removed": 0.7944444450239341,
+            "rgb_centroid_random": 0.48333333656191824,
+            "rgb_signed_random": 0.8186507959805783,
+            "foreground_centroid": 0.6000000054282801,
+            "foreground_augmented": 0.509523815519753,
+            "foreground_signed": 0.8000000001419159,
+            "foreground_centroid_removed": 0.47142857753095174,
+            "foreground_signed_removed": 0.7706349203274363,
+            "foreground_centroid_random": 0.597222227709634,
+            "foreground_signed_random": 0.8000000001773948,
+            "background_centroid": 0.36428572120411057,
+            "background_augmented": 0.38809524661018735,
+            "background_signed": 0.4952381023693652,
+            "background_centroid_removed": 0.38968254799644153,
+            "background_signed_removed": 0.5722222281353814,
+            "background_centroid_random": 0.36587302273228056,
+            "background_signed_random": 0.4960317532221476
+          }
+        },
+        "\u0160koda Elroq": {
+          "folds": 420,
+          "photos": 11,
+          "design": "3ae9d57f8d0fb6ba3d76d2e90663bf544c285e78d5ce5055c88fcbf92d49edf7",
+          "mean": {
+            "rgb_centroid": 0.39523809935365406,
+            "rgb_augmented": 0.3428571481435072,
+            "rgb_signed": 0.6087301610835961,
+            "rgb_centroid_removed": 0.3912698463315055,
+            "rgb_signed_removed": 0.55555555891423,
+            "rgb_centroid_random": 0.3908730198230062,
+            "rgb_signed_random": 0.6059523837552184,
+            "foreground_centroid": 0.5285714344609351,
+            "foreground_augmented": 0.3500000064216909,
+            "foreground_signed": 0.4111111155578068,
+            "foreground_centroid_removed": 0.28333333929379784,
+            "foreground_signed_removed": 0.37539683101432664,
+            "foreground_centroid_random": 0.5285714344254562,
+            "foreground_signed_random": 0.40992063922541483,
+            "background_centroid": 0.04523809658629554,
+            "background_augmented": 0.08571428805589676,
+            "background_signed": 0.609523810694615,
+            "background_centroid_removed": 0.09523809775710106,
+            "background_signed_removed": 0.639682542106935,
+            "background_centroid_random": 0.04563492199494725,
+            "background_signed_random": 0.6107142867786544
+          }
+        },
+        "Hyundai Ioniq 9": {
+          "folds": 5040,
+          "photos": 13,
+          "design": "ca724904a299302fd9967d72f3e533e80bd872d31e9c8fa3d099aa5fa76021ca",
+          "mean": {
+            "rgb_centroid": 0.5178571457279817,
+            "rgb_augmented": 0.57738095608259,
+            "rgb_signed": 0.7439153448042889,
+            "rgb_centroid_removed": 0.5317460344542586,
+            "rgb_signed_removed": 0.8182539669648995,
+            "rgb_centroid_random": 0.5170304261088844,
+            "rgb_signed_random": 0.743320106644006,
+            "foreground_centroid": 0.2202380969115193,
+            "foreground_augmented": 0.39007936755106565,
+            "foreground_signed": 0.8132275105498377,
+            "foreground_centroid_removed": 0.563492065458189,
+            "foreground_signed_removed": 0.8854497321955268,
+            "foreground_centroid_random": 0.21994047790529236,
+            "foreground_signed_random": 0.812996028987543,
+            "background_centroid": 0.6619047678947921,
+            "background_augmented": 0.7253968267834612,
+            "background_signed": 0.46111111839612323,
+            "background_centroid_removed": 0.7075396855110451,
+            "background_signed_removed": 0.4785714349931195,
+            "background_centroid_random": 0.6632275192421817,
+            "background_signed_random": 0.4603836052001469
+          }
+        }
+      }
+    },
+    "siglip": {
+      "staged": {
+        "primary": {
+          "rgb_centroid": {
+            "estimate": {
+              "point": 0.7406158748808361,
+              "ci": [
+                0.6613085236937899,
+                0.8144288831109843
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_augmented": {
+            "estimate": {
+              "point": 0.7429301608068601,
+              "ci": [
+                0.6735772816221677,
+                0.8156230569062163
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed": {
+            "estimate": {
+              "point": 0.7056444471668628,
+              "ci": [
+                0.6589215706685344,
+                0.7579723230199209
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_centroid_removed": {
+            "estimate": {
+              "point": 0.7419619068889389,
+              "ci": [
+                0.6728903899174628,
+                0.815155832965939
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed_removed": {
+            "estimate": {
+              "point": 0.707003177901393,
+              "ci": [
+                0.6570562714568751,
+                0.767167165054154
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_centroid_random": {
+            "estimate": {
+              "point": 0.7412539701439086,
+              "ci": [
+                0.6625024976852631,
+                0.8164079951881514
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "rgb_signed_random": {
+            "estimate": {
+              "point": 0.7048000027330148,
+              "ci": [
+                0.6584347397989537,
+                0.7562568548378841
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid": {
+            "estimate": {
+              "point": 0.6577206379169509,
+              "ci": [
+                0.5715723651640056,
+                0.726632274770985
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_augmented": {
+            "estimate": {
+              "point": 0.664346034556911,
+              "ci": [
+                0.5809125480144643,
+                0.732375604524223
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed": {
+            "estimate": {
+              "point": 0.6723650823207129,
+              "ci": [
+                0.6199769703378405,
+                0.7238776632588972
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid_removed": {
+            "estimate": {
+              "point": 0.6715682570605049,
+              "ci": [
+                0.5921671978438533,
+                0.7413926757394331
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed_removed": {
+            "estimate": {
+              "point": 0.676390479041565,
+              "ci": [
+                0.6241590782099335,
+                0.7266325404810056
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_centroid_random": {
+            "estimate": {
+              "point": 0.6566539712562447,
+              "ci": [
+                0.5657054438987688,
+                0.7226042136497046
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          },
+          "gray_signed_random": {
+            "estimate": {
+              "point": 0.6727111139524551,
+              "ci": [
+                0.62031385178041,
+                0.7237203761046405
+              ],
+              "identities": 25,
+              "blocks": 15
+            }
+          }
+        },
+        "same_session": {
+          "rgb_centroid": {
+            "estimate": {
+              "point": 0.9777777777777779,
+              "ci": [
+                0.9249999999999999,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_augmented": {
+            "estimate": {
+              "point": 0.9333333333333333,
+              "ci": [
+                0.8444444444444444,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed": {
+            "estimate": {
+              "point": 0.7966666666666666,
+              "ci": [
+                0.6633333333333334,
+                0.9354166666666667
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_centroid_removed": {
+            "estimate": {
+              "point": 0.9587301587301587,
+              "ci": [
+                0.9142857142857143,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed_removed": {
+            "estimate": {
+              "point": 0.7733333333333333,
+              "ci": [
+                0.6505555555555557,
+                0.9166666666666666
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_centroid_random": {
+            "estimate": {
+              "point": 0.9793650793650792,
+              "ci": [
+                0.9303571428571428,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "rgb_signed_random": {
+            "estimate": {
+              "point": 0.7966666666666666,
+              "ci": [
+                0.6614814814814814,
+                0.9375
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid": {
+            "estimate": {
+              "point": 0.8388888888888889,
+              "ci": [
+                0.715,
+                0.95
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_augmented": {
+            "estimate": {
+              "point": 0.8388888888888889,
+              "ci": [
+                0.7124999999999999,
+                0.95
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed": {
+            "estimate": {
+              "point": 0.7359259259259259,
+              "ci": [
+                0.5813333333333333,
+                0.9020833333333333
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid_removed": {
+            "estimate": {
+              "point": 0.8888888888888888,
+              "ci": [
+                0.7727272727272727,
+                1.0
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed_removed": {
+            "estimate": {
+              "point": 0.7424867724867724,
+              "ci": [
+                0.5798354978354977,
+                0.9249999999999999
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_centroid_random": {
+            "estimate": {
+              "point": 0.8166666666666667,
+              "ci": [
+                0.7,
+                0.9375
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          },
+          "gray_signed_random": {
+            "estimate": {
+              "point": 0.7337037037037037,
+              "ci": [
+                0.5788888888888889,
+                0.9020833333333333
+              ],
+              "identities": 9,
+              "blocks": 8
+            }
+          }
+        },
+        "per_identity": {
+          "macbook-neo": {
+            "rgb_centroid": 0.8000000059604645,
+            "rgb_augmented": 0.7749999970197677,
+            "rgb_signed": 0.9499999970197678,
+            "rgb_centroid_removed": 0.7333333343267441,
+            "rgb_signed_removed": 1.0,
+            "rgb_centroid_random": 0.8000000059604645,
+            "rgb_signed_random": 0.9499999970197678,
+            "gray_centroid": 0.6000000044703484,
+            "gray_augmented": 0.65,
+            "gray_signed": 1.0,
+            "gray_centroid_removed": 0.7250000029802323,
+            "gray_signed_removed": 1.0,
+            "gray_centroid_random": 0.6000000044703484,
+            "gray_signed_random": 1.0
+          },
+          "skoda-elroq": {
+            "rgb_centroid": 0.1250000037252903,
+            "rgb_augmented": 0.17500000521540643,
+            "rgb_signed": 0.6000000044703484,
+            "rgb_centroid_removed": 0.15000000447034836,
+            "rgb_signed_removed": 0.5916666701436043,
+            "rgb_centroid_random": 0.1250000037252903,
+            "rgb_signed_random": 0.6000000044703484,
+            "gray_centroid": 0.02500000074505806,
+            "gray_augmented": 0.02500000074505806,
+            "gray_signed": 0.5083333313465118,
+            "gray_centroid_removed": 0.0416666679084301,
+            "gray_signed_removed": 0.5083333306014538,
+            "gray_centroid_random": 0.02500000074505806,
+            "gray_signed_random": 0.5083333313465118
+          },
+          "hyundai-ioniq-9": {
+            "rgb_centroid": 0.5624999940395355,
+            "rgb_augmented": 0.5749999970197678,
+            "rgb_signed": 0.6583333268761635,
+            "rgb_centroid_removed": 0.5958333298563957,
+            "rgb_signed_removed": 0.7333333298563958,
+            "rgb_centroid_random": 0.5624999940395355,
+            "rgb_signed_random": 0.6541666612029076,
+            "gray_centroid": 0.41249999552965166,
+            "gray_augmented": 0.39999999701976774,
+            "gray_signed": 0.6541666612029076,
+            "gray_centroid_removed": 0.41666666269302366,
+            "gray_signed_removed": 0.6958333343267441,
+            "gray_centroid_random": 0.41249999552965166,
+            "gray_signed_random": 0.6541666612029076
+          },
+          "bmw-ix3-na5": {
+            "rgb_centroid": 0.6750000059604645,
+            "rgb_augmented": 0.625,
+            "rgb_signed": 0.3500000074505806,
+            "rgb_centroid_removed": 0.7000000089406967,
+            "rgb_signed_removed": 0.37500000968575475,
+            "rgb_centroid_random": 0.6833333402872086,
+            "rgb_signed_random": 0.3500000074505806,
+            "gray_centroid": 0.6000000014901161,
+            "gray_augmented": 0.5500000044703484,
+            "gray_signed": 0.3583333395421505,
+            "gray_centroid_removed": 0.5833333373069763,
+            "gray_signed_removed": 0.34166667312383653,
+            "gray_centroid_random": 0.6000000014901161,
+            "gray_signed_random": 0.3583333395421505
+          },
+          "mercedes-cla-c174": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.9,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.9083333343267441,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.8833333343267441,
+            "gray_centroid": 0.9666666656732559,
+            "gray_augmented": 1.0,
+            "gray_signed": 0.8500000044703484,
+            "gray_centroid_removed": 1.0,
+            "gray_signed_removed": 0.9083333373069763,
+            "gray_centroid_random": 0.9666666656732559,
+            "gray_signed_random": 0.8666666701436043
+          },
+          "suzuki-e-vitara": {
+            "rgb_centroid": 0.94,
+            "rgb_augmented": 0.96,
+            "rgb_signed": 0.82,
+            "rgb_centroid_removed": 0.915,
+            "rgb_signed_removed": 0.805,
+            "rgb_centroid_random": 0.94,
+            "rgb_signed_random": 0.82,
+            "gray_centroid": 0.78,
+            "gray_augmented": 0.78,
+            "gray_signed": 0.795,
+            "gray_centroid_removed": 0.775,
+            "gray_signed_removed": 0.74,
+            "gray_centroid_random": 0.78,
+            "gray_signed_random": 0.785
+          },
+          "nissan-leaf-ze2": {
+            "rgb_centroid": 0.6250000149011612,
+            "rgb_augmented": 0.6250000149011612,
+            "rgb_signed": 0.7166666775941849,
+            "rgb_centroid_removed": 0.6250000149011612,
+            "rgb_signed_removed": 0.733333346247673,
+            "rgb_centroid_random": 0.6250000149011612,
+            "rgb_signed_random": 0.7083333432674408,
+            "gray_centroid": 0.5,
+            "gray_augmented": 0.5250000029802322,
+            "gray_signed": 0.6583333402872086,
+            "gray_centroid_removed": 0.600000011920929,
+            "gray_signed_removed": 0.6916666761040687,
+            "gray_centroid_random": 0.5,
+            "gray_signed_random": 0.6583333402872086
+          },
+          "nintendo-switch-2": {
+            "rgb_centroid": 0.8999999970197677,
+            "rgb_augmented": 0.8749999940395355,
+            "rgb_signed": 0.8333333253860473,
+            "rgb_centroid_removed": 0.8833333283662796,
+            "rgb_signed_removed": 0.7749999970197677,
+            "rgb_centroid_random": 0.8999999970197677,
+            "rgb_signed_random": 0.8333333253860473,
+            "gray_centroid": 1.0,
+            "gray_augmented": 1.0,
+            "gray_signed": 0.8249999940395355,
+            "gray_centroid_removed": 1.0,
+            "gray_signed_removed": 0.7999999940395355,
+            "gray_centroid_random": 1.0,
+            "gray_signed_random": 0.8249999940395355
+          },
+          "xiaomi-yu7": {
+            "rgb_centroid": 0.8333333432674408,
+            "rgb_augmented": 0.800000011920929,
+            "rgb_signed": 0.6377777884403865,
+            "rgb_centroid_removed": 0.8111111223697662,
+            "rgb_signed_removed": 0.6155555665493011,
+            "rgb_centroid_random": 0.8333333432674408,
+            "rgb_signed_random": 0.635555566350619,
+            "gray_centroid": 0.922222226858139,
+            "gray_augmented": 0.8777777850627899,
+            "gray_signed": 0.624444454908371,
+            "gray_centroid_removed": 0.8511111199855804,
+            "gray_signed_removed": 0.5977777858575185,
+            "gray_centroid_random": 0.922222226858139,
+            "gray_signed_random": 0.624444454908371
+          },
+          "zeekr-7x": {
+            "rgb_centroid": 0.5166666785875956,
+            "rgb_augmented": 0.48333334376414616,
+            "rgb_signed": 0.5633333404858907,
+            "rgb_centroid_removed": 0.5066666801770529,
+            "rgb_signed_removed": 0.57000000278155,
+            "rgb_centroid_random": 0.5133333454529444,
+            "rgb_signed_random": 0.5633333404858907,
+            "gray_centroid": 0.7999999980131786,
+            "gray_augmented": 0.75,
+            "gray_signed": 0.6033333361148834,
+            "gray_centroid_removed": 0.7233333418766658,
+            "gray_signed_removed": 0.6166666686534882,
+            "gray_centroid_random": 0.7999999980131786,
+            "gray_signed_random": 0.600000003973643
+          },
+          "leapmotor-b10": {
+            "rgb_centroid": 0.5500000149011612,
+            "rgb_augmented": 0.5166666785875956,
+            "rgb_signed": 0.5933333386977514,
+            "rgb_centroid_removed": 0.5166666800777118,
+            "rgb_signed_removed": 0.583333338300387,
+            "rgb_centroid_random": 0.5500000149011612,
+            "rgb_signed_random": 0.5900000055631002,
+            "gray_centroid": 0.4333333373069763,
+            "gray_augmented": 0.4333333373069763,
+            "gray_signed": 0.6166666706403097,
+            "gray_centroid_removed": 0.45000000298023224,
+            "gray_signed_removed": 0.6233333418766658,
+            "gray_centroid_random": 0.4433333367109299,
+            "gray_signed_random": 0.6133333365122478
+          },
+          "hyundai-inster": {
+            "rgb_centroid": 0.25,
+            "rgb_augmented": 0.3,
+            "rgb_signed": 0.65,
+            "rgb_centroid_removed": 0.25,
+            "rgb_signed_removed": 0.7,
+            "rgb_centroid_random": 0.25,
+            "rgb_signed_random": 0.65,
+            "gray_centroid": 0.25,
+            "gray_augmented": 0.3,
+            "gray_signed": 0.5,
+            "gray_centroid_removed": 0.3,
+            "gray_signed_removed": 0.55,
+            "gray_centroid_random": 0.25,
+            "gray_signed_random": 0.5
+          },
+          "mac-mini-2024": {
+            "rgb_centroid": 0.7,
+            "rgb_augmented": 0.5857142848627908,
+            "rgb_signed": 0.7738095232418605,
+            "rgb_centroid_removed": 0.6261904801641192,
+            "rgb_signed_removed": 0.6476190498897008,
+            "rgb_centroid_random": 0.6976190481867109,
+            "rgb_signed_random": 0.7738095232418605,
+            "gray_centroid": 0.6571428656578064,
+            "gray_augmented": 0.6428571513720921,
+            "gray_signed": 0.6761904810156141,
+            "gray_centroid_removed": 0.6357142908232553,
+            "gray_signed_removed": 0.5976190464837211,
+            "gray_centroid_random": 0.6571428656578064,
+            "gray_signed_random": 0.6785714328289032
+          },
+          "byd-bd11": {
+            "rgb_centroid": 0.3976190515926906,
+            "rgb_augmented": 0.4047619010720934,
+            "rgb_signed": 0.9928571428571429,
+            "rgb_centroid_removed": 0.39285714328289034,
+            "rgb_signed_removed": 0.9785714285714285,
+            "rgb_centroid_random": 0.39761904946395327,
+            "rgb_signed_random": 0.9928571428571429,
+            "gray_centroid": 0.28809524306229184,
+            "gray_augmented": 0.3119047658784049,
+            "gray_signed": 0.9023809552192688,
+            "gray_centroid_removed": 0.3690476191895349,
+            "gray_signed_removed": 0.9071428622518267,
+            "gray_centroid_random": 0.28809524306229184,
+            "gray_signed_random": 0.9047619070325579
+          },
+          "kia-ev2": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.895,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.895,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.895,
+            "gray_centroid": 0.86,
+            "gray_augmented": 0.88,
+            "gray_signed": 0.945,
+            "gray_centroid_removed": 0.87,
+            "gray_signed_removed": 0.945,
+            "gray_centroid_random": 0.86,
+            "gray_signed_random": 0.95
+          },
+          "unitree-g1": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.8666666746139526,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.8222222328186035,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.8722222298383713,
+            "gray_centroid": 0.7166666835546494,
+            "gray_augmented": 0.7166666835546494,
+            "gray_signed": 0.7166666835546494,
+            "gray_centroid_removed": 0.6777777969837189,
+            "gray_signed_removed": 0.7277777940034866,
+            "gray_centroid_random": 0.7166666835546494,
+            "gray_signed_random": 0.722222238779068
+          },
+          "meta-quest-3s": {
+            "rgb_centroid": 0.92,
+            "rgb_augmented": 0.84,
+            "rgb_signed": 0.71,
+            "rgb_centroid_removed": 0.88,
+            "rgb_signed_removed": 0.69,
+            "rgb_centroid_random": 0.92,
+            "rgb_signed_random": 0.71,
+            "gray_centroid": 0.88,
+            "gray_augmented": 0.84,
+            "gray_signed": 0.755,
+            "gray_centroid_removed": 0.81,
+            "gray_signed_removed": 0.75,
+            "gray_centroid_random": 0.885,
+            "gray_signed_random": 0.75
+          },
+          "adidas-trionda": {
+            "rgb_centroid": 0.6200000095367432,
+            "rgb_augmented": 0.6333333492279053,
+            "rgb_signed": 0.8666666686534882,
+            "rgb_centroid_removed": 0.6333333492279053,
+            "rgb_signed_removed": 0.8733333349227905,
+            "rgb_centroid_random": 0.6200000095367432,
+            "rgb_signed_random": 0.8633333349227905,
+            "gray_centroid": 0.26666667461395266,
+            "gray_augmented": 0.26666667461395266,
+            "gray_signed": 0.6833333373069763,
+            "gray_centroid_removed": 0.26666667461395266,
+            "gray_signed_removed": 0.7633333349227905,
+            "gray_centroid_random": 0.26666667461395266,
+            "gray_signed_random": 0.686666669845581
+          },
+          "paris-2024-olympic-gold-medal": {
+            "rgb_centroid": 0.9333333283662796,
+            "rgb_augmented": 0.9166666626930237,
+            "rgb_signed": 0.5666666716337204,
+            "rgb_centroid_removed": 0.9499999970197678,
+            "rgb_signed_removed": 0.5666666716337204,
+            "rgb_centroid_random": 0.9416666626930237,
+            "rgb_signed_random": 0.5666666716337204,
+            "gray_centroid": 0.9666666626930237,
+            "gray_augmented": 0.9666666626930237,
+            "gray_signed": 0.6500000074505806,
+            "gray_centroid_removed": 0.9666666626930237,
+            "gray_signed_removed": 0.6166666731238365,
+            "gray_centroid_random": 0.9666666626930237,
+            "gray_signed_random": 0.6500000074505806
+          },
+          "paris-2024-paralympic-gold-medal": {
+            "rgb_centroid": 0.785,
+            "rgb_augmented": 0.78,
+            "rgb_signed": 0.605,
+            "rgb_centroid_removed": 0.745,
+            "rgb_signed_removed": 0.6,
+            "rgb_centroid_random": 0.79,
+            "rgb_signed_random": 0.615,
+            "gray_centroid": 0.625,
+            "gray_augmented": 0.665,
+            "gray_signed": 0.63,
+            "gray_centroid_removed": 0.68,
+            "gray_signed_removed": 0.555,
+            "gray_centroid_random": 0.625,
+            "gray_signed_random": 0.625
+          },
+          "artemis-ii-crew-mission-emblem": {
+            "rgb_centroid": 0.7777777751286824,
+            "rgb_augmented": 0.7111111104488372,
+            "rgb_signed": 0.600000003973643,
+            "rgb_centroid_removed": 0.7333333273728688,
+            "rgb_signed_removed": 0.6111111134290695,
+            "rgb_centroid_random": 0.7777777751286824,
+            "rgb_signed_random": 0.588888892531395,
+            "gray_centroid": 0.7111111164093018,
+            "gray_augmented": 0.7555555502573649,
+            "gray_signed": 0.6222222208976745,
+            "gray_centroid_removed": 0.7555555502573649,
+            "gray_signed_removed": 0.6555555562178293,
+            "gray_centroid_random": 0.7111111164093018,
+            "gray_signed_random": 0.6222222208976745
+          },
+          "nintendo-joy-con-2": {
+            "rgb_centroid": 0.7333333343267441,
+            "rgb_augmented": 0.8333333313465119,
+            "rgb_signed": 0.5916666731238365,
+            "rgb_centroid_removed": 0.8083333313465119,
+            "rgb_signed_removed": 0.566666679084301,
+            "rgb_centroid_random": 0.7333333343267441,
+            "rgb_signed_random": 0.5916666731238365,
+            "gray_centroid": 0.48333334624767305,
+            "gray_augmented": 0.5166666775941848,
+            "gray_signed": 0.8250000014901161,
+            "gray_centroid_removed": 0.5166666775941848,
+            "gray_signed_removed": 0.8416666641831398,
+            "gray_centroid_random": 0.4583333469927311,
+            "gray_signed_random": 0.8250000014901161
+          },
+          "raspberry-pi-pico-2": {
+            "rgb_centroid": 0.5666666666666667,
+            "rgb_augmented": 0.5666666666666667,
+            "rgb_signed": 0.5,
+            "rgb_centroid_removed": 0.55,
+            "rgb_signed_removed": 0.5,
+            "rgb_centroid_random": 0.5666666666666667,
+            "rgb_signed_random": 0.5,
+            "gray_centroid": 0.4,
+            "gray_augmented": 0.43333333333333335,
+            "gray_signed": 0.5333333333333333,
+            "gray_centroid_removed": 0.45,
+            "gray_signed_removed": 0.5,
+            "gray_centroid_random": 0.38333333333333336,
+            "gray_signed_random": 0.5333333333333333
+          },
+          "china-railway-cr400af-s": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.7,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.75,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.7,
+            "gray_centroid": 0.75,
+            "gray_augmented": 0.75,
+            "gray_signed": 0.65,
+            "gray_centroid_removed": 0.75,
+            "gray_signed_removed": 0.7,
+            "gray_centroid_random": 0.75,
+            "gray_signed_random": 0.65
+          },
+          "iphone-air": {
+            "rgb_centroid": 1.0,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.75,
+            "rgb_centroid_removed": 1.0,
+            "rgb_signed_removed": 0.8,
+            "rgb_centroid_random": 1.0,
+            "rgb_signed_random": 0.75,
+            "gray_centroid": 0.95,
+            "gray_augmented": 0.95,
+            "gray_signed": 0.75,
+            "gray_centroid_removed": 1.0,
+            "gray_signed_removed": 0.8,
+            "gray_centroid_random": 0.95,
+            "gray_signed_random": 0.75
+          },
+          "samsung-galaxy-s25-ultra": {
+            "rgb_centroid": 0.8749999850988388,
+            "rgb_augmented": 1.0,
+            "rgb_signed": 0.4750000096857548,
+            "rgb_centroid_removed": 0.899999988079071,
+            "rgb_signed_removed": 0.4750000089406967,
+            "rgb_centroid_random": 0.8749999850988388,
+            "rgb_signed_random": 0.48333334401249883,
+            "gray_centroid": 0.7250000059604644,
+            "gray_augmented": 0.7250000059604644,
+            "gray_signed": 0.41666667684912684,
+            "gray_centroid_removed": 0.7250000029802323,
+            "gray_signed_removed": 0.37500000968575475,
+            "gray_centroid_random": 0.7250000059604644,
+            "gray_signed_random": 0.41666667684912684
+          },
+          "milano-cortina-2026-olympic-torch": {
+            "rgb_centroid": 0.25,
+            "rgb_augmented": 0.5,
+            "rgb_signed": 0.85,
+            "rgb_centroid_removed": 0.45,
+            "rgb_signed_removed": 1.0,
+            "rgb_centroid_random": 0.25,
+            "rgb_signed_random": 0.85,
+            "gray_centroid": 0.25,
+            "gray_augmented": 0.3,
+            "gray_signed": 0.4,
+            "gray_centroid_removed": 0.35,
+            "gray_signed_removed": 0.55,
+            "gray_centroid_random": 0.25,
+            "gray_signed_random": 0.4
+          },
+          "dji-avata-2": {
+            "rgb_centroid": 0.6666666666666666,
+            "rgb_augmented": 0.6166666706403097,
+            "rgb_signed": 0.8333333333333334,
+            "rgb_centroid_removed": 0.6722222208976746,
+            "rgb_signed_removed": 0.8333333333333334,
+            "rgb_centroid_random": 0.6666666666666666,
+            "rgb_signed_random": 0.8333333333333334,
+            "gray_centroid": 0.6611111203829447,
+            "gray_augmented": 0.6722222288449605,
+            "gray_signed": 0.8222222208976746,
+            "gray_centroid_removed": 0.6833333373069763,
+            "gray_signed_removed": 0.7555555582046509,
+            "gray_centroid_random": 0.6611111203829447,
+            "gray_signed_random": 0.8222222208976746
+          }
+        }
+      },
+      "masked_development": {
+        "MacBook Neo": {
+          "folds": 420,
+          "photos": 11,
+          "design": "3db8a413c7de725cdcf9d1d46d8faaa6b2bb99a10f17f9471d737ec81edf1f5e",
+          "mean": {
+            "rgb_centroid": 0.8666666647508031,
+            "rgb_augmented": 0.9119047607339564,
+            "rgb_signed": 0.9880952372437432,
+            "rgb_centroid_removed": 0.8611111094554266,
+            "rgb_signed_removed": 1.0,
+            "rgb_centroid_random": 0.8658730138625418,
+            "rgb_signed_random": 0.9892857132923035,
+            "foreground_centroid": 0.7285714341416245,
+            "foreground_augmented": 0.7928571447020485,
+            "foreground_signed": 1.0,
+            "foreground_centroid_removed": 0.8206349201500416,
+            "foreground_signed_removed": 0.9936507928939092,
+            "foreground_centroid_random": 0.7265873070983659,
+            "foreground_signed_random": 1.0,
+            "background_centroid": 0.4095238161938531,
+            "background_augmented": 0.500000007876328,
+            "background_signed": 0.5269841285688537,
+            "background_centroid_removed": 0.4952381027241548,
+            "background_signed_removed": 0.5047619072809106,
+            "background_centroid_random": 0.4099206415315469,
+            "background_signed_random": 0.5293650811626798
+          }
+        },
+        "\u0160koda Elroq": {
+          "folds": 420,
+          "photos": 11,
+          "design": "3ae9d57f8d0fb6ba3d76d2e90663bf544c285e78d5ce5055c88fcbf92d49edf7",
+          "mean": {
+            "rgb_centroid": 0.41904762241811977,
+            "rgb_augmented": 0.4809523841454869,
+            "rgb_signed": 0.5738095284927459,
+            "rgb_centroid_removed": 0.47063492561380066,
+            "rgb_signed_removed": 0.5658730203551906,
+            "rgb_centroid_random": 0.4150793681542079,
+            "rgb_signed_random": 0.5750000045767852,
+            "foreground_centroid": 0.4238095284927459,
+            "foreground_augmented": 0.4071428618260792,
+            "foreground_signed": 0.4555555618235043,
+            "foreground_centroid_removed": 0.4119047669782525,
+            "foreground_signed_removed": 0.48571429210049766,
+            "foreground_centroid_random": 0.4265873061049552,
+            "foreground_signed_random": 0.45396826018889747,
+            "background_centroid": 0.36428572063644726,
+            "background_augmented": 0.3880952443750132,
+            "background_signed": 0.5150793662738232,
+            "background_centroid_removed": 0.3880952443040553,
+            "background_signed_removed": 0.48333333751985,
+            "background_centroid_random": 0.3638888952632745,
+            "background_signed_random": 0.5154761915760381
+          }
+        },
+        "Hyundai Ioniq 9": {
+          "folds": 5040,
+          "photos": 13,
+          "design": "ca724904a299302fd9967d72f3e533e80bd872d31e9c8fa3d099aa5fa76021ca",
+          "mean": {
+            "rgb_centroid": 0.6880952407738992,
+            "rgb_augmented": 0.6892857163287108,
+            "rgb_signed": 0.7145502702229553,
+            "rgb_centroid_removed": 0.7134920649762665,
+            "rgb_signed_removed": 0.7203042378708248,
+            "rgb_centroid_random": 0.6885912725081046,
+            "rgb_signed_random": 0.7150132332499775,
+            "foreground_centroid": 0.7357142866929136,
+            "foreground_augmented": 0.7456349228493988,
+            "foreground_signed": 0.707275135271133,
+            "foreground_centroid_removed": 0.7417989443721515,
+            "foreground_signed_removed": 0.684656088379404,
+            "foreground_centroid_random": 0.7359126994563711,
+            "foreground_signed_random": 0.7075066168216013,
+            "background_centroid": 0.5432539757902897,
+            "background_augmented": 0.5718254031761298,
+            "background_signed": 0.3629629689490511,
+            "background_centroid_removed": 0.5712963028204819,
+            "background_signed_removed": 0.4152116447007136,
+            "background_centroid_random": 0.5426256689435196,
+            "background_signed_random": 0.3626984186766167
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace: [visible feature of B] with [visible feature of A]\nAnswer: physical change.",
+    "seconds": 2.250110799999675,
+    "tokens": 22
+  },
+  "permuted": {
+    "text": "Replace: [visible feature of B] with [visible feature of A]\nAnswer: [visible feature of B] is a black object.",
+    "seconds": 3.0563827000005404,
+    "tokens": 30
+  }
+}

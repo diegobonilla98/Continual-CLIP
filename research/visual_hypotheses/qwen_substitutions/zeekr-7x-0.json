@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the black roof rack on object B with a white roof rack.",
+    "seconds": 1.5676101000008202,
+    "tokens": 15
+  },
+  "permuted": {
+    "text": "Replace the black roof rack on object B with a white roof rack.",
+    "seconds": 1.4176590999995824,
+    "tokens": 15
+  }
+}

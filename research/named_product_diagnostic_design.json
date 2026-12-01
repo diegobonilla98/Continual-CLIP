@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "status": "exploratory_single_review",
+  "target": "MacBook Neo",
+  "revealed": "2026-03-04",
+  "reveal_source": "https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/",
+  "scope": "An open production MacBook Neo whose display housing and keyboard deck are both visible. Gallery controls are open MacBook Air models photographed from a range of angles.",
+  "design_notes": [
+    "One reviewer screened visible identity and published source records before model scoring. Group IDs are provisional capture sessions.",
+    "Choose two target groups per gallery and include all four Air controls in every gallery. Average every possible 1-, 3- or 5-shot subset independently inside each gallery split. These splits share photographs and do not supply independent observations.",
+    "Creators can recur in different sessions. RGB files and achromatic versions are scored independently. Grayscale preserves screen and scene content.",
+    "The real-name blend uses the existing demonstration weight and the kernel uses its default beta. No target AP was used to set either."
+  ],
+  "prompts": {
+    "real_name": "a photo of an open Apple MacBook Neo",
+    "coarse": "a photo of an open Apple laptop",
+    "detailed": "a photo of an open thin aluminum Apple laptop with a continuous upper display bezel, a central camera without a display notch, and light keycaps",
+    "attributes": [
+      "a photo of a thin aluminum Apple laptop",
+      "a photo of an Apple laptop with a continuous upper display bezel around the camera and an unnotched screen",
+      "a photo of an Apple laptop with light keycaps"
+    ]
+  },
+  "exclusions": {
+    "asset-cf599f30b482a4ef0729": "Edited background. The source page attributes the original photograph to Locke Cole.",
+    "asset-da4f7a6ebcd07995269f": "Photographer documents background removal and later color and sharpness edits.",
+    "asset-6247a0722159fe8b9702": "The source page's original metadata indicates Apple Photos Clean Up and generative AI editing.",
+    "asset-82231b684d0ef11b7083": "Derivative with screen content blurred. The original M2 control stays in the pool.",
+    "asset-69ed9d2c3a7dfbc78944": "Source supports the Air M3 identity but the frame is a keyboard crop across two laptops. It does not meet the whole open laptop scope."
+  },
+  "photos": [
+    {
+      "id": "asset-841b9a54ea08bc7b077f",
+      "sha256": "841b9a54ea08bc7b077fd09f258b19635e935885f1ee6d01776c33d4812112cb",
+      "date": "2026-03-11",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo_in_Apple_Store.jpg",
+      "role": "positive",
+      "group": "banana2026-apple-store-march11",
+      "evidence": "File page identifies an original March 11 store photo with matching iPhone EXIF. The review sees a display laptop from above on a wood table."
+    },
+    {
+      "id": "asset-0708677df426b47f62ca",
+      "sha256": "0708677df426b47f62ca20268eb75650637b04df758eac8ab04ae3e665d395d3",
+      "date": "2026-07-17",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo_on_ironing_board.jpg",
+      "role": "positive",
+      "group": "ilostmykeys-own-laptop-july17",
+      "evidence": "Source identifies the photographer's silver MacBook Neo on an ironing board. Capture date and domestic setting differ from the retail photos."
+    },
+    {
+      "id": "asset-7d4a0145e4593fa383eb",
+      "sha256": "7d4a0145e4593fa383eb0108e8c7e985c3bb4b56e0ad3ae4202613ab5462fdf3",
+      "date": "2026-04-12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macbook_Neo_Blush_model_-_2.jpg",
+      "role": "positive",
+      "group": "kyu3-nagoya-neo-april12",
+      "evidence": "Creator's own photo at an electronics retailer in Nagoya on April 12. The same contributor has Air controls from other capture dates and venues."
+    },
+    {
+      "id": "asset-7e1a0cbd7075291ce4b4",
+      "sha256": "7e1a0cbd7075291ce4b4d61da544be659918bc2f48bc68bc152d11cc51ee765c",
+      "date": "2026-03-12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo_(512GB_Blush;_2026).webp",
+      "role": "positive",
+      "group": "locke-cole-neo-march12",
+      "evidence": "Source identifies the original Blush 512GB capture and links related photos. The removed-background image credited to another editor is excluded."
+    },
+    {
+      "id": "asset-677934691e228188c125",
+      "sha256": "677934691e228188c125f535a75a0400d92f2ca9359152181d78e17ef337995e",
+      "date": "2026-05-04",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo_in_Citrus.jpg",
+      "role": "positive",
+      "group": "padgriffin-neo-may04",
+      "evidence": "Original Citrus photo dated May 4, with Wikipedia on screen and a plain indoor background."
+    },
+    {
+      "id": "asset-6e0cf16e1947d4350a0d",
+      "sha256": "6e0cf16e1947d4350a0d40ecf9d2576f95beb63df31ba1971447d09b4d26e223",
+      "date": "2026-10-12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo_silver.jpg",
+      "role": "positive",
+      "group": "futaba-neo-october12",
+      "evidence": "Creator's original silver Neo photo, with October EXIF. A MacBook Air control by the same uploader was captured in January 2024 on a different camera."
+    },
+    {
+      "id": "asset-0d84dfb243a8abf74440",
+      "sha256": "0d84dfb243a8abf744403d63af862c3c3823ce6d54d2419d1803251838e62578",
+      "date": "2026-03-11",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Neo-5594.jpg",
+      "role": "positive",
+      "group": "nehler-neo-march11",
+      "evidence": "Source is an original citrus product photo with Canon EOS R5 Mark II EXIF, a long exposure and a distinct scene. It shares a calendar date with the Banana2026 store photo. The capture setup and camera support separate provisional groups."
+    },
+    {
+      "id": "asset-5c763f4da6a5c334cb4f",
+      "sha256": "5c763f4da6a5c334cb4f5df62882ddb3d51e8bd14d399728273a393cb0f0f4dc",
+      "date": "2022-07-30",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Starlight_model.jpg",
+      "role": "control",
+      "group": "kyu3-nagoya-air-july2022",
+      "evidence": "Original M2 starlight model photo from an electronics retailer in Nagoya in July 2022, distinct from the 2026 captures."
+    },
+    {
+      "id": "asset-7603c90f0d087fc3b84a",
+      "sha256": "7603c90f0d087fc3b84ac0ebab18898152455ed60aac8698b5c363657e9c1288",
+      "date": "2024-01-14",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(A2681)_Interface.jpg",
+      "role": "control",
+      "group": "futaba-air-january2024",
+      "evidence": "Own work image labeled MacBook Air A2681 with January 2024 EXIF. The file history links the uploader to one Neo photographer. The captures have different dates and camera metadata."
+    },
+    {
+      "id": "asset-aa1e64f26111fb2d641f",
+      "sha256": "aa1e64f26111fb2d641f54628d7ee69d08f0286b487cde4d9f4a4df536dee4a0",
+      "date": "2025-12-23",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(13-inch,_M4,_Silver).jpg",
+      "role": "control",
+      "group": "azuresaturn-air-december2025",
+      "evidence": "Creator's 13-inch silver M4 photo in an open top view. Use a single view from this capture session."
+    },
+    {
+      "id": "asset-5704e8439e4d8d07c272",
+      "sha256": "5704e8439e4d8d07c2726ae4120b78d87a4369330208f1187015eb57193302a0",
+      "date": "2026-03-14",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M5_Macbook_Air_13_Sky_Blue_model.jpg",
+      "role": "control",
+      "group": "kyu3-kasugai-air-march14",
+      "evidence": "Original MacBook Air M5 photo at an electronics retailer in Kasugai on March 14. The photographer also contributed the Neo photo from a different city and date."
+    }
+  ]
+}

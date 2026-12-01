@@ -1,0 +1,241 @@
+[
+  {
+    "id": "g1-uav-expo",
+    "role": "support",
+    "group": "uav-expo-2024-g1",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Unitree_G1.jpg/960px-Unitree_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+    "source_sha256": "90169f8a3b7d20b2c60e1adb40a3d4b1fc3e2ed4cdee34306bfef35da22f3da5",
+    "credit": "Sayanesy",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "capture_evidence": "Original full-body photo of a physical G1 at UAV Expo. The 2024 show floor and robot pose differ from the other exhibition photos.",
+    "captured": "2024-11-18"
+  },
+  {
+    "id": "g1-lisbon",
+    "role": "support",
+    "group": "web-summit-lisbon-2025",
+    "media_url": "https://live.staticflickr.com/65535/54915632797_881953a6d3_b.jpg",
+    "source_url": "https://www.flickr.com/photos/websummit/54915632797/",
+    "source_sha256": "9d1c6ee7b708875d515b0abcc36c0c016dc322c53219a8b4e4a4bf68cfc20c58",
+    "credit": "Sam Barnes / Web Summit via Sportsfile",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The compact silver shell and illuminated oval visor are visible in a full-body G1 demonstration shot. Count all Web Summit Lisbon dates as one event group.",
+    "captured": "2025-11-11"
+  },
+  {
+    "id": "g1-haml",
+    "role": "support",
+    "group": "fang-haml-laboratory-g1",
+    "media_url": "https://mdpi-res.com/actuators/actuators-15-00212/article_deploy/html/images/actuators-15-00212-g005.png",
+    "source_url": "https://www.mdpi.com/2076-0825/15/4/212",
+    "source_sha256": "3cf0f8fb3c8dbf20207b95269a664e0c60be181b0715b93ce4a2b698cef4b333",
+    "credit": "Xing Fang et al., HAML, Figure 5, standing panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The article identifies Figure 5 as a hardware rollout on Unitree G1. Crop one complete photo panel from the author figure and exclude the figure text and adjacent rollout examples.",
+    "capture_window": {
+      "earliest": "2024-08-19",
+      "latest": "2026-04-11",
+      "earliest_source": "https://www.unitree.com/news1/",
+      "latest_source": "https://www.mdpi.com/2076-0825/15/4/212"
+    },
+    "pixel_crop": [
+      24,
+      28,
+      420,
+      854
+    ]
+  },
+  {
+    "id": "g1-taylors",
+    "role": "support",
+    "group": "tan-teleoperation-laboratory-g1",
+    "media_url": "https://cdn.techscience.cn/files/cmc/2026/TSP_CMC-89-1/TSP_CMC_83418/TSP_CMC_83418/Images/CMC_83418-fig-5.png/origin_webp",
+    "source_url": "https://www.techscience.com/cmc/v89n1/68392/html",
+    "source_sha256": "c422f278ecc0097cb5be50a42682e869bf26cf52663d9836a49956ecf9b6da0b",
+    "credit": "Yi Wen Tan et al., Computers, Materials & Continua, Figure 5(a), cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "Author photograph of a physical G1 EDU in the Taylor’s lab. Keep the room, human scale and externally mounted camera. Other paper panels are the same unit.",
+    "capture_window": {
+      "earliest": "2024-08-19",
+      "latest": "2026-08-13",
+      "earliest_source": "https://www.unitree.com/news1/",
+      "latest_source": "https://www.techscience.com/cmc/v89n1/68392/html"
+    },
+    "pixel_crop": [
+      2,
+      3,
+      854,
+      541
+    ]
+  },
+  {
+    "id": "g1-air-lab",
+    "role": "support",
+    "group": "khanal-air-laboratory-g1",
+    "media_url": "https://mdpi-res.com/agriengineering/agriengineering-08-00479/article_deploy/html/images/agriengineering-08-00479-g006.png",
+    "source_url": "https://www.mdpi.com/2624-7402/8/11/479",
+    "source_sha256": "7acc385c623192c38db6c8d3ec418c09427bbc946352eb0ebcff10a20f740154",
+    "credit": "Kapalik Khanal et al., AgriEngineering, Figure 6, reach panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The authors document their physical 23-DOF Unitree G1 with custom cameras and hands. Crop the first unlabelled frame in Figure 6 and retain the lab table and produce.",
+    "capture_window": {
+      "earliest": "2024-08-19",
+      "latest": "2026-11-06",
+      "earliest_source": "https://www.unitree.com/news1/",
+      "latest_source": "https://www.mdpi.com/2624-7402/8/11/479"
+    },
+    "pixel_crop": [
+      2,
+      3,
+      340,
+      429
+    ]
+  },
+  {
+    "id": "g1-goodwood",
+    "role": "gallery",
+    "group": "goodwood-festival-speed-2026",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg/960px-Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_%2855631834179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Unitree_G1_Humanoid_Robot_-_Goodwood_Festival_of_Speed_(55631834179).jpg",
+    "source_sha256": "2606024c835adb2e29c053fea1c4c94096149e903fa953f2d3e479b4711a51e2",
+    "credit": "Mark",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "capture_evidence": "Distinct outdoor demonstration photographed by Mark. The G1 upper-body shell and dark visor remain visible with most of the lower limbs outside the frame. Original Flickr source is linked on Commons.",
+    "captured": "2026-07-10"
+  },
+  {
+    "id": "g1-toggle",
+    "role": "gallery",
+    "group": "zheng-togglemimic-laboratory-g1",
+    "media_url": "https://mdpi-res.com/sensors/sensors-25-07259/article_deploy/html/images/sensors-25-07259-g004.png",
+    "source_url": "https://www.mdpi.com/1424-8220/25/23/7259",
+    "source_sha256": "a47c38367a861036736b8735bfd900438314f99b60ea009a07d3f1b39022c7ab",
+    "credit": "Weifeng Zheng et al., ToggleMimic, Figure 4(a), first hardware panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The second row is the real hardware. Crop its first complete frame and omit the simulated row. The fixture, illuminated visor and whole body are visible.",
+    "capture_window": {
+      "earliest": "2024-08-19",
+      "latest": "2025-11-28",
+      "earliest_source": "https://www.unitree.com/news1/",
+      "latest_source": "https://www.mdpi.com/1424-8220/25/23/7259"
+    },
+    "pixel_crop": [
+      294,
+      773,
+      690,
+      1423
+    ]
+  },
+  {
+    "id": "g1-rwarl",
+    "role": "gallery",
+    "group": "fu-rwarl-capture-g1",
+    "media_url": "https://www.frontiersin.org/files/Articles/1920711/xml-images/fnbot-20-1920711-g0007.webp",
+    "source_url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2026.1920711/full",
+    "source_sha256": "ea89e60dd4f32327b8b26e72c86013910b5c0f448a2ccc6764f1681e5a211e70",
+    "credit": "Chaojie Fu et al., Frontiers in Neurorobotics, Figure 7, first Webster Flip panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "Real G1 hardware deployment outdoors with an active posture. Crop one source photo panel without caption text or adjacent frames. The body is visible at a smaller scale.",
+    "capture_window": {
+      "earliest": "2024-08-19",
+      "latest": "2026-09-30",
+      "earliest_source": "https://www.unitree.com/news1/",
+      "latest_source": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2026.1920711/full"
+    },
+    "pixel_crop": [
+      59,
+      526,
+      236,
+      776
+    ]
+  },
+  {
+    "id": "optimus-showroom",
+    "role": "gallery",
+    "group": "sikander-tesla-showroom-20251118",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Optimus_bot_at_Tesla_showroom_-_20251118_-_02.jpg/960px-Optimus_bot_at_Tesla_showroom_-_20251118_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_02.jpg",
+    "source_sha256": "b60d58ae8a76e4f378f006a10916751bb705de89109efa2020de258183dcefa5",
+    "credit": "Sikander",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "Distinct black-and-white humanoid on its showroom display platform. The companion angle is grouped and omitted.",
+    "captured": "2025-11-18",
+    "control_id": "tesla-optimus"
+  },
+  {
+    "id": "iron-guangzhou",
+    "role": "gallery",
+    "group": "guangzhou-auto-show-2025",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg/960px-XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:XPeng_Iron_at_Auto_Guangzhou_2025_20251123.jpg",
+    "source_sha256": "8e6894ad89df5d933b9f4f3e68718d17524b32b037ebba3edfac71b816b6c770",
+    "credit": "Tim Wu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capture_evidence": "White shell, dark oval face and slim full-body humanoid. Use the same Guangzhou 2025 event group as the already frozen Xiaomi gallery photograph.",
+    "captured": "2025-11-23",
+    "control_id": "xpeng-iron"
+  },
+  {
+    "id": "h1-stanford",
+    "role": "gallery",
+    "group": "h1-stanford-laboratory",
+    "media_url": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/fu25a/fu25a.pdf",
+    "source_url": "https://proceedings.mlr.press/v270/fu25a.html",
+    "source_sha256": "0151eb7f015a20f5fe6ce2fe0f5a76896446a7284ebd7dfc4b7e6820b6ba6d01",
+    "credit": "Zipeng Fu et al., HumanPlus, CoRL 2024, Figure 1, kitchen panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The authors identify the real Stanford robot as based on Unitree H1 in the hardware section. Its custom red torso and different proportions are visible. The figure shows the same kitchen frame as the deployment demonstration.",
+    "capture_window": {
+      "earliest": "2023-08-15",
+      "latest": "2025-01-12",
+      "earliest_source": "https://www.unitree.com/about/",
+      "latest_source": "https://proceedings.mlr.press/v270/fu25a.html"
+    },
+    "pdf_page": 1,
+    "pdf_clip_points": [
+      313,
+      169,
+      380,
+      232
+    ],
+    "control_id": "unitree-h1"
+  },
+  {
+    "id": "h1-cmu",
+    "role": "gallery",
+    "group": "h1-cmu-laboratory",
+    "media_url": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/he25b/he25b.pdf",
+    "source_url": "https://proceedings.mlr.press/v270/he25b.html",
+    "source_sha256": "ea3d0382a1d8f65f46aa4b1a9390a6c4ad375d53907ced9c7d993a3d179acad4",
+    "credit": "Tairan He et al., OmniH2O, CoRL 2024, Figure 1, teleoperation panel cropped",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "The Figure 1 caption identifies the physical full-sized Unitree H1. This photograph comes from the separate CMU-led deployment and keeps the operator and laboratory context.",
+    "capture_window": {
+      "earliest": "2023-08-15",
+      "latest": "2025-01-12",
+      "earliest_source": "https://www.unitree.com/about/",
+      "latest_source": "https://proceedings.mlr.press/v270/he25b.html"
+    },
+    "pdf_page": 1,
+    "pdf_clip_points": [
+      108.5,
+      272,
+      171,
+      332
+    ],
+    "control_id": "unitree-h1"
+  }
+]

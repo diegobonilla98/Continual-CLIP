@@ -1,0 +1,316 @@
+{
+  "source": "4d8358a54ea039cbfb1bf2a8103f21321abb162b90b95aa2edd6f3d23f1f384b",
+  "reserve": "355f789947f68d5a1a11743bd62e2396bdadbc6951a13df77e2f973d18c176a5",
+  "order": [
+    "full",
+    "box",
+    "gray_box",
+    "exterior_with_box_removed"
+  ],
+  "models": {
+    "clip": {
+      "real": [
+        [
+          0.2666666709950992,
+          0.37142857142857144
+        ],
+        [
+          0.40634921491146087,
+          0.22857142857142856
+        ],
+        [
+          0.4603174735392843,
+          0.0
+        ],
+        [
+          0.355555562887873,
+          0.6
+        ]
+      ],
+      "rotations_median": [
+        [
+          0.6365079502974238,
+          0.48571428571428565
+        ],
+        [
+          0.522222233989409,
+          0.37142857142857144
+        ],
+        [
+          0.4777777879365853,
+          0.38571428571428573
+        ],
+        [
+          0.4428571545651981,
+          0.38571428571428573
+        ]
+      ],
+      "rotations_p95": [
+        [
+          0.7079365191715105,
+          0.75
+        ],
+        [
+          0.7015873149037362,
+          0.5857142857142856
+        ],
+        [
+          0.6801587426768883,
+          0.6642857142857143
+        ],
+        [
+          0.5944444586123738,
+          0.7
+        ]
+      ],
+      "properties_tally": [
+        [
+          "small display",
+          15
+        ],
+        [
+          "bright hue",
+          10
+        ],
+        [
+          "separate islands",
+          9
+        ],
+        [
+          "concealed fasteners",
+          9
+        ],
+        [
+          "multiple colors",
+          8
+        ],
+        [
+          "open grille",
+          6
+        ],
+        [
+          "straight profile",
+          5
+        ],
+        [
+          "loop handle",
+          5
+        ],
+        [
+          "recessed surface",
+          5
+        ],
+        [
+          "small opening",
+          4
+        ],
+        [
+          "light finish",
+          3
+        ],
+        [
+          "wheels exposed",
+          3
+        ],
+        [
+          "rectangular shape",
+          3
+        ],
+        [
+          "circular shape",
+          3
+        ],
+        [
+          "one-piece shell",
+          3
+        ],
+        [
+          "smooth uninterrupted panel",
+          2
+        ],
+        [
+          "symmetrical pattern",
+          2
+        ],
+        [
+          "rounded corners",
+          2
+        ],
+        [
+          "flat face",
+          2
+        ],
+        [
+          "thin edge",
+          2
+        ],
+        [
+          "muted hue",
+          1
+        ],
+        [
+          "side by side elements",
+          1
+        ],
+        [
+          "polished surface",
+          1
+        ],
+        [
+          "lettering on the surface",
+          1
+        ]
+      ]
+    },
+    "siglip": {
+      "real": [
+        [
+          0.7238095334597996,
+          0.4
+        ],
+        [
+          0.7428571500948498,
+          0.6857142857142857
+        ],
+        [
+          0.8158730217388698,
+          0.8571428571428571
+        ],
+        [
+          0.3873015955090523,
+          0.2
+        ]
+      ],
+      "rotations_median": [
+        [
+          0.526984138573919,
+          0.5714285714285714
+        ],
+        [
+          0.5428571552038193,
+          0.5714285714285714
+        ],
+        [
+          0.5285714408116682,
+          0.6142857142857143
+        ],
+        [
+          0.4730158848421914,
+          0.34285714285714286
+        ]
+      ],
+      "rotations_p95": [
+        [
+          0.7142857263130801,
+          0.7642857142857143
+        ],
+        [
+          0.6817460456596953,
+          0.8285714285714286
+        ],
+        [
+          0.6801587415593011,
+          0.7928571428571429
+        ],
+        [
+          0.6111111292881625,
+          0.75
+        ]
+      ],
+      "properties_tally": [
+        [
+          "sloped profile",
+          20
+        ],
+        [
+          "horizontal stripe",
+          20
+        ],
+        [
+          "light finish",
+          6
+        ],
+        [
+          "small emblem",
+          5
+        ],
+        [
+          "opaque cover",
+          5
+        ],
+        [
+          "rounded corners",
+          5
+        ],
+        [
+          "solid handle",
+          5
+        ],
+        [
+          "bright hue",
+          5
+        ],
+        [
+          "white surface",
+          4
+        ],
+        [
+          "large display",
+          4
+        ],
+        [
+          "textured surface",
+          3
+        ],
+        [
+          "one color",
+          3
+        ],
+        [
+          "rounded outline",
+          3
+        ],
+        [
+          "evenly spaced elements",
+          2
+        ],
+        [
+          "fixed joint",
+          2
+        ],
+        [
+          "perforated surface",
+          2
+        ],
+        [
+          "small opening",
+          2
+        ],
+        [
+          "wide bezel",
+          2
+        ],
+        [
+          "stacked elements",
+          2
+        ],
+        [
+          "split shell",
+          2
+        ],
+        [
+          "single layer",
+          1
+        ],
+        [
+          "closed fascia",
+          1
+        ],
+        [
+          "offset components",
+          1
+        ]
+      ]
+    }
+  }
+}

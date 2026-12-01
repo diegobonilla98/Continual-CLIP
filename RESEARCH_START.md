@@ -1,0 +1,7 @@
+# Latent concept acquisition
+
+The full research chronology, measured results, negative controls and unresolved questions are in [Scientific memory](SCIENTIFIC_MEMORY.md). This branch is a research snapshot. The standalone retrieval solution and commercial documentation are maintained on [image-retrieval](https://github.com/diegobonilla98/Continual-CLIP/tree/image-retrieval). Benchmarks on this branch use the original semantic and retrieval code for historical reproducibility.
+
+Use Python 3.11 and the dependencies in `requirements.txt`. Individual research modules use additional packages listed in the handover. Their artifact paths are configurable module variables. Historical paths in reports identify the original fixture layout, and some raw reference collections require independent access and rights from their publishers. This branch distributes source code, source manifests, textual protocols and numeric receipts. It omits images including the derived board figure, model files, descriptor caches, review packets and machine outputs. Rebuild derived figures and caches from eligible sources using the commands in the linked reports. Historical hashes identify original inputs and results.
+
+The primary held-out named-design review is pending. Organizer-labeled mechanism probes have a different scope. Current evidence supports frozen-model retrieval and conditional composition under supplied or localized cues. It motivates testing dense latent interactions with strong same-inventory, physical-capture and perturbation controls.

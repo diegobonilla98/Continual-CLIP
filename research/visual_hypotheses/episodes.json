@@ -1,0 +1,2810 @@
+{
+  "media": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "protocol": "ca47624737fcf0514b986ae266a661c725957deb97345c691017b3134e740e27",
+  "episodes": [
+    {
+      "id": "macbook-neo-0",
+      "concept": "macbook-neo",
+      "wave": "prospective_development",
+      "date": "2026-03-04",
+      "shown": [
+        219,
+        96,
+        288,
+        267
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        96,
+        219,
+        267,
+        310
+      ],
+      "rival": 288,
+      "rival_group": "azuresaturn-air-december2025",
+      "gallery": [
+        41,
+        60,
+        115,
+        147,
+        276
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "macbook-neo-1",
+      "concept": "macbook-neo",
+      "wave": "prospective_development",
+      "date": "2026-03-04",
+      "shown": [
+        219,
+        310,
+        276,
+        267
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        219,
+        310,
+        267,
+        312
+      ],
+      "rival": 276,
+      "rival_group": "futaba-air-january2024",
+      "gallery": [
+        41,
+        60,
+        115,
+        147,
+        288
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "skoda-elroq-0",
+      "concept": "skoda-elroq",
+      "wave": "prospective_development",
+      "date": "2024-09-25",
+      "shown": [
+        92,
+        136,
+        223,
+        76
+      ],
+      "which_b": 3,
+      "swapped_b": 2,
+      "support": [
+        223,
+        136,
+        92,
+        68
+      ],
+      "rival": 76,
+      "rival_group": "calreyn-original-enyaq-june2021",
+      "gallery": [
+        114,
+        119,
+        187,
+        235,
+        265
+      ],
+      "target": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "skoda-elroq-1",
+      "concept": "skoda-elroq",
+      "wave": "prospective_development",
+      "date": "2024-09-25",
+      "shown": [
+        187,
+        92,
+        68,
+        223
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        92,
+        68,
+        223,
+        79
+      ],
+      "rival": 187,
+      "rival_group": "migl-facelift-enyaq-esslingen-2025",
+      "gallery": [
+        76,
+        114,
+        119,
+        235,
+        265
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "hyundai-ioniq-9-0",
+      "concept": "hyundai-ioniq-9",
+      "wave": "prospective_development",
+      "date": "2024-11-20",
+      "shown": [
+        258,
+        145,
+        47,
+        220
+      ],
+      "which_b": 1,
+      "swapped_b": 0,
+      "support": [
+        258,
+        220,
+        47,
+        250
+      ],
+      "rival": 145,
+      "rival_group": "andrew-bone-ioniq5-december2021",
+      "gallery": [
+        1,
+        14,
+        69,
+        195,
+        216,
+        247,
+        260
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "hyundai-ioniq-9-1",
+      "concept": "hyundai-ioniq-9",
+      "wave": "prospective_development",
+      "date": "2024-11-20",
+      "shown": [
+        323,
+        220,
+        195,
+        250
+      ],
+      "which_b": 2,
+      "swapped_b": 3,
+      "support": [
+        250,
+        220,
+        323,
+        47
+      ],
+      "rival": 195,
+      "rival_group": "benespit-ev9-march2024",
+      "gallery": [
+        1,
+        14,
+        69,
+        145,
+        216,
+        247,
+        260
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "bmw-ix3-na5-0",
+      "concept": "bmw-ix3-na5",
+      "wave": "prospective_heldout",
+      "date": "2025-09-05",
+      "shown": [
+        182,
+        51,
+        242,
+        3
+      ],
+      "which_b": 1,
+      "swapped_b": 2,
+      "support": [
+        242,
+        3,
+        182,
+        246
+      ],
+      "rival": 51,
+      "rival_group": "calreyn-g08-20211213",
+      "gallery": [
+        123,
+        213,
+        271,
+        281,
+        294
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "bmw-ix3-na5-1",
+      "concept": "bmw-ix3-na5",
+      "wave": "prospective_heldout",
+      "date": "2025-09-05",
+      "shown": [
+        281,
+        3,
+        40,
+        246
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        246,
+        3,
+        40,
+        242
+      ],
+      "rival": 281,
+      "rival_group": "dinkun-na6-20261128",
+      "gallery": [
+        51,
+        123,
+        213,
+        271,
+        294
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "mercedes-cla-c174-0",
+      "concept": "mercedes-cla-c174",
+      "wave": "prospective_heldout",
+      "date": "2025-03-13",
+      "shown": [
+        283,
+        8,
+        319,
+        35
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        319,
+        35,
+        8,
+        39
+      ],
+      "rival": 283,
+      "rival_group": "calreyn-c118-20210829",
+      "gallery": [
+        10,
+        84,
+        112,
+        186,
+        226
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "mercedes-cla-c174-1",
+      "concept": "mercedes-cla-c174",
+      "wave": "prospective_heldout",
+      "date": "2025-03-13",
+      "shown": [
+        39,
+        35,
+        10,
+        319
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        39,
+        35,
+        319,
+        8
+      ],
+      "rival": 10,
+      "rival_group": "geneva-motor-show-2019",
+      "gallery": [
+        84,
+        112,
+        186,
+        226,
+        283
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "suzuki-e-vitara-0",
+      "concept": "suzuki-e-vitara",
+      "wave": "prospective_heldout",
+      "date": "2024-11-04",
+      "shown": [
+        207,
+        302,
+        132,
+        295
+      ],
+      "which_b": 1,
+      "swapped_b": 0,
+      "support": [
+        207,
+        295,
+        132,
+        86
+      ],
+      "rival": 302,
+      "rival_group": "alabang-toyota-electric-show",
+      "gallery": [
+        7,
+        111,
+        193,
+        202,
+        239,
+        264
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "suzuki-e-vitara-1",
+      "concept": "suzuki-e-vitara",
+      "wave": "prospective_heldout",
+      "date": "2024-11-04",
+      "shown": [
+        86,
+        193,
+        295,
+        132
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        132,
+        86,
+        295,
+        207
+      ],
+      "rival": 193,
+      "rival_group": "m93-urban-cruiser-20260405",
+      "gallery": [
+        7,
+        111,
+        202,
+        239,
+        264,
+        302
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nissan-leaf-ze2-0",
+      "concept": "nissan-leaf-ze2",
+      "wave": "prospective_heldout",
+      "date": "2025-06-17",
+      "shown": [
+        280,
+        43,
+        129,
+        304
+      ],
+      "which_b": 3,
+      "swapped_b": 1,
+      "support": [
+        43,
+        280,
+        129,
+        71
+      ],
+      "rival": 304,
+      "rival_group": "calreyn-ariya-20220820",
+      "gallery": [
+        62,
+        137,
+        159,
+        282,
+        320
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nissan-leaf-ze2-1",
+      "concept": "nissan-leaf-ze2",
+      "wave": "prospective_heldout",
+      "date": "2025-06-17",
+      "shown": [
+        129,
+        280,
+        118,
+        137
+      ],
+      "which_b": 3,
+      "swapped_b": 0,
+      "support": [
+        129,
+        118,
+        280,
+        43
+      ],
+      "rival": 137,
+      "rival_group": "geneva-motor-show-2018",
+      "gallery": [
+        62,
+        159,
+        282,
+        304,
+        320
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-0",
+      "concept": "nintendo-switch-2",
+      "wave": "prospective_console",
+      "date": "2025-01-16",
+      "shown": [
+        306,
+        238,
+        189,
+        315
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        238,
+        315,
+        189,
+        80
+      ],
+      "rival": 306,
+      "rival_group": "aomaf-switch-oled-20250525",
+      "gallery": [
+        83,
+        200,
+        225,
+        227,
+        249
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-1",
+      "concept": "nintendo-switch-2",
+      "wave": "prospective_console",
+      "date": "2025-01-16",
+      "shown": [
+        315,
+        238,
+        225,
+        307
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        238,
+        307,
+        315,
+        80
+      ],
+      "rival": 225,
+      "rival_group": "brandon-original-switch-20200405",
+      "gallery": [
+        83,
+        200,
+        227,
+        249,
+        306
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "xiaomi-yu7-0",
+      "concept": "xiaomi-yu7",
+      "wave": "prospective_additional_vehicles",
+      "date": "2025-05-22",
+      "shown": [
+        78,
+        275,
+        268,
+        108
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        108,
+        268,
+        275,
+        59
+      ],
+      "rival": 78,
+      "rival_group": "artur-random-su7-max-20240912",
+      "gallery": [
+        13,
+        25,
+        113,
+        140,
+        171,
+        201,
+        285,
+        305
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "xiaomi-yu7-1",
+      "concept": "xiaomi-yu7",
+      "wave": "prospective_additional_vehicles",
+      "date": "2025-05-22",
+      "shown": [
+        57,
+        275,
+        108,
+        113
+      ],
+      "which_b": 3,
+      "swapped_b": 0,
+      "support": [
+        57,
+        275,
+        108,
+        59
+      ],
+      "rival": 113,
+      "rival_group": "crave-su7-20250819",
+      "gallery": [
+        13,
+        25,
+        78,
+        140,
+        171,
+        201,
+        285,
+        305
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "zeekr-7x-0",
+      "concept": "zeekr-7x",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-08-30",
+      "shown": [
+        73,
+        38,
+        26,
+        30
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        26,
+        30,
+        38,
+        300
+      ],
+      "rival": 73,
+      "rival_group": "blume-zeekrx-almaty-20240331",
+      "gallery": [
+        64,
+        91,
+        121,
+        124,
+        126,
+        131,
+        287
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "zeekr-7x-1",
+      "concept": "zeekr-7x",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-08-30",
+      "shown": [
+        287,
+        30,
+        38,
+        300
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        30,
+        38,
+        300,
+        33
+      ],
+      "rival": 287,
+      "rival_group": "danjer-zeekr007-20260511",
+      "gallery": [
+        64,
+        73,
+        91,
+        121,
+        124,
+        126,
+        131
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "leapmotor-b10-0",
+      "concept": "leapmotor-b10",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-10-14",
+      "shown": [
+        215,
+        298,
+        210,
+        54
+      ],
+      "which_b": 1,
+      "swapped_b": 2,
+      "support": [
+        210,
+        215,
+        54,
+        85
+      ],
+      "rival": 298,
+      "rival_group": "c10-st-brieuc-20250809",
+      "gallery": [
+        70,
+        117,
+        128,
+        133,
+        150,
+        255,
+        308
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "leapmotor-b10-1",
+      "concept": "leapmotor-b10",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-10-14",
+      "shown": [
+        210,
+        117,
+        54,
+        215
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        215,
+        210,
+        54,
+        181
+      ],
+      "rival": 117,
+      "rival_group": "calreyn-c10-20250906",
+      "gallery": [
+        70,
+        128,
+        133,
+        150,
+        255,
+        298,
+        308
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "hyundai-inster-0",
+      "concept": "hyundai-inster",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-06-11",
+      "shown": [
+        291,
+        229,
+        188,
+        272
+      ],
+      "which_b": 3,
+      "swapped_b": 2,
+      "support": [
+        188,
+        229,
+        291,
+        110
+      ],
+      "rival": 272,
+      "rival_group": "benespit-casper-20211015",
+      "gallery": [
+        5,
+        107,
+        168
+      ],
+      "target": [
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ]
+    },
+    {
+      "id": "hyundai-inster-1",
+      "concept": "hyundai-inster",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-06-11",
+      "shown": [
+        188,
+        291,
+        229,
+        5
+      ],
+      "which_b": 3,
+      "swapped_b": 1,
+      "support": [
+        291,
+        188,
+        229,
+        110
+      ],
+      "rival": 5,
+      "rival_group": "damian-casper-active-20211016",
+      "gallery": [
+        107,
+        168,
+        272
+      ],
+      "target": [
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ]
+    },
+    {
+      "id": "mac-mini-2024-0",
+      "concept": "mac-mini-2024",
+      "wave": "prospective_desktop",
+      "date": "2024-10-29",
+      "shown": [
+        183,
+        125,
+        82,
+        81
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        125,
+        81,
+        183,
+        173
+      ],
+      "rival": 82,
+      "rival_group": "dancingpolishcow-mac-studio-20220522",
+      "gallery": [
+        19,
+        20,
+        21,
+        50,
+        106,
+        169,
+        301,
+        313
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "mac-mini-2024-1",
+      "concept": "mac-mini-2024",
+      "wave": "prospective_desktop",
+      "date": "2024-10-29",
+      "shown": [
+        183,
+        248,
+        169,
+        81
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        248,
+        81,
+        183,
+        125
+      ],
+      "rival": 169,
+      "rival_group": "derorgmas-mac-mini-20191004",
+      "gallery": [
+        19,
+        20,
+        21,
+        50,
+        82,
+        106,
+        301,
+        313
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "byd-bd11-0",
+      "concept": "byd-bd11",
+      "wave": "prospective_bus",
+      "date": "2024-05-21",
+      "shown": [
+        15,
+        253,
+        141,
+        102
+      ],
+      "which_b": 3,
+      "swapped_b": 2,
+      "support": [
+        141,
+        15,
+        253,
+        185
+      ],
+      "rival": 102,
+      "rival_group": "aethonatic-westminster-20260517",
+      "gallery": [
+        72,
+        99,
+        122,
+        155,
+        164,
+        184,
+        266,
+        309
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "byd-bd11-1",
+      "concept": "byd-bd11",
+      "wave": "prospective_bus",
+      "date": "2024-05-21",
+      "shown": [
+        141,
+        253,
+        184,
+        185
+      ],
+      "which_b": 2,
+      "swapped_b": 3,
+      "support": [
+        185,
+        253,
+        141,
+        15
+      ],
+      "rival": 184,
+      "rival_group": "aubrey-chelsea-20261003",
+      "gallery": [
+        72,
+        99,
+        102,
+        122,
+        155,
+        164,
+        266,
+        309
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "kia-ev2-0",
+      "concept": "kia-ev2",
+      "wave": "prospective_ev2",
+      "date": "2025-02-27",
+      "shown": [
+        222,
+        142,
+        203,
+        17
+      ],
+      "which_b": 3,
+      "swapped_b": 0,
+      "support": [
+        222,
+        142,
+        203,
+        205
+      ],
+      "rival": 17,
+      "rival_group": "auto-zuerich-2024",
+      "gallery": [
+        6,
+        46,
+        138,
+        170,
+        230,
+        321
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "kia-ev2-1",
+      "concept": "kia-ev2",
+      "wave": "prospective_ev2",
+      "date": "2025-02-27",
+      "shown": [
+        205,
+        203,
+        222,
+        170
+      ],
+      "which_b": 3,
+      "swapped_b": 0,
+      "support": [
+        205,
+        203,
+        222,
+        240
+      ],
+      "rival": 170,
+      "rival_group": "m93-kia-ev3-earth-20250421",
+      "gallery": [
+        6,
+        17,
+        46,
+        138,
+        230,
+        321
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "unitree-g1-0",
+      "concept": "unitree-g1",
+      "wave": "prospective_robot",
+      "date": "2024-05-13",
+      "shown": [
+        217,
+        208,
+        279,
+        34
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        217,
+        208,
+        34,
+        44
+      ],
+      "rival": 279,
+      "rival_group": "guangzhou-auto-show-2025",
+      "gallery": [
+        22,
+        63,
+        97,
+        153,
+        154,
+        256
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "unitree-g1-1",
+      "concept": "unitree-g1",
+      "wave": "prospective_robot",
+      "date": "2024-05-13",
+      "shown": [
+        198,
+        208,
+        153,
+        217
+      ],
+      "which_b": 2,
+      "swapped_b": 3,
+      "support": [
+        217,
+        198,
+        208,
+        34
+      ],
+      "rival": 153,
+      "rival_group": "h1-cmu-laboratory",
+      "gallery": [
+        22,
+        63,
+        97,
+        154,
+        256,
+        279
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "meta-quest-3s-0",
+      "concept": "meta-quest-3s",
+      "wave": "prospective_quest",
+      "date": "2024-09-25",
+      "shown": [
+        318,
+        278,
+        4,
+        101
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        278,
+        318,
+        101,
+        87
+      ],
+      "rival": 4,
+      "rival_group": "ihazacat-quest3-demo-20231028",
+      "gallery": [
+        58,
+        152,
+        244,
+        273,
+        299,
+        317
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "meta-quest-3s-1",
+      "concept": "meta-quest-3s",
+      "wave": "prospective_quest",
+      "date": "2024-09-25",
+      "shown": [
+        259,
+        101,
+        273,
+        318
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        259,
+        101,
+        318,
+        278
+      ],
+      "rival": 273,
+      "rival_group": "kkpcw-quest2-store-20201018",
+      "gallery": [
+        4,
+        58,
+        152,
+        244,
+        299,
+        317
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "adidas-trionda-0",
+      "concept": "adidas-trionda",
+      "wave": "prospective_trionda",
+      "date": "2025-10-02",
+      "shown": [
+        166,
+        212,
+        148,
+        175
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        212,
+        175,
+        166,
+        236
+      ],
+      "rival": 148,
+      "rival_group": "el-colegio-nacional-football-exhibit-20260525",
+      "gallery": [
+        52,
+        74,
+        130,
+        157,
+        179,
+        237
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "adidas-trionda-1",
+      "concept": "adidas-trionda",
+      "wave": "prospective_trionda",
+      "date": "2025-10-02",
+      "shown": [
+        52,
+        93,
+        212,
+        166
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        166,
+        93,
+        212,
+        175
+      ],
+      "rival": 52,
+      "rival_group": "faibis-brazuca-20171018",
+      "gallery": [
+        12,
+        74,
+        130,
+        148,
+        157,
+        179,
+        237
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "paris-2024-olympic-gold-medal-0",
+      "concept": "paris-2024-olympic-gold-medal",
+      "wave": "prospective_paris_medal",
+      "date": "2024-02-08",
+      "shown": [
+        243,
+        103,
+        316,
+        251
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        103,
+        251,
+        316,
+        11
+      ],
+      "rival": 243,
+      "rival_group": "crovetto-acosta-chile-homecoming-20240812",
+      "gallery": [
+        9,
+        98,
+        143,
+        211
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "paris-2024-olympic-gold-medal-1",
+      "concept": "paris-2024-olympic-gold-medal",
+      "wave": "prospective_paris_medal",
+      "date": "2024-02-08",
+      "shown": [
+        251,
+        316,
+        211,
+        109
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        316,
+        109,
+        251,
+        11
+      ],
+      "rival": 211,
+      "rival_group": "paris-bolade-apithy-20240804",
+      "gallery": [
+        9,
+        49,
+        98,
+        143,
+        243
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "paris-2024-paralympic-gold-medal-0",
+      "concept": "paris-2024-paralympic-gold-medal",
+      "wave": "prospective_paris_paralympic_medal",
+      "date": "2024-02-08",
+      "shown": [
+        214,
+        77,
+        48,
+        293
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        48,
+        77,
+        293,
+        286
+      ],
+      "rival": 214,
+      "rival_group": "crovetto-acosta-chile-homecoming-20240812",
+      "gallery": [
+        23,
+        55,
+        88,
+        94,
+        231,
+        254
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          true,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "paris-2024-paralympic-gold-medal-1",
+      "concept": "paris-2024-paralympic-gold-medal",
+      "wave": "prospective_paris_paralympic_medal",
+      "date": "2024-02-08",
+      "shown": [
+        293,
+        23,
+        48,
+        77
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        77,
+        293,
+        48,
+        286
+      ],
+      "rival": 23,
+      "rival_group": "paris-2024-brazil-senate-tribute-20241210",
+      "gallery": [
+        55,
+        88,
+        94,
+        214,
+        231,
+        254
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          true,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "artemis-ii-crew-mission-emblem-0",
+      "concept": "artemis-ii-crew-mission-emblem",
+      "wave": "prospective_artemis_patch",
+      "date": "2025-04-02",
+      "shown": [
+        105,
+        120,
+        177,
+        209
+      ],
+      "which_b": 1,
+      "swapped_b": 0,
+      "support": [
+        105,
+        177,
+        209,
+        289
+      ],
+      "rival": 120,
+      "rival_group": "artemis-flightday6-apollo-silk-20260406",
+      "gallery": [
+        100,
+        149,
+        180,
+        218,
+        234
+      ],
+      "target": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "artemis-ii-crew-mission-emblem-1",
+      "concept": "artemis-ii-crew-mission-emblem",
+      "wave": "prospective_artemis_patch",
+      "date": "2025-04-02",
+      "shown": [
+        180,
+        163,
+        105,
+        209
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        105,
+        163,
+        209,
+        177
+      ],
+      "rival": 180,
+      "rival_group": "artemis-iss-meir-program-patch-20260330",
+      "gallery": [
+        100,
+        120,
+        149,
+        218,
+        234
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nintendo-joy-con-2-0",
+      "concept": "nintendo-joy-con-2",
+      "wave": "prospective_joy_con_2",
+      "date": "2025-01-16",
+      "shown": [
+        134,
+        66,
+        232,
+        16
+      ],
+      "which_b": 1,
+      "swapped_b": 0,
+      "support": [
+        134,
+        16,
+        232,
+        139
+      ],
+      "rival": 66,
+      "rival_group": "captain-galaxy-nintendo-london-20251114",
+      "gallery": [
+        158,
+        162,
+        192,
+        297
+      ],
+      "target": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "nintendo-joy-con-2-1",
+      "concept": "nintendo-joy-con-2",
+      "wave": "prospective_joy_con_2",
+      "date": "2025-01-16",
+      "shown": [
+        297,
+        139,
+        232,
+        16
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        232,
+        139,
+        16,
+        134
+      ],
+      "rival": 297,
+      "rival_group": "kyu3a-joycon-oled-20240119",
+      "gallery": [
+        66,
+        158,
+        162,
+        172,
+        192
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "raspberry-pi-pico-2-0",
+      "concept": "raspberry-pi-pico-2",
+      "wave": "prospective_pico_2",
+      "date": "2024-08-08",
+      "shown": [
+        90,
+        206,
+        263,
+        27
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        206,
+        27,
+        263,
+        262
+      ],
+      "rival": 90,
+      "rival_group": "daniel-pico2w-breadboard-20250906",
+      "gallery": [
+        228,
+        245,
+        274,
+        277
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "raspberry-pi-pico-2-1",
+      "concept": "raspberry-pi-pico-2",
+      "wave": "prospective_pico_2",
+      "date": "2024-08-08",
+      "shown": [
+        206,
+        27,
+        228,
+        263
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        27,
+        206,
+        263,
+        262
+      ],
+      "rival": 228,
+      "rival_group": "misael-original-pico-20210603",
+      "gallery": [
+        90,
+        245,
+        274,
+        277
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "china-railway-cr400af-s-0",
+      "concept": "china-railway-cr400af-s",
+      "wave": "prospective_fuxing",
+      "date": "2024-09-13",
+      "shown": [
+        252,
+        199,
+        196,
+        53
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        53,
+        252,
+        196,
+        241
+      ],
+      "rival": 199,
+      "rival_group": "4084470-0smil-lijiatang-20260404",
+      "gallery": [
+        36,
+        37,
+        146
+      ],
+      "target": [
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          true
+        ],
+        [
+          false
+        ]
+      ]
+    },
+    {
+      "id": "china-railway-cr400af-s-1",
+      "concept": "china-railway-cr400af-s",
+      "wave": "prospective_fuxing",
+      "date": "2024-09-13",
+      "shown": [
+        196,
+        36,
+        167,
+        252
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        252,
+        196,
+        167,
+        241
+      ],
+      "rival": 36,
+      "rival_group": "n509fz-lianyuqiao-20260125",
+      "gallery": [
+        146,
+        199,
+        314
+      ],
+      "target": [
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          true
+        ]
+      ]
+    },
+    {
+      "id": "iphone-air-0",
+      "concept": "iphone-air",
+      "wave": "prospective_iphone_air",
+      "date": "2025-09-09",
+      "shown": [
+        95,
+        75,
+        204,
+        104
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        95,
+        75,
+        104,
+        296
+      ],
+      "rival": 204,
+      "rival_group": "azuresaturn-iphone-retail-20251223",
+      "gallery": [
+        0,
+        32,
+        270
+      ],
+      "target": [
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "iphone-air-1",
+      "concept": "iphone-air",
+      "wave": "prospective_iphone_air",
+      "date": "2025-09-09",
+      "shown": [
+        0,
+        75,
+        104,
+        28
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        28,
+        104,
+        75,
+        95
+      ],
+      "rival": 0,
+      "rival_group": "kyu3a-kasugai-iphone-retail-20250919",
+      "gallery": [
+        127,
+        204,
+        303
+      ],
+      "target": [
+        true,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra-0",
+      "concept": "samsung-galaxy-s25-ultra",
+      "wave": "prospective_galaxy_s25_ultra",
+      "date": "2025-01-22",
+      "shown": [
+        31,
+        221,
+        24,
+        65
+      ],
+      "which_b": 3,
+      "swapped_b": 2,
+      "support": [
+        24,
+        221,
+        31,
+        178
+      ],
+      "rival": 65,
+      "rival_group": "benlisquare-s24-ultra-unboxing-20240916",
+      "gallery": [
+        2,
+        89,
+        156,
+        190,
+        191
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra-1",
+      "concept": "samsung-galaxy-s25-ultra",
+      "wave": "prospective_galaxy_s25_ultra",
+      "date": "2025-01-22",
+      "shown": [
+        191,
+        178,
+        221,
+        24
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        221,
+        24,
+        178,
+        31
+      ],
+      "rival": 191,
+      "rival_group": "dinkun-chen-s24-ultra-retail-20240119",
+      "gallery": [
+        2,
+        65,
+        89,
+        156,
+        190
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "milano-cortina-2026-olympic-torch-0",
+      "concept": "milano-cortina-2026-olympic-torch",
+      "wave": "prospective_milano_cortina_torch",
+      "date": "2025-04-14",
+      "shown": [
+        161,
+        18,
+        197,
+        194
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        194,
+        161,
+        197,
+        292
+      ],
+      "rival": 18,
+      "rival_group": "laval-paris-olympic-relay-20240529",
+      "gallery": [
+        45,
+        160,
+        322
+      ],
+      "target": [
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ]
+    },
+    {
+      "id": "milano-cortina-2026-olympic-torch-1",
+      "concept": "milano-cortina-2026-olympic-torch",
+      "wave": "prospective_milano_cortina_torch",
+      "date": "2025-04-14",
+      "shown": [
+        322,
+        161,
+        197,
+        292
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        292,
+        197,
+        161,
+        144
+      ],
+      "rival": 322,
+      "rival_group": "mestre-venezia-paralympic-relay-20260304",
+      "gallery": [
+        18,
+        45,
+        160
+      ],
+      "target": [
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ]
+    },
+    {
+      "id": "dji-avata-2-0",
+      "concept": "dji-avata-2",
+      "wave": "prospective_avata_2",
+      "date": "2024-04-11",
+      "shown": [
+        233,
+        311,
+        67,
+        290
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        290,
+        67,
+        233,
+        56
+      ],
+      "rival": 311,
+      "rival_group": "jekaterynczuk-piotrowski-field-2025",
+      "gallery": [
+        42,
+        257,
+        261,
+        269
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "id": "dji-avata-2-1",
+      "concept": "dji-avata-2",
+      "wave": "prospective_avata_2",
+      "date": "2024-04-11",
+      "shown": [
+        56,
+        290,
+        257,
+        224
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        290,
+        224,
+        56,
+        233
+      ],
+      "rival": 257,
+      "rival_group": "ndg-avata360-retail-20260515",
+      "gallery": [
+        42,
+        61,
+        261,
+        269,
+        311
+      ],
+      "target": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    }
+  ]
+}

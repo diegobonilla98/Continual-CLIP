@@ -1,0 +1,22 @@
+{
+  "features": "1bbb0990249af657b3c06a4f7bbc4f9bd89341f81c55ae1941aa35584531a710",
+  "manifest": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "encoder": {
+    "model": "google/siglip-base-patch16-224",
+    "weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "processor_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "dimension": 768,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "batch_total_seconds_including_io": 37.32674319999978,
+  "boards": 1296,
+  "source": "b0b48a248b22b0550adf708b84d39f59bf6fd5ef442fca548c2897640e5cd106",
+  "vocabulary": "592e6b7b23f5a63eabb65c36efdb8b722db09f18b12e25aa9f876bdc6f236bec",
+  "protocol": "f1a184c98ac2f1c40dfc0f174437bc5bff2aab28012371c5881f0fda16f6b3b6"
+}

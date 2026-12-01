@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the rear windshield with a curved windshield.",
+    "seconds": 1.1582771999992474,
+    "tokens": 10
+  },
+  "permuted": {
+    "text": "Replace the white color of object B with the same color of object A.",
+    "seconds": 1.803996200000256,
+    "tokens": 16
+  }
+}

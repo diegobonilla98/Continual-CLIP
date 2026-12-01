@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a slightly curved top.\nA: A large, rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a slightly curved top.\nA: A large, rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a",
+    "seconds": 8.296835799999826,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a slightly curved top.\nA: A large, rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a slightly curved top.\nA: A large, rectangular, elongated shape with sharp edges and a smooth, rounded top.\nB: A more rounded, oval shape with a",
+    "seconds": 6.71885040000052,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "- Headlights\n- Grille\n- Bumper",
+    "seconds": 0.7853285999999571,
+    "new_tokens": 12
+  }
+}

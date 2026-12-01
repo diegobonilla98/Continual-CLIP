@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular object with rounded corners and a flat top.\nB: A square object with sharp corners and a flat top.\nA: A circular object with a flat top.\nB: A square object with a rounded top.\nA: A rectangular object with a flat top.\nB: A square object with a rounded top.",
+    "seconds": 5.299146899999869,
+    "new_tokens": 67
+  },
+  "permuted": {
+    "text": "A: A rectangular object with rounded corners and a flat top.\nB: A square object with sharp corners and a flat top.\nA: A circular object with a flat top.\nB: A square object with a flat top.\nA: A rectangular object with a flat top.\nB: A square object with a flat top.",
+    "seconds": 4.259548300000461,
+    "new_tokens": 67
+  },
+  "positive_only": {
+    "text": "Blue roof, blue license plate, blue logo",
+    "seconds": 0.6795939000003273,
+    "new_tokens": 10
+  }
+}

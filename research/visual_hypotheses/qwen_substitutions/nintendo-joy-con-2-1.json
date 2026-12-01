@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the orange section of the Joy-Con on object B with the same orange section on object A.",
+    "seconds": 2.1527558999996472,
+    "tokens": 21
+  },
+  "permuted": {
+    "text": "Replace the orange button on the right side of object B with a white button.",
+    "seconds": 1.827426299999388,
+    "tokens": 17
+  }
+}

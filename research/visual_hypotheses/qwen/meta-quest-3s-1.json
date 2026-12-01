@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 2.873930900000232,
+    "new_tokens": 32
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 3.01869379999971,
+    "new_tokens": 32
+  },
+  "positive_only": {
+    "text": "1. Circular buttons\n2. Circular ports\n3. Circular sensors",
+    "seconds": 1.487219699999514,
+    "new_tokens": 15
+  }
+}

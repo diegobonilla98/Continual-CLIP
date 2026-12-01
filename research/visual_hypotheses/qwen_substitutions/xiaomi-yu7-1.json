@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the rear bumper of B with the rear bumper of A.",
+    "seconds": 1.434682399999474,
+    "tokens": 14
+  },
+  "permuted": {
+    "text": "Replace the green color of object B with the silver color of object A.",
+    "seconds": 1.668379200000345,
+    "tokens": 16
+  }
+}

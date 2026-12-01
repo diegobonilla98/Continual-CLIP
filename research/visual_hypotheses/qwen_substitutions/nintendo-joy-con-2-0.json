@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the red button on the left side of the controller with a white button.",
+    "seconds": 1.7622619000003397,
+    "tokens": 17
+  },
+  "permuted": {
+    "text": "Replace the red button on the left side of the controller with a white button.",
+    "seconds": 1.74102799999946,
+    "tokens": 17
+  }
+}

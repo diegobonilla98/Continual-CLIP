@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A circular, metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nB: A rectangular, metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nA: A medal with a ribbon and a ribbon with a blue stripe.\nB: A medal with a ribbon and a ribbon with a blue stripe.\nA: A medal with a ribbon and a ribbon with a blue stripe.\nB: A medal with a ribbon and a",
+    "seconds": 9.25230300000021,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A circular, metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nB: A circular, metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nA: A metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nB: A metallic, gold-colored medal with a ribbon and a ribbon with a blue stripe.\nA: A metallic, gold-colored medal with a ribbon and a ribbon with a",
+    "seconds": 7.26707609999994,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Gold medal with Olympic rings, hexagonal shape, ribbon around neck.",
+    "seconds": 1.3321852999997645,
+    "new_tokens": 15
+  }
+}

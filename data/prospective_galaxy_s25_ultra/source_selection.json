@@ -1,0 +1,184 @@
+[
+  {
+    "id": "s25-ultra-huang-rear",
+    "role": "support",
+    "group": "huangwending-s25-ultra-20250309",
+    "capture_evidence": "The rear photo shows a white handset in hand against a pale wall. The front, rail and bottom photos have matching camera times and belong to this session.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rear_view_of_the_Samsung_Galaxy_S25_Ultra_smartphone.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rear_view_of_the_Samsung_Galaxy_S25_Ultra_smartphone.jpg/960px-Rear_view_of_the_Samsung_Galaxy_S25_Ultra_smartphone.jpg",
+    "source_sha256": "ae0b88b7dd38e0e86e52fd71bccb33bfa6460411446019ddafbd4f5da5682d3b",
+    "credit": "HuangWending18072009",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2025-03-09"
+  },
+  {
+    "id": "s25-ultra-pc1878-camera-detail",
+    "role": "support",
+    "group": "pc1878-s25-ultra-20250215",
+    "capture_evidence": "Own-work close-up retains the separate camera rings, rounded top corner and flat side rail. The original EXIF gives February 15 in Hong Kong.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:S25_Ultra_Titanium_Silver_Blue.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/S25_Ultra_Titanium_Silver_Blue.jpg/960px-S25_Ultra_Titanium_Silver_Blue.jpg",
+    "source_sha256": "d5b9297d30e0ccb6a4abd08e10e9ab308542a657ea0c98bf1a8b24a21b429030",
+    "credit": "Pc1878",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-02-15"
+  },
+  {
+    "id": "s25-ultra-kskhh-rear",
+    "role": "support",
+    "group": "kskhh-s25-ultra-20250713",
+    "capture_evidence": "A separately credited July handheld photo shows the full rear and two exposed long edges. The dated metadata and room differ from the Alvis Jean photo.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:S25_Ultra.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/S25_Ultra.jpg/960px-S25_Ultra.jpg",
+    "source_sha256": "b97461c120afaea8956b51e0c22c99ce4d50370781cbe81a5fe4b0999633226b",
+    "credit": "Kskhh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-07-13"
+  },
+  {
+    "id": "s25-ultra-captain-retail-front",
+    "role": "support",
+    "group": "captainmorlypogi1959-s25-ultra-retail-20250424",
+    "capture_evidence": "The author identifies April 24 and the Abenson Store in Cabanatuan. The live display and frame are visible in a front crop. Repeat photographs of display phones from this photographer were excluded as redundant or front-only.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25_Ultra_2025_%282%29.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Samsung_Galaxy_S25_Ultra_2025_%282%29.jpg/960px-Samsung_Galaxy_S25_Ultra_2025_%282%29.jpg",
+    "source_sha256": "dc589fffa3688c354aeb2c977b94bd4c9ece4bd12e747d5f00ce7154c103d97d",
+    "credit": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-04-24",
+    "pixel_crop": [
+      123,
+      73,
+      738,
+      1225
+    ]
+  },
+  {
+    "id": "s25-ultra-ifixit-back",
+    "role": "support",
+    "group": "ifixit-s25-ultra-battery-guide-204790",
+    "capture_evidence": "Before disassembly, the separate rear rings and rounded top corners are visible. Crop out most of the tool and its lettering. The guide last-updated date bounds this displayed revision; the individual capture day is unknown. Noncommercial research reference.",
+    "source_url": "https://www.ifixit.com/Guide/Samsung+Galaxy+S25+Ultra+Battery+Replacement/204790#s417213",
+    "media_url": "https://guide-images.cdn.ifixit.com/igi/R1N4dviJAKq2GCRk.large",
+    "source_sha256": "9065ddc2694f958d9c760ba520adc260b4524c580996c2545c27cd11cfa93d05",
+    "credit": "Spencer Day and iFixit",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "capture_window": {
+      "earliest": "2025-01-22",
+      "latest": "2026-11-27",
+      "earliest_source": "https://news.samsung.com/us/samsung-galaxy-s25-series-sets-standard-of-ai-phone-true-ai-companion-unpacked2025/",
+      "latest_source": "https://www.ifixit.com/Guide/Samsung+Galaxy+S25+Ultra+Battery+Replacement/204790"
+    },
+    "pixel_crop": [
+      230,
+      78,
+      516,
+      323
+    ]
+  },
+  {
+    "id": "s25-ultra-alvis-handheld-rear",
+    "role": "gallery",
+    "group": "alvis-jean-s25-ultra-20250208",
+    "capture_evidence": "The distinct Korean own-work capture shows the full Silverblue rear with black individual rings and rounded corners. The original has a declared February 8 timestamp.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25_Ultra_Titanium_Silverblue.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Samsung_Galaxy_S25_Ultra_Titanium_Silverblue.jpg/960px-Samsung_Galaxy_S25_Ultra_Titanium_Silverblue.jpg",
+    "source_sha256": "8bee19c74617032caad2f333b1b9ae0bfbf98fc926fd1c2d3c93fad818a21f3e",
+    "credit": "Alvis Jean",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-02-08"
+  },
+  {
+    "id": "s25-ultra-jakub-retail-rear",
+    "role": "gallery",
+    "group": "jakub-ca-s25-ultra-slovakia-20250221",
+    "capture_evidence": "The Slovak retail photo shows the rear camera arrangement and the flat rail from an oblique angle. This crop omits the inventory sticker and display cards.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S25_Ultra.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Samsung_Galaxy_S25_Ultra.jpg/960px-Samsung_Galaxy_S25_Ultra.jpg",
+    "source_sha256": "d8ecce28a87046b1bdb32c8dd18bfb12ac59b9eaf6d77e2c47c960818498e622",
+    "credit": "Jakub CA",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "captured": "2025-02-21",
+    "pixel_crop": [
+      225,
+      30,
+      671,
+      432
+    ]
+  },
+  {
+    "id": "s25-ultra-dinkun-s24-control",
+    "role": "gallery",
+    "group": "dinkun-chen-s24-ultra-retail-20240119",
+    "capture_evidence": "Predecessor held in a retail setting. Crop to the upper body, exposing square corners and its separate metal-edged rings.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra_%282%29.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/SAMSUNG_Galaxy_S24_Ultra_%282%29.jpg/960px-SAMSUNG_Galaxy_S24_Ultra_%282%29.jpg",
+    "source_sha256": "b4e81bd8e230c20c2898ce19ea4076a92e2dde36d92fef08a187426f9df28a57",
+    "credit": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-01-19",
+    "pixel_crop": [
+      50,
+      40,
+      910,
+      1050
+    ],
+    "control_id": "samsung-galaxy-s24-ultra"
+  },
+  {
+    "id": "s25-ultra-kyu3a-s26-control",
+    "role": "gallery",
+    "group": "kyu3a-nagoya-galaxy-s26-retail-20260306",
+    "capture_evidence": "Successor handheld at a Nagoya electronics store. Crop to the upper body, removing the label below the phone while leaving the raised base shared by the three large rings.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Galaxy_S26_Ultra_-_2.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Galaxy_S26_Ultra_-_2.jpg/960px-Galaxy_S26_Ultra_-_2.jpg",
+    "source_sha256": "273b6074b101c4fc7560272750601481b4efaf5118947d0a883868561b038032",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2026-03-06",
+    "pixel_crop": [
+      125,
+      17,
+      833,
+      774
+    ],
+    "control_id": "samsung-galaxy-s26-ultra"
+  },
+  {
+    "id": "s25-ultra-simon-s24-control",
+    "role": "gallery",
+    "group": "simonwaldherr-s24-ultra-studio-20240210",
+    "capture_evidence": "A full white rear view of the S24 Ultra with its S Pen extended; independent photographic session from the other controls.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_Ultra_and_Pen_with_dark_Background.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Samsung_Galaxy_S24_Ultra_and_Pen_with_dark_Background.jpg/960px-Samsung_Galaxy_S24_Ultra_and_Pen_with_dark_Background.jpg",
+    "source_sha256": "7de72caddc1b6dd24600f40313e40955a7cb191af664dc4ffabf2929e0eee3d8",
+    "credit": "SimonWaldherr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-02-10",
+    "control_id": "samsung-galaxy-s24-ultra"
+  },
+  {
+    "id": "s25-ultra-benlisquare-s24-control",
+    "role": "gallery",
+    "group": "benlisquare-s24-ultra-unboxing-20240916",
+    "capture_evidence": "A neutral-tone predecessor in an open retail box. Similar body color to the targets. The visible sharp corners and lens arrangement identify the older model.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24_Ultra_with_retail_box%2C_rear.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Samsung_Galaxy_S24_Ultra_with_retail_box%2C_rear.jpg/960px-Samsung_Galaxy_S24_Ultra_with_retail_box%2C_rear.jpg",
+    "source_sha256": "5baa6ea8629e644fa471d85683e90d2a64811e7c666c45ff71dcdbe4521c668b",
+    "credit": "Benlisquare",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2024-09-16",
+    "control_id": "samsung-galaxy-s24-ultra"
+  }
+]

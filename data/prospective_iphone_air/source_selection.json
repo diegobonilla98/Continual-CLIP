@@ -1,0 +1,177 @@
+[
+  {
+    "id": "air-geekerwan-press",
+    "role": "support",
+    "group": "geekerwan-apple-september-2025-launch",
+    "capture_evidence": "Geekerwan hands-on event footage shows a physical Space Black iPhone Air on a stand. Crop around the phone. The September 10 title is the Commons source video date; Apple's public show was September 9.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_(20250910)-00.03.28.503.png",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_%2820250910%29-00.03.28.503.png/960px-%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_%2820250910%29-00.03.28.503.png",
+    "source_sha256": "f990f4fe0a37550f378745e2146cb9af773c2cf1a6b58dfa259b6bd1d48fc793",
+    "credit": "极客湾Geekerwan",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "capture_window": {
+      "earliest": "2025-09-09",
+      "latest": "2025-09-10",
+      "earliest_source": "https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/",
+      "latest_source": "https://commons.wikimedia.org/wiki/File:%E7%8E%B0%E5%9C%BA%E6%8A%8A%E7%8E%A9iPhone_17%E7%B3%BB%E5%88%97%E6%96%B0%E6%9C%BA%EF%BC%9A%E4%BC%98%E7%BC%BA%E7%82%B9%E5%85%A8%E9%83%A8%E8%AE%B2%E6%B8%85%EF%BC%81_(20250910)-00.03.28.503.png"
+    },
+    "pixel_crop": [
+      315,
+      55,
+      590,
+      474
+    ]
+  },
+  {
+    "id": "air-kuala-lumpur-retail-launch",
+    "role": "support",
+    "group": "ahmad-ali-karim-apple-trx-20250919",
+    "capture_evidence": "Ahmad Ali Karim documented the Apple TRX Malaysia opening-day display. Light Gold, Sky Blue and Space Black angles from this visit share one group.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Light_Gold_iPhone_Air.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Light_Gold_iPhone_Air.jpg/960px-Light_Gold_iPhone_Air.jpg",
+    "source_sha256": "56680d2e20eebf0bb1bd4e64b3089d7502c0137028dd281dcdae53c44c9dcd1d",
+    "credit": "Ahmad Ali Karim",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2025-09-19"
+  },
+  {
+    "id": "air-ifixit-intact-rear",
+    "role": "support",
+    "group": "ifixit-iphone-air-back-glass-guide-196411",
+    "capture_evidence": "Before disassembly, the repair photo shows most of the back and the thin rail. Both hands partly occlude the ends. The guide last-updated date bounds this displayed revision; the individual capture day is unknown. Noncommercial research reference.",
+    "source_url": "https://www.ifixit.com/Guide/iPhone+Air+Back+Glass+Replacement/196411#s406230",
+    "media_url": "https://guide-images.cdn.ifixit.com/igi/NpcJRNbrrXq1QKQc.large",
+    "source_sha256": "24b16d14b863dbe1a1771593dc64216774cc2d2e3b366385f82f01176d2f9dcd",
+    "credit": "Nick Schultz and iFixit",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "capture_window": {
+      "earliest": "2025-09-09",
+      "latest": "2026-04-29",
+      "earliest_source": "https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/",
+      "latest_source": "https://www.ifixit.com/Guide/iPhone+Air+Back+Glass+Replacement/196411"
+    }
+  },
+  {
+    "id": "air-captain-store-front",
+    "role": "support",
+    "group": "captainmorlypogi1959-iphone-store-20251107",
+    "capture_evidence": "A live front display has the named product and its specifications on the adjacent retail placard. Crop away the placard and sibling labels. The resulting front view has limited model-specific cues.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_Air_2026_%281%29.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/IPhone_17_Air_2026_%281%29.jpg/960px-IPhone_17_Air_2026_%281%29.jpg",
+    "source_sha256": "c3dd4cacb951edb06134540b1daca674eb527b9ed84dc479bfcbb3c6d75125fe",
+    "credit": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-11-07",
+    "pixel_crop": [
+      30,
+      104,
+      550,
+      1000
+    ]
+  },
+  {
+    "id": "air-mkoala-owner-back",
+    "role": "support",
+    "group": "mkoala-iphone-air-20260810",
+    "capture_evidence": "MKoala's dated Prague photo shows a Sky Blue Air held beside a Cloud White Air in its packaging. Crop around the held unit.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_Air_blue_and_white.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IPhone_Air_blue_and_white.jpg/960px-IPhone_Air_blue_and_white.jpg",
+    "source_sha256": "a139c8fce71062d8171d5b69ce6b47a584d6a2ef18b70f447e772d69f7407ad0",
+    "credit": "MKoala",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "captured": "2026-08-10",
+    "pixel_crop": [
+      28,
+      87,
+      489,
+      964
+    ]
+  },
+  {
+    "id": "air-kasugai-back",
+    "role": "gallery",
+    "group": "kyu3a-kasugai-iphone-retail-20250919",
+    "capture_evidence": "Cloud White Air held at the Kasugai electronics store at 19:37. The same photographer recorded the standard iPhone 17 and iPhone 16e in the same store within four minutes.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_Air_%28Cloud_White%29_-_6.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/IPhone_Air_%28Cloud_White%29_-_6.jpg/960px-IPhone_Air_%28Cloud_White%29_-_6.jpg",
+    "source_sha256": "c7c70e79ab73faeff1dcabcf67bff2b10ffb8e8c21957f4324e0dd7c31fa4752",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-09-19"
+  },
+  {
+    "id": "air-kasugai-iphone-17-control",
+    "role": "gallery",
+    "group": "kyu3a-kasugai-iphone-retail-20250919",
+    "capture_evidence": "Standard iPhone 17 with dual rear camera, held and tethered on the same retail visit at 19:40.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_%28Mist_Blue%29_-_4.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/IPhone_17_%28Mist_Blue%29_-_4.jpg/960px-IPhone_17_%28Mist_Blue%29_-_4.jpg",
+    "source_sha256": "60cbe00da2a8b9d9dd35f65170948921c043d5dc64cb5cf8c5b5e22dabd1086b",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-09-19",
+    "control_id": "iphone-17"
+  },
+  {
+    "id": "air-kasugai-iphone-16e-control",
+    "role": "gallery",
+    "group": "kyu3a-kasugai-iphone-retail-20250919",
+    "capture_evidence": "Single-camera iPhone 16e with an aftermarket rear mounting ring, held and tethered on the same retail visit at 19:41.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_16e_%28Black%29_-_4.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/IPhone_16e_%28Black%29_-_4.jpg/960px-IPhone_16e_%28Black%29_-_4.jpg",
+    "source_sha256": "2dc06c0bac830baf981496f6affb5d82536ec879daa5e8393b5e94b9d18aaba1",
+    "credit": "Kyu3a",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "captured": "2025-09-19",
+    "control_id": "iphone-16e"
+  },
+  {
+    "id": "air-azuresaturn-back",
+    "role": "gallery",
+    "group": "azuresaturn-iphone-retail-20251223",
+    "capture_evidence": "Cloud White Air on a retail tether. A wooden table, camera angle, author, and day match the standard 17 and 17 Pro captures. Treat the three as one gallery group.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_Air_(Cloud_White)_-_Backside.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/IPhone_Air_%28Cloud_White%29_-_Backside.jpg/960px-IPhone_Air_%28Cloud_White%29_-_Backside.jpg",
+    "source_sha256": "94845607aadad9947232da3856553c528cbb69f3a216129a4dd011af8037af29",
+    "credit": "AzureSaturn",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2025-12-23"
+  },
+  {
+    "id": "air-azuresaturn-iphone-17-control",
+    "role": "gallery",
+    "group": "azuresaturn-iphone-retail-20251223",
+    "capture_evidence": "Lavender standard iPhone 17 with two stacked lenses, held and tethered over a similar wooden counter on the same date.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Lavender)_-_Backside.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/IPhone_17_%28Lavender%29_-_Backside.jpg/960px-IPhone_17_%28Lavender%29_-_Backside.jpg",
+    "source_sha256": "c4a9e974919697ab0da637486df2327dee116b72944cb17c74adf8ad49e4c1ba",
+    "credit": "AzureSaturn",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2025-12-23",
+    "control_id": "iphone-17"
+  },
+  {
+    "id": "air-azuresaturn-iphone-17-pro-control",
+    "role": "gallery",
+    "group": "azuresaturn-iphone-retail-20251223",
+    "capture_evidence": "Silver iPhone 17 Pro with its wide rear plateau and three lenses, held and tethered from the same credited shoot.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_(Silver)_-_Backside.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/IPhone_17_Pro_%28Silver%29_-_Backside.jpg/960px-IPhone_17_Pro_%28Silver%29_-_Backside.jpg",
+    "source_sha256": "f29170ee9c0e81c19bd107c643c45e342faf76066e21cb8b0a5526da7d66af7f",
+    "credit": "AzureSaturn",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "captured": "2025-12-23",
+    "control_id": "iphone-17-pro"
+  }
+]

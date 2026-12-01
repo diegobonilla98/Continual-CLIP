@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [black wheels] with [black wheels].",
+    "seconds": 1.1224613000003956,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace [black wheels] with [black wheels].",
+    "seconds": 1.2127395999996224,
+    "tokens": 11
+  }
+}

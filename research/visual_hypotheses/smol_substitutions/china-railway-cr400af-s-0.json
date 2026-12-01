@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Rail.",
+    "seconds": 0.7622153000002072,
+    "tokens": 3
+  },
+  "permuted": {
+    "text": "Rail.",
+    "seconds": 0.6798570000000836,
+    "tokens": 3
+  }
+}

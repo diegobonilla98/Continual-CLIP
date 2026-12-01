@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [the shiny silver surface] with [the shiny gold surface].",
+    "seconds": 1.6875470000004498,
+    "tokens": 15
+  },
+  "permuted": {
+    "text": "Replace [gold color] with [silver color].",
+    "seconds": 1.2184133000000656,
+    "tokens": 11
+  }
+}

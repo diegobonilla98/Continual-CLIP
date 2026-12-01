@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: 3-way switch\nB: 3-way switch",
+    "seconds": 1.659912400000394,
+    "new_tokens": 16
+  },
+  "permuted": {
+    "text": "A: 2. B: 3.",
+    "seconds": 1.2886020999994798,
+    "new_tokens": 11
+  },
+  "positive_only": {
+    "text": "Front.",
+    "seconds": 0.4655714000000444,
+    "new_tokens": 3
+  }
+}

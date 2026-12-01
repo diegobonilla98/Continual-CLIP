@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retrieval judgments</title>
+<style>
+  :root { color-scheme: light; font-family: "Atkinson Hyperlegible Next", "Segoe UI", sans-serif; background: #f3f4f1; color: #192527; }
+  body { max-width: 960px; margin: 0 auto; padding: 24px 20px 50px; }
+  h1 { font-size: 1.8rem; margin: 0 0 8px; }
+  main, .toolbar { background: #fff; border: 1px solid #c9d4d3; border-radius: 8px; padding: 16px; margin-top: 16px; }
+  .line { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .photo { width: 100%; height: min(51vh, 540px); object-fit: contain; background: #e6eae9; border-radius: 4px; }
+  button, input { font: inherit; }
+  input, button { border: 1px solid #77918d; border-radius: 4px; background: white; color: #192527; padding: 7px 10px; }
+  button { cursor: pointer; }
+  button[aria-pressed="true"] { background: #135d58; color: white; border-color: #135d58; }
+  button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 3px solid #be7419; outline-offset: 2px; }
+  #grades { margin: 12px 0; }
+  #progress, #status, .metadata { color: #425656; margin: 8px 0; }
+  #source { margin-top: 8px; }
+  h2 { font-size: 1.2rem; }
+  .open-file { box-sizing: border-box; width: min(100%, 340px); }
+</style>
+</head>
+<body>
+<h1 id="title">Retrieval judgments</h1>
+<p id="instructions">Grade the image against the query. Use 0–3 on the keyboard or select a grade below.</p>
+<div class="toolbar">
+  <div class="line">
+    <label for="reviewer">Reviewer ID</label>
+    <input id="reviewer" autocomplete="off" maxlength="64" placeholder="Assigned ID">
+    <button id="save" type="button">Export decisions</button>
+  </div>
+  <p id="status" role="status"></p>
+  <details><summary>Resume a saved review</summary><label for="restore">Review JSON</label> <input class="open-file" id="restore" type="file" accept=".json,application/json"></details>
+</div>
+<main>
+  <p id="progress" aria-live="polite"></p>
+  <h2 id="query"></h2>
+  <p id="context" class="metadata" hidden></p>
+  <img id="photo" class="photo" alt="Candidate photograph">
+  <p id="source" hidden><a id="source-link" target="_blank" rel="noreferrer noopener">Open Commons credit and license</a></p>
+  <section id="provenance" hidden>
+    <p><a id="date-link" target="_blank" rel="noreferrer noopener">Open production or completion evidence</a></p>
+    <p id="source-flags"></p>
+    <div class="line"><label for="capture-date">Verified capture date</label><input id="capture-date" type="date"></div>
+    <div class="line"><label for="source-group">Capture group</label><input id="source-group" autocomplete="off" placeholder="Stable ID used for related photos"></div>
+    <p><label for="capture-evidence">Capture evidence</label><br><textarea id="capture-evidence" rows="3" cols="46" placeholder="Creator, session or visit, and where you verified them"></textarea></p>
+  </section>
+  <div id="grades" class="line" aria-label="Relevance grade"></div>
+  <div class="line">
+    <button id="previous" type="button">Previous</button>
+    <button id="next" type="button">Next</button>
+    <button id="unfinished" type="button">Next unanswered</button>
+  </div>
+</main>
+<script id="packet" type="application/json">PACKET_DATA</script>
+<script>
+"use strict";
+const packet = JSON.parse(document.getElementById("packet").textContent);
+const node = id => document.getElementById(id);
+const triage = packet.mode === "triage";
+const labels = triage
+    ? ["Reject", "Uncertain", "Likely correct", "Clear match"]
+    : ["Irrelevant", "Insufficient evidence", "Relevant", "Clear match"];
+const pairs = packet.queries.flatMap(query => query.assets.map(asset => ({query, asset})));
+for (let i = pairs.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pairs[i], pairs[j]] = [pairs[j], pairs[i]];
+}
+let position = 0;
+let judgments = Object.create(null);
+let provenance = Object.create(null);
+const sourceFields = {captured: node("capture-date"), group: node("source-group"), evidence: node("capture-evidence")};
+for (const field of Object.values(sourceFields)) field.addEventListener("input", () => {
+    const {asset} = pairs[position];
+    provenance[asset] = Object.fromEntries(Object.entries(sourceFields).map(([key,input]) => [key,input.value.trim()]));
+});
+const gradeButtons = labels.map((label, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = index + " · " + label;
+    button.addEventListener("click", () => grade(index));
+    node("grades").append(button);
+    return button;
+});
+if (triage) {
+    node("title").textContent = "Prospective photograph screening";
+    node("instructions").textContent = "Check the visible identity and the original source. For a clear match, record the verified capture date and a group shared by photos from the same session, visit, or derivative family.";
+}
+if (packet.mode === "adjudication") node("title").textContent = "Independent adjudication";
+
+function render() {
+    const current = pairs[position];
+    const answered = pairs.filter(({query,asset}) => judgments[query.id]?.[asset] !== undefined).length;
+    node("progress").textContent = "Item " + (position + 1) + " of " + pairs.length + " · " + answered + " graded";
+    node("query").textContent = current.query.text;
+    node("photo").src = packet.images[current.asset];
+    const extra = packet.details?.[current.asset];
+    node("context").hidden = !extra;
+    if (extra) {
+        node("context").textContent = extra.scope + " · " + extra.credit + " · " + extra.declared_capture;
+        node("source").hidden = false;
+        node("source-link").href = extra.source_url;
+    }
+    node("provenance").hidden = !triage || !extra;
+    if (triage && extra) {
+        node("date-link").href = extra.evidence_url;
+        const sourceContext = extra.category_source && extra.category_source !== current.query.text
+            ? [`Commons category ${extra.category_source}`, ...extra.flags] : extra.flags;
+        node("source-flags").textContent = sourceContext.join(" · ");
+        const prior = provenance[current.asset];
+        for (const [key,input] of Object.entries(sourceFields)) input.value = prior?.[key] || "";
+    }
+    const saved = judgments[current.query.id]?.[current.asset];
+    gradeButtons.forEach((button,index) => button.setAttribute("aria-pressed", String(index === saved)));
+    node("previous").disabled = position === 0;
+    node("next").disabled = position + 1 === pairs.length;
+    node("unfinished").disabled = answered === pairs.length;
+}
+
+function grade(value) {
+    const {query,asset} = pairs[position];
+    judgments[query.id] ??= Object.create(null);
+    judgments[query.id][asset] = value;
+    render();
+}
+
+node("previous").addEventListener("click", () => { position -= 1; render(); });
+node("next").addEventListener("click", () => { position += 1; render(); });
+node("unfinished").addEventListener("click", () => {
+    for (let offset = 1; offset <= pairs.length; offset++) {
+        const next = (position + offset) % pairs.length;
+        const {query, asset} = pairs[next];
+        if (judgments[query.id]?.[asset] === undefined) {
+            position = next;
+            render();
+            break;
+        }
+    }
+});
+document.addEventListener("keydown", event => {
+    if (event.target.matches?.("input, textarea") || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (/^[0-3]$/.test(event.key)) grade(Number(event.key));
+    if (event.key === "ArrowLeft" && position > 0) { position -= 1; render(); }
+    if (event.key === "ArrowRight" && position + 1 < pairs.length) { position += 1; render(); }
+});
+node("save").addEventListener("click", () => {
+    const reviewer = node("reviewer").value.trim();
+    if (!reviewer) { node("status").textContent = "Enter your assigned reviewer ID."; return; }
+    const result = {schema: 1, design_sha256: packet.design_sha256, reviewer, judgments};
+    if (triage) {
+        result.provenance = provenance;
+        result.asset_fingerprints = packet.asset_fingerprints;
+    }
+    const file = new Blob([JSON.stringify(result)],
+        {type: "application/json"});
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = packet.mode + "-" + reviewer.replace(/[^a-z0-9_-]/gi, "_") + ".json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    node("status").textContent = "Saved. Complete every item before sending your final review.";
+});
+node("restore").addEventListener("change", async event => {
+    try {
+        const saved = JSON.parse(await event.target.files[0].text());
+        const sameDesign = saved.design_sha256 === packet.design_sha256;
+        const transferable = triage && saved.asset_fingerprints && packet.asset_fingerprints;
+        if (saved.schema !== 1 || (!sameDesign && !transferable)) throw new Error("The review belongs to a different packet.");
+        judgments = Object.create(null);
+        provenance = Object.create(null);
+        let restored = 0;
+        for (const {query, asset} of pairs) {
+            if (!sameDesign && (!Object.hasOwn(packet.asset_fingerprints, asset)
+                || saved.asset_fingerprints[asset] !== packet.asset_fingerprints[asset])) continue;
+            const value = saved.judgments?.[query.id]?.[asset];
+            if (Number.isInteger(value) && value >= 0 && value <= 3) {
+                judgments[query.id] ??= Object.create(null);
+                judgments[query.id][asset] = value;
+                restored += 1;
+            }
+            if (triage && saved.provenance && Object.hasOwn(saved.provenance, asset)) {
+                const prior = saved.provenance[asset];
+                provenance[asset] = Object.fromEntries(Object.keys(sourceFields).map(key => [key, String(prior[key] || "")]));
+            }
+        }
+        node("reviewer").value = saved.reviewer;
+        node("status").textContent = sameDesign ? "Saved decisions restored."
+            : `Restored ${restored} decisions with matching image and source evidence. Review all remaining items.`;
+        render();
+    } catch (error) {
+        node("status").textContent = error.message;
+    }
+});
+render();
+</script>
+</body>
+</html>

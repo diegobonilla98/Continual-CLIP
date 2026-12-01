@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the torches with torches that are longer and more slender.",
+    "seconds": 1.5229097000001275,
+    "tokens": 15
+  },
+  "permuted": {
+    "text": "Replace the torches with torches that are longer and more slender.",
+    "seconds": 1.547698099999252,
+    "tokens": 15
+  }
+}

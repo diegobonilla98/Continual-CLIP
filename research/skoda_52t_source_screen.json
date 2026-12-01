@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "concept": "Škoda 52T ForCity Plus Praha",
+  "status": "insufficient_distinct_numbered_units",
+  "observed_units": {
+    "9503": 10,
+    "9506": 4
+  },
+  "minimum_distinct_units": 7,
+  "conclusion": "The 14 Commons thumbnails show two legible unit numbers. The multiple trial locations and photographers do not create new units. Five additional photographed units with reusable licences would support a five-reference and two-gallery-unit design.",
+  "public_design_date": "2024-01-10",
+  "public_design_source": "https://www.skodagroup.com/press-release/new-trams-for-prague-revealed-the-first-skoda-forcity-plus-praha-52t-will-start-running-in-the-capital-in-less-than-two-years",
+  "visitor_catalog": "https://commons.wikimedia.org/wiki/Category:%C5%A0koda_52T",
+  "unit_source": "https://www.dpp.cz/en/company/news/detail/342_2977-in-pictures-the-first-skoda-52t-tram-in-prague",
+  "photos": [
+    {
+      "title": "File:Škoda 52T - Narodní Třida.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T_-_Narodn%C3%AD_T%C5%99ida.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%C5%A0koda_52T_-_Narodn%C3%AD_T%C5%99ida.jpg/960px-%C5%A0koda_52T_-_Narodn%C3%AD_T%C5%99ida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "91bac1a064b15d873a98ff163ed8175f60eba510373da5cfc3da9490dded303f",
+      "credit": "Jacubthegamer13",
+      "license": "CC0",
+      "declared_capture": "2025-04-26 09:56:45",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Narodní Třída - Škoda 52T.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narodn%C3%AD_T%C5%99%C3%ADda_-_%C5%A0koda_52T.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Narodn%C3%AD_T%C5%99%C3%ADda_-_%C5%A0koda_52T.jpg/960px-Narodn%C3%AD_T%C5%99%C3%ADda_-_%C5%A0koda_52T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "92ae627d278296aac97653b783a1d65449cb8b6e42ab21157596362f3b184fa8",
+      "credit": "Jacubthegamer13",
+      "license": "CC0",
+      "declared_capture": "2025-04-26",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52T Forcity Plus na Barrandově.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T_Forcity_Plus_na_Barrandov%C4%9B.png",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%C5%A0koda_52T_Forcity_Plus_na_Barrandov%C4%9B.png/960px-%C5%A0koda_52T_Forcity_Plus_na_Barrandov%C4%9B.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "7f27c13aa31b5ca8977a892eebe133e8c03ae482a17a781f9364d2dd571effe5",
+      "credit": "Jacubthegamer13",
+      "license": "CC BY 4.0",
+      "declared_capture": "2025-06-26",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52T, Hlubočepy.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T,_Hlubo%C4%8Depy.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C5%A0koda_52T%2C_Hlubo%C4%8Depy.jpg/960px-%C5%A0koda_52T%2C_Hlubo%C4%8Depy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "471b8ffd8adf5e222e97c75e5ee53ea5456960360306ebd675d27d001534e694",
+      "credit": "Dobravacek",
+      "license": "CC0",
+      "declared_capture": "2025-07-13",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52T Forcity Plus už ve zkušebním provozu v cestujicími na lince 12.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T_Forcity_Plus_u%C5%BE_ve_zku%C5%A1ebn%C3%ADm_provozu_v_cestujic%C3%ADmi_na_lince_12.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%C5%A0koda_52T_Forcity_Plus_u%C5%BE_ve_zku%C5%A1ebn%C3%ADm_provozu_v_cestujic%C3%ADmi_na_lince_12.jpg/960px-%C5%A0koda_52T_Forcity_Plus_u%C5%BE_ve_zku%C5%A1ebn%C3%ADm_provozu_v_cestujic%C3%ADmi_na_lince_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "2296476f6c9ba4eb4920d04466aef01b36abb2495bff4ea3251e61cff22ccaf4",
+      "credit": "Jacubthegamer13",
+      "license": "CC BY 4.0",
+      "declared_capture": "2025-06-20 14:05:25",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52T Forcity Plus na Invalidovně.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T_Forcity_Plus_na_Invalidovn%C4%9B.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%C5%A0koda_52T_Forcity_Plus_na_Invalidovn%C4%9B.jpg/960px-%C5%A0koda_52T_Forcity_Plus_na_Invalidovn%C4%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "2c806d7f7c88d59ec2416e399b96c916836bca37bb2779fd93ad0e6e71ea6d73",
+      "credit": "Jacubthegamer13",
+      "license": "CC BY 4.0",
+      "declared_capture": "2025-07-02 05:22:10",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52T Forcity Plus v Vltávske.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T_Forcity_Plus_v_Vlt%C3%A1vske.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%C5%A0koda_52T_Forcity_Plus_v_Vlt%C3%A1vske.jpg/960px-%C5%A0koda_52T_Forcity_Plus_v_Vlt%C3%A1vske.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "14c1a885885304b095772d7c9ca6275afe8c2f89a7ac437308a640c62b493cb4",
+      "credit": "Jacubthegamer13",
+      "license": "CC BY 4.0",
+      "declared_capture": "2025-07-02 05:31:07",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:52T Barrandov.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:52T_Barrandov.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/52T_Barrandov.jpg/960px-52T_Barrandov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a48dd2adefe7f541912c3b00baf3b5cfa058a7f30c1601be0345147cdb5cdf1f",
+      "credit": "Ventura35",
+      "license": "CC0",
+      "declared_capture": "2025-08-02 12:34:25",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Škoda 52t přijíždějící do zastávky Hlubočepy.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52t_p%C5%99ij%C3%AD%C5%BEd%C4%9Bj%C3%ADc%C3%AD_do_zast%C3%A1vky_Hlubo%C4%8Depy.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%C5%A0koda_52t_p%C5%99ij%C3%AD%C5%BEd%C4%9Bj%C3%ADc%C3%AD_do_zast%C3%A1vky_Hlubo%C4%8Depy.jpg/960px-%C5%A0koda_52t_p%C5%99ij%C3%AD%C5%BEd%C4%9Bj%C3%ADc%C3%AD_do_zast%C3%A1vky_Hlubo%C4%8Depy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "b032cdcf85b72ea91f3e780fd79f88cb99f24df3099f7e0056c315b85020ab99",
+      "credit": "Tschermaak",
+      "license": "CC0",
+      "declared_capture": "2025-07-08 15:42:42",
+      "physical_instance": "dpp-skoda-52t-9503"
+    },
+    {
+      "title": "File:Praha, Smíchov, tramvaje na slavnostním otevření Dvoreckého mostu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_tramvaje_na_slavnostn%C3%ADm_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Praha%2C_Sm%C3%ADchov%2C_tramvaje_na_slavnostn%C3%ADm_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg/960px-Praha%2C_Sm%C3%ADchov%2C_tramvaje_na_slavnostn%C3%ADm_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "db86d892caf23758e45dcab61c65d437026a23ab4ffdbe81ca727714ba27b10d",
+      "credit": "Aktron",
+      "license": "CC BY-SA 4.0",
+      "declared_capture": "17 April 2026 (according to Exif data)",
+      "physical_instance": "dpp-skoda-52t-9506"
+    },
+    {
+      "title": "File:Praha, Smíchov, Dvorecký most, T3 Coupé.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_Dvoreck%C3%BD_most,_T3_Coup%C3%A9.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Praha%2C_Sm%C3%ADchov%2C_Dvoreck%C3%BD_most%2C_T3_Coup%C3%A9.jpg/960px-Praha%2C_Sm%C3%ADchov%2C_Dvoreck%C3%BD_most%2C_T3_Coup%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "ca80cbdf4a39a128ae1f4290e6227580ab8621cdddb8ed7811d7561ee3d836d3",
+      "credit": "Aktron",
+      "license": "CC BY-SA 4.0",
+      "declared_capture": "17 April 2026 (according to Exif data)",
+      "physical_instance": "dpp-skoda-52t-9506"
+    },
+    {
+      "title": "File:Praha, Smíchov, označení tramvaje při otevření Dvoreckého mostu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_ozna%C4%8Den%C3%AD_tramvaje_p%C5%99i_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Praha%2C_Sm%C3%ADchov%2C_ozna%C4%8Den%C3%AD_tramvaje_p%C5%99i_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg/960px-Praha%2C_Sm%C3%ADchov%2C_ozna%C4%8Den%C3%AD_tramvaje_p%C5%99i_otev%C5%99en%C3%AD_Dvoreck%C3%A9ho_mostu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "310cdffb3d2476cc6695a4a49d46c7af0debc413c84a5c879289adfa6d10db48",
+      "credit": "Aktron",
+      "license": "CC BY-SA 4.0",
+      "declared_capture": "2026-04-18",
+      "physical_instance": "dpp-skoda-52t-9506"
+    },
+    {
+      "title": "File:Praha, Smíchov, Dvorecký most, tramvaj Škoda 52T.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_Dvoreck%C3%BD_most,_tramvaj_%C5%A0koda_52T.jpg",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Praha%2C_Sm%C3%ADchov%2C_Dvoreck%C3%BD_most%2C_tramvaj_%C5%A0koda_52T.jpg/960px-Praha%2C_Sm%C3%ADchov%2C_Dvoreck%C3%BD_most%2C_tramvaj_%C5%A0koda_52T.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "ab36a0a11ac415d6ba5d3c12ccca0e3744ee8f6b9121c952046299256d97438b",
+      "credit": "Aktron",
+      "license": "CC BY-SA 4.0",
+      "declared_capture": "17 April 2026 (according to Exif data)",
+      "physical_instance": "dpp-skoda-52t-9506"
+    },
+    {
+      "title": "File:Škoda 52T.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_52T.png",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%C5%A0koda_52T.png/960px-%C5%A0koda_52T.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "6a4726cd3dc177e177be5210246e094576fbdff9099bb75ecd34b30f645f8ded",
+      "credit": "Jakub Macek (JacubTheGamer13)",
+      "license": "CC0",
+      "declared_capture": "2026-03-19",
+      "physical_instance": "dpp-skoda-52t-9503"
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "18-04-26 DPP Skoda 52T 9516, Praha - Hlubocepská",
+      "source": "https://www.flickr.com/photos/juliandebondt/55485740757/",
+      "license": null
+    },
+    {
+      "title": "Prague tram newbie",
+      "source": "https://www.flickr.com/photos/128269937@N07/55040403782/",
+      "license": null
+    },
+    {
+      "title": "PRA_9512_202511",
+      "source": "https://www.flickr.com/photos/tram-photos/55461751429/",
+      "license": null
+    },
+    {
+      "title": "PRA_9512_202511",
+      "source": "https://www.flickr.com/photos/tram-photos/54930484082/",
+      "license": null
+    },
+    {
+      "title": "PRA_9507_202511",
+      "source": "https://www.flickr.com/photos/tram-photos/54944510442/",
+      "license": null
+    },
+    {
+      "title": "PRA_9512_202511",
+      "source": "https://www.flickr.com/photos/tram-photos/55307100015/",
+      "license": null
+    },
+    {
+      "title": "9505 Prague Tramway",
+      "source": "https://www.flickr.com/photos/100217592@N06/54806876016/",
+      "license": null
+    }
+  ]
+}

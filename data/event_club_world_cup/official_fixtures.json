@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "official_result_url": "https://fifaclubworldcup25.hospitality.fifa.com/scores/",
+  "source_sha256": "678b7d50d7e195bc62c5fb7010d3089500287c92df660e4802374a9d205c5c27",
+  "fixtures": [
+    {
+      "match": 1,
+      "fixture": "Al Ahly FC v Inter Miami CF",
+      "date": "2025-06-14",
+      "kickoff_local": "20:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 2,
+      "fixture": "FC Bayern München v Auckland City FC",
+      "date": "2025-06-15",
+      "kickoff_local": "12:00",
+      "venue": "TQL Stadium"
+    },
+    {
+      "match": 3,
+      "fixture": "Paris Saint-Germain v Atlético de Madrid",
+      "date": "2025-06-15",
+      "kickoff_local": "12:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 4,
+      "fixture": "SE Palmeiras v FC Porto",
+      "date": "2025-06-15",
+      "kickoff_local": "18:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 5,
+      "fixture": "Botafogo v Seattle Sounders FC",
+      "date": "2025-06-15",
+      "kickoff_local": "19:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 6,
+      "fixture": "Chelsea FC v Los Angeles Football Club",
+      "date": "2025-06-16",
+      "kickoff_local": "15:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 7,
+      "fixture": "CA Boca Juniors v SL Benfica",
+      "date": "2025-06-16",
+      "kickoff_local": "18:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 8,
+      "fixture": "CR Flamengo v Espérance Sportive de Tunisie",
+      "date": "2025-06-16",
+      "kickoff_local": "21:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 9,
+      "fixture": "Fluminense FC v Borussia Dortmund",
+      "date": "2025-06-17",
+      "kickoff_local": "12:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 10,
+      "fixture": "CA River Plate v Urawa Red Diamonds",
+      "date": "2025-06-17",
+      "kickoff_local": "12:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 11,
+      "fixture": "Ulsan HD v Mamelodi Sundowns FC",
+      "date": "2025-06-17",
+      "kickoff_local": "18:00",
+      "venue": "Inter&Co Stadium"
+    },
+    {
+      "match": 12,
+      "fixture": "CF Monterrey v FC Internazionale Milano",
+      "date": "2025-06-17",
+      "kickoff_local": "18:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 13,
+      "fixture": "Manchester City v Wydad AC",
+      "date": "2025-06-18",
+      "kickoff_local": "12:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 14,
+      "fixture": "Real Madrid C.F. v Al Hilal",
+      "date": "2025-06-18",
+      "kickoff_local": "15:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 15,
+      "fixture": "CF Pachuca v FC Salzburg",
+      "date": "2025-06-18",
+      "kickoff_local": "18:00",
+      "venue": "TQL Stadium"
+    },
+    {
+      "match": 16,
+      "fixture": "Al Ain FC v Juventus FC",
+      "date": "2025-06-18",
+      "kickoff_local": "21:00",
+      "venue": "Audi Field"
+    },
+    {
+      "match": 17,
+      "fixture": "SE Palmeiras v Al Ahly FC",
+      "date": "2025-06-19",
+      "kickoff_local": "12:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 18,
+      "fixture": "Inter Miami CF v FC Porto",
+      "date": "2025-06-19",
+      "kickoff_local": "15:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 19,
+      "fixture": "Seattle Sounders FC v Atlético de Madrid",
+      "date": "2025-06-19",
+      "kickoff_local": "15:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 20,
+      "fixture": "Paris Saint-Germain v Botafogo",
+      "date": "2025-06-19",
+      "kickoff_local": "18:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 21,
+      "fixture": "SL Benfica v Auckland City FC",
+      "date": "2025-06-20",
+      "kickoff_local": "12:00",
+      "venue": "Inter&Co Stadium"
+    },
+    {
+      "match": 22,
+      "fixture": "CR Flamengo v Chelsea FC",
+      "date": "2025-06-20",
+      "kickoff_local": "14:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 23,
+      "fixture": "Los Angeles Football Club v Espérance Sportive de Tunisie",
+      "date": "2025-06-20",
+      "kickoff_local": "17:00",
+      "venue": "GEODIS Park"
+    },
+    {
+      "match": 24,
+      "fixture": "FC Bayern München v CA Boca Juniors",
+      "date": "2025-06-20",
+      "kickoff_local": "21:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 25,
+      "fixture": "Mamelodi Sundowns FC v Borussia Dortmund",
+      "date": "2025-06-21",
+      "kickoff_local": "12:00",
+      "venue": "TQL Stadium"
+    },
+    {
+      "match": 26,
+      "fixture": "FC Internazionale Milano v Urawa Red Diamonds",
+      "date": "2025-06-21",
+      "kickoff_local": "12:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 27,
+      "fixture": "Fluminense FC v Ulsan HD",
+      "date": "2025-06-21",
+      "kickoff_local": "18:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 28,
+      "fixture": "CA River Plate v CF Monterrey",
+      "date": "2025-06-21",
+      "kickoff_local": "18:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 29,
+      "fixture": "Juventus FC v Wydad AC",
+      "date": "2025-06-22",
+      "kickoff_local": "12:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 30,
+      "fixture": "Real Madrid C.F. v CF Pachuca",
+      "date": "2025-06-22",
+      "kickoff_local": "15:00",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "match": 31,
+      "fixture": "FC Salzburg v Al Hilal",
+      "date": "2025-06-22",
+      "kickoff_local": "18:00",
+      "venue": "Audi Field"
+    },
+    {
+      "match": 32,
+      "fixture": "Manchester City v Al Ain",
+      "date": "2025-06-22",
+      "kickoff_local": "21:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 33,
+      "fixture": "Seattle Sounders FC v Paris Saint-Germain",
+      "date": "2025-06-23",
+      "kickoff_local": "12:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 34,
+      "fixture": "Atlético de Madrid v Botafogo",
+      "date": "2025-06-23",
+      "kickoff_local": "12:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 35,
+      "fixture": "Inter Miami CF v SE Palmeiras",
+      "date": "2025-06-23",
+      "kickoff_local": "21:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 36,
+      "fixture": "FC Porto v Al Ahly FC",
+      "date": "2025-06-23",
+      "kickoff_local": "21:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 37,
+      "fixture": "Auckland City FC v CA Boca Juniors",
+      "date": "2025-06-24",
+      "kickoff_local": "14:00",
+      "venue": "GEODIS Park"
+    },
+    {
+      "match": 38,
+      "fixture": "SL Benfica v FC Bayern München",
+      "date": "2025-06-24",
+      "kickoff_local": "15:00",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "match": 39,
+      "fixture": "Los Angeles Football Club v CR Flamengo",
+      "date": "2025-06-24",
+      "kickoff_local": "21:00",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "match": 40,
+      "fixture": "Espérance Sportive de Tunisie v Chelsea FC",
+      "date": "2025-06-24",
+      "kickoff_local": "21:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 41,
+      "fixture": "Borussia Dortmund v Ulsan HD",
+      "date": "2025-06-25",
+      "kickoff_local": "15:00",
+      "venue": "TQL Stadium"
+    },
+    {
+      "match": 42,
+      "fixture": "Mamelodi Sundowns FC v Fluminense FC",
+      "date": "2025-06-25",
+      "kickoff_local": "15:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 43,
+      "fixture": "FC Internazionale Milano v CA River Plate",
+      "date": "2025-06-25",
+      "kickoff_local": "18:00",
+      "venue": "Lumen Field"
+    },
+    {
+      "match": 44,
+      "fixture": "Urawa Red Diamonds v CF Monterrey",
+      "date": "2025-06-25",
+      "kickoff_local": "18:00",
+      "venue": "Rose Bowl Stadium"
+    },
+    {
+      "match": 45,
+      "fixture": "Juventus FC v Manchester City",
+      "date": "2025-06-26",
+      "kickoff_local": "15:00",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "match": 46,
+      "fixture": "Wydad AC v Al Ain FC",
+      "date": "2025-06-26",
+      "kickoff_local": "15:00",
+      "venue": "Audi Field"
+    },
+    {
+      "match": 47,
+      "fixture": "Al Hilal v CF Pachuca",
+      "date": "2025-06-26",
+      "kickoff_local": "20:00",
+      "venue": "GEODIS Park"
+    },
+    {
+      "match": 48,
+      "fixture": "FC Salzburg v Real Madrid C.F.",
+      "date": "2025-06-26",
+      "kickoff_local": "21:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 49,
+      "fixture": "SE Palmeiras v Botafogo",
+      "date": "2025-06-28",
+      "kickoff_local": "12:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 50,
+      "fixture": "SL Benfica v Chelsea FC",
+      "date": "2025-06-28",
+      "kickoff_local": "16:00",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "match": 51,
+      "fixture": "Paris Saint-Germain v Inter Miami CF",
+      "date": "2025-06-29",
+      "kickoff_local": "12:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 52,
+      "fixture": "CR Flamengo v FC Bayern München",
+      "date": "2025-06-29",
+      "kickoff_local": "16:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 53,
+      "fixture": "FC Internazionale Milano v Fluminense FC",
+      "date": "2025-06-30",
+      "kickoff_local": "15:00",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "match": 54,
+      "fixture": "Manchester City v Al Hilal",
+      "date": "2025-06-30",
+      "kickoff_local": "21:00",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "match": 55,
+      "fixture": "Real Madrid C.F. v Juventus FC",
+      "date": "2025-07-01",
+      "kickoff_local": "15:00",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "match": 56,
+      "fixture": "Borussia Dortmund v CF Monterrey",
+      "date": "2025-07-01",
+      "kickoff_local": "21:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 57,
+      "fixture": "Fluminense FC v Al Hilal",
+      "date": "2025-07-04",
+      "kickoff_local": "15:00",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "match": 58,
+      "fixture": "SE Palmeiras v Chelsea FC",
+      "date": "2025-07-04",
+      "kickoff_local": "21:00",
+      "venue": "Lincoln Financial Field"
+    },
+    {
+      "match": 59,
+      "fixture": "Paris Saint-Germain v FC Bayern München",
+      "date": "2025-07-05",
+      "kickoff_local": "12:00",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "match": 60,
+      "fixture": "Real Madrid C.F. v Borussia Dortmund",
+      "date": "2025-07-05",
+      "kickoff_local": "16:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 61,
+      "fixture": "Fluminense FC v Chelsea FC | SEMI-FINAL",
+      "date": "2025-07-08",
+      "kickoff_local": "15:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 62,
+      "fixture": "Paris Saint-Germain v Real Madrid C.F. | SEMI-FINAL",
+      "date": "2025-07-09",
+      "kickoff_local": "15:00",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "match": 63,
+      "fixture": "Chelsea FC vs Paris Saint-Germain | FINAL",
+      "date": "2025-07-13",
+      "kickoff_local": "15:00",
+      "venue": "MetLife Stadium"
+    }
+  ]
+}

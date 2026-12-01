@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "[visible feature of B] is a train.",
+    "seconds": 2.3114873999993506,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Rail.",
+    "seconds": 0.9734379999999874,
+    "tokens": 3
+  }
+}

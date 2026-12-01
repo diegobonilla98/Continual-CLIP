@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Fading.",
+    "seconds": 0.5868620000001101,
+    "tokens": 4
+  },
+  "permuted": {
+    "text": "Fading.",
+    "seconds": 0.5561459000000468,
+    "tokens": 4
+  }
+}

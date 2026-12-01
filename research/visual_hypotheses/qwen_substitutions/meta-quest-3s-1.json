@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the purple strap on the left side of the object B with a black strap.",
+    "seconds": 1.8337671999997838,
+    "tokens": 18
+  },
+  "permuted": {
+    "text": "Replace the small buttons on the right side of the device with a larger button.",
+    "seconds": 1.6375484999998662,
+    "tokens": 17
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\ED151.jpg",
+    "sha256": "5818a18eb3502fb1119228c11f7d77da9d714196e8c491b12bb314e59831995e",
+    "author": "ThatNorthLondoner",
+    "captured": "2026-09-07",
+    "unit": "ED151",
+    "model": "BYD BD11",
+    "group": "waltham",
+    "url": "https://commons.wikimedia.org/wiki/File:Arriva_London_ED151_at_Waltham_Forest_Town_Hall.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Arriva_London_ED151_at_Waltham_Forest_Town_Hall.jpg/1280px-Arriva_London_ED151_at_Waltham_Forest_Town_Hall.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\LF26KUB.jpg",
+    "sha256": "ab1cce7e64650765c6b9c148c993f52996450eaf48334ff8c5c78b8a2f4509ff",
+    "author": "JCSigma2000",
+    "captured": "2026-10-22",
+    "unit": "LF26KUB",
+    "model": "BYD BD11",
+    "group": "heathrow",
+    "url": "https://commons.wikimedia.org/wiki/File:LF26KUB%28EBD172%29SL7-BYD-BD11_Heathrow-Eastern-Perimeter-Road.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/LF26KUB%28EBD172%29SL7-BYD-BD11_Heathrow-Eastern-Perimeter-Road.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\LF26GLG.jpg",
+    "sha256": "663899cc55643901403533eb369944da2bf3001bf620e0114fd0448bf8e1a8b3",
+    "author": "Aubrey",
+    "captured": "2026-10-11",
+    "unit": "LF26GLG",
+    "model": "BYD BD11",
+    "group": "oxford",
+    "url": "https://commons.wikimedia.org/wiki/File:Metroline_London_-_BDE3326_-_Route_7.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Metroline_London_-_BDE3326_-_Route_7.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\LB69JPV.jpg",
+    "sha256": "92a17def60677230ed4aa34a30ef65d22d59f67b27a7bc66d9f8e037df186933",
+    "author": "Aubrey",
+    "captured": "2026-10-11",
+    "unit": "LB69JPV",
+    "model": "ADL Enviro400EV",
+    "group": "oxford",
+    "url": "https://commons.wikimedia.org/wiki/File:First_Bus_London_-_BCE47019_-_Route_94.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/First_Bus_London_-_BCE47019_-_Route_94.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\80426.jpg",
+    "sha256": "1fb9f48efb338390d3ac669d26dc110643bdd957fceb7bd8c2ad97e44bc33384",
+    "author": "Arem Seven",
+    "captured": "2026-08-15",
+    "unit": "80426",
+    "model": "ADL Enviro400EV",
+    "group": "woolwich",
+    "url": "https://commons.wikimedia.org/wiki/File:Stagecoach_E400EV_80426_Woolwich.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Stagecoach_E400EV_80426_Woolwich.jpg",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "path": "D:\\hf\\emerging_concepts_bus_reserve\\LJ24ZKX.jpg",
+    "sha256": "33093d7454fdfac733940936fc396d10fb359687abe6cdc8fa9815c4f4de1164",
+    "author": "Aubrey",
+    "captured": "2026-11-02",
+    "unit": "LJ24ZKX",
+    "model": "Volvo BZL",
+    "group": "chiswick",
+    "url": "https://commons.wikimedia.org/wiki/File:Metroline_London_-_VMDE2751_-_Driver_Training.jpg",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Metroline_London_-_VMDE2751_-_Driver_Training.jpg/1280px-Metroline_London_-_VMDE2751_-_Driver_Training.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]

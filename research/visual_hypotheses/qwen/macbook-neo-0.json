@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Keyboard layout\nB1: Touchpad size\nA2: Screen size\nB2: Screen resolution\nA3: Touchpad size\nB3: Touchpad location\nA4: Touchpad shape",
+    "seconds": 6.989467800000057,
+    "new_tokens": 46
+  },
+  "permuted": {
+    "text": "A1: Keyboard layout\nB1: Touchpad location\nA2: Screen size\nB2: Screen color\nA3: Touchpad size\nB3: Touchpad location\nA4: Touchpad shape",
+    "seconds": 3.3727611999993314,
+    "new_tokens": 46
+  },
+  "positive_only": {
+    "text": "- White keyboard\n- Touchpad\n- Touchscreen",
+    "seconds": 1.0076877999999851,
+    "new_tokens": 12
+  }
+}

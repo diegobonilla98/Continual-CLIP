@@ -1,0 +1,127 @@
+{
+  "2025 Formula One calendar": {
+    "source_url": "https://www.formula1.com/en/racing/2025",
+    "events": [
+      {
+        "name": "2025 Australian GP",
+        "start": "2025-03-14",
+        "end": "2025-03-16"
+      },
+      {
+        "name": "2025 Chinese GP",
+        "start": "2025-03-21",
+        "end": "2025-03-23"
+      },
+      {
+        "name": "2025 Japanese GP",
+        "start": "2025-04-04",
+        "end": "2025-04-06"
+      },
+      {
+        "name": "2025 Bahrain GP",
+        "start": "2025-04-11",
+        "end": "2025-04-13"
+      },
+      {
+        "name": "2025 Saudi Arabian GP",
+        "start": "2025-04-18",
+        "end": "2025-04-20"
+      },
+      {
+        "name": "2025 Miami GP",
+        "start": "2025-05-02",
+        "end": "2025-05-04"
+      },
+      {
+        "name": "2025 Emilia-Romagna GP",
+        "start": "2025-05-16",
+        "end": "2025-05-18"
+      },
+      {
+        "name": "2025 Monaco GP",
+        "start": "2025-05-23",
+        "end": "2025-05-25"
+      },
+      {
+        "name": "2025 Spanish GP",
+        "start": "2025-05-30",
+        "end": "2025-06-01"
+      },
+      {
+        "name": "2025 Canadian GP",
+        "start": "2025-06-13",
+        "end": "2025-06-15"
+      },
+      {
+        "name": "2025 Austrian GP",
+        "start": "2025-06-27",
+        "end": "2025-06-29"
+      },
+      {
+        "name": "2025 British GP",
+        "start": "2025-07-04",
+        "end": "2025-07-06"
+      },
+      {
+        "name": "2025 Belgian GP",
+        "start": "2025-07-25",
+        "end": "2025-07-27"
+      },
+      {
+        "name": "2025 Hungarian GP",
+        "start": "2025-08-01",
+        "end": "2025-08-03"
+      },
+      {
+        "name": "2025 Dutch GP",
+        "start": "2025-08-29",
+        "end": "2025-08-31"
+      },
+      {
+        "name": "2025 Italian GP",
+        "start": "2025-09-05",
+        "end": "2025-09-07"
+      },
+      {
+        "name": "2025 Azerbaijan GP",
+        "start": "2025-09-19",
+        "end": "2025-09-21"
+      },
+      {
+        "name": "2025 Singapore GP",
+        "start": "2025-10-03",
+        "end": "2025-10-05"
+      },
+      {
+        "name": "2025 United States GP",
+        "start": "2025-10-17",
+        "end": "2025-10-19"
+      },
+      {
+        "name": "2025 Mexico City GP",
+        "start": "2025-10-24",
+        "end": "2025-10-26"
+      },
+      {
+        "name": "2025 São Paulo GP",
+        "start": "2025-11-07",
+        "end": "2025-11-09"
+      },
+      {
+        "name": "2025 Las Vegas GP",
+        "start": "2025-11-20",
+        "end": "2025-11-22"
+      },
+      {
+        "name": "2025 Qatar GP",
+        "start": "2025-11-28",
+        "end": "2025-11-30"
+      },
+      {
+        "name": "2025 Abu Dhabi GP",
+        "start": "2025-12-05",
+        "end": "2025-12-07"
+      }
+    ]
+  }
+}

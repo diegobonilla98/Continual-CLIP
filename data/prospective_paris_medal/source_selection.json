@@ -1,0 +1,223 @@
+[
+  {
+    "id": "paris-medal-leone",
+    "role": "support",
+    "group": "paris-chateauroux-womens-rifle-20240802",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Chiara_Leone_%288565513%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chiara_Leone_(8565513)_(cropped).jpg",
+    "source_sha256": "1d379b2da08725eeec8f9ea638d1a80d923785fd8e6504e0660fbc79e509ed31",
+    "credit": "U.S. Army USA-MU by Sgt. 1st Class Kulani Lakanaria (cropped)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "capture_evidence": "The U.S. Army caption identifies the women's 50 m rifle three positions champion. The cropped portrait keeps the radiating outer face and dark hexagon.",
+    "captured": "2024-08-02",
+    "pixel_crop": [
+      287,
+      365,
+      774,
+      963
+    ],
+    "physical_instance": "paris-2024-award-chiara-leone-rifle-gold"
+  },
+  {
+    "id": "paris-medal-khyzhniak",
+    "role": "support",
+    "group": "paris-mens-boxing-80kg-final-20240808",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gold_medalist_Oleksandr_Khyzhniak_at_Paris_2024.png/960px-Gold_medalist_Oleksandr_Khyzhniak_at_Paris_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gold_medalist_Oleksandr_Khyzhniak_at_Paris_2024.png",
+    "source_sha256": "9a82b1b117eeb271bf01b232300dc225ab1c055baad0886fbb939bf9d7c20919",
+    "credit": "Міністерство молоді та спорту України (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "capture_evidence": "Official Ukrainian ministry photograph of the 80 kg award, distinct from the ministry's men's parallel-bars ceremony. The crop shows the gold face, ribbon and hands.",
+    "captured": "2024-08-08",
+    "pixel_crop": [
+      259,
+      250,
+      653,
+      627
+    ],
+    "physical_instance": "paris-2024-award-khyzhniak-mens-boxing-80kg-gold"
+  },
+  {
+    "id": "paris-medal-nemour",
+    "role": "support",
+    "group": "paris-kaylia-nemour-20240804",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kaylia_Nemour_Gold_Medalist_Paris_2024.jpg/960px-Kaylia_Nemour_Gold_Medalist_Paris_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kaylia_Nemour_Gold_Medalist_Paris_2024.jpg",
+    "source_sha256": "fbf0e63faac429ecfb7d0bee5a217353fe1d3425011d09f4be03f2f02322ffef",
+    "credit": "Ocoudis (cropped)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "capture_evidence": "Personal photograph of Nemour wearing her uneven-bars medal outside the arena. The crop retains the gold face and the blue ribbon with Paris lettering.",
+    "captured": "2024-08-04",
+    "pixel_crop": [
+      240,
+      512,
+      806,
+      1126
+    ],
+    "physical_instance": "paris-2024-award-nemour-uneven-bars-gold"
+  },
+  {
+    "id": "paris-medal-exhibit",
+    "role": "support",
+    "group": "monnaie-de-paris-medal-exhibit-20240828",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Medailles-olympiques-Paris2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Medailles-olympiques-Paris2024.jpg",
+    "source_sha256": "db6dd3c282261dd61e672e58c5a55d35caeca3f756189b497ec6324163685d6a",
+    "credit": "AlSepPhoenix (cropped)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "capture_evidence": "Official design on display at Monnaie de Paris. Crop the centre gold plaque only. The unit serial and award status are unknown, so retain one exhibit image.",
+    "captured": "2024-08-28",
+    "pixel_crop": [
+      1539,
+      46,
+      3046,
+      2734
+    ]
+  },
+  {
+    "id": "paris-medal-mullojonov",
+    "role": "support",
+    "group": "paris-mens-boxing-92kg-final-20240809",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lazizbek_Mullojonov_at_the_2024_Summer_Olympics_02.jpg/960px-Lazizbek_Mullojonov_at_the_2024_Summer_Olympics_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lazizbek_Mullojonov_at_the_2024_Summer_Olympics_02.jpg",
+    "source_sha256": "8019280c61278fd1b175b1543a4aa36466164003fc9b015000668d8686cac6f5",
+    "credit": "National Olympic Committee of the Republic of Uzbekistan (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "capture_evidence": "National Olympic Committee photo of the 92 kg gold. The fight was on 9 August Paris time and the NOC date is 10 August. Other portrait frames with the same award remain in this group.",
+    "capture_window": {
+      "earliest": "2024-08-09",
+      "latest": "2024-08-10",
+      "earliest_source": "https://commons.wikimedia.org/wiki/Category:Boxing_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s_92_kg",
+      "latest_source": "https://olympic.uz/oz/news/7594"
+    },
+    "pixel_crop": [
+      245,
+      205,
+      600,
+      557
+    ],
+    "physical_instance": "paris-2024-award-mullojonov-mens-boxing-92kg-gold"
+  },
+  {
+    "id": "paris-medal-crovetto",
+    "role": "gallery",
+    "group": "crovetto-acosta-chile-homecoming-20240812",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Recibimiento_Francisca_Crovetto_y_Yasmani_Acosta_%28Gbf0662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recibimiento_Francisca_Crovetto_y_Yasmani_Acosta_(Gbf0662).jpg",
+    "source_sha256": "b71ff9039861d347458cf42e0dd3cb4bab13f7c2ad94d2bb3b154953d2c028de",
+    "credit": "Photograph: Alex Ibañez (cropped)",
+    "license": "CC BY 3.0 cl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/cl/",
+    "capture_evidence": "The Chilean homecoming close-up shows the gold finish, dark inset and textured ribbon. Gallery-only, alongside the silver photograph taken by the same photographer.",
+    "captured": "2024-08-12",
+    "pixel_crop": [
+      87,
+      0,
+      2791,
+      2417
+    ],
+    "physical_instance": "paris-2024-award-crovetto-skeet-gold"
+  },
+  {
+    "id": "paris-medal-zou",
+    "role": "gallery",
+    "group": "paris-mens-gymnastics-parallel-bars-20240805",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Victory_ceremony_of_the_men%27s_parallel_bars_final_at_Paris_2024.png/960px-Victory_ceremony_of_the_men%27s_parallel_bars_final_at_Paris_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Victory_ceremony_of_the_men%27s_parallel_bars_final_at_Paris_2024.png",
+    "source_sha256": "6a6fa44c7a217c2b2540d3704b9635308eeda04edaf7ef7e193d60b86f60c67c",
+    "credit": "Міністерство молоді та спорту України (cropped)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "capture_evidence": "Crop to the centre athlete Zou Jingyuan, the competition's gold medalist, leaving the other medals outside the crop. The gold reverse is held toward the camera. Gold occupies roughly 23 native pixels across, and small relief details are difficult to resolve. The shared publisher with Khyzhniak photographed a different sport and day.",
+    "captured": "2024-08-05",
+    "pixel_crop": [
+      420,
+      166,
+      533,
+      326
+    ],
+    "physical_instance": "paris-2024-award-zou-parallel-bars-gold"
+  },
+  {
+    "id": "paris-medal-acosta",
+    "role": "gallery",
+    "group": "crovetto-acosta-chile-homecoming-20240812",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Recibimiento_Francisca_Crovetto_y_Yasmani_Acosta_%28Gbf0654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Recibimiento_Francisca_Crovetto_y_Yasmani_Acosta_(Gbf0654).jpg",
+    "source_sha256": "8ba2d29f173aeb511884c1509e91f77feea2694405d062b8a270005a91dc3017",
+    "credit": "Photograph: Alex Ibañez (cropped)",
+    "license": "CC BY 3.0 cl",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/cl/",
+    "capture_evidence": "Same homecoming and photographer as the Crovetto gold. Acosta holds his silver medal with its radiating face and dark hexagon. The crop keeps comparable hand, ribbon and medal evidence.",
+    "captured": "2024-08-12",
+    "pixel_crop": [
+      720,
+      200,
+      4080,
+      3240
+    ],
+    "control_id": "paris-2024-olympic-silver-medal",
+    "physical_instance": "paris-2024-award-acosta-greco-130kg-silver"
+  },
+  {
+    "id": "paris-medal-bronze-reverse",
+    "role": "gallery",
+    "group": "paris-medal-gregor-rom-20240803",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bronzemedaille_Olympische_Sommerspiele_2024.jpg/960px-Bronzemedaille_Olympische_Sommerspiele_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bronzemedaille_Olympische_Sommerspiele_2024.jpg",
+    "source_sha256": "a2146b0e5b6daeb9a6c7c153c75567406c5435d908662a76a2301c61a5e58c52",
+    "credit": "Gregor Rom",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "capture_evidence": "A separate close photograph of the bronze reverse. It shares the reverse artwork and Paris Olympic ribbon with the gold edition.",
+    "captured": "2024-08-03",
+    "control_id": "paris-2024-olympic-bronze-medal"
+  },
+  {
+    "id": "paris-medal-apithy",
+    "role": "gallery",
+    "group": "paris-bolade-apithy-20240804",
+    "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bolad%C3%A9_Apithy_with_his_olympic_bronze_medal_2024.jpg/960px-Bolad%C3%A9_Apithy_with_his_olympic_bronze_medal_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bolad%C3%A9_Apithy_with_his_olympic_bronze_medal_2024.jpg",
+    "source_sha256": "bbe522962cecadf1bccd9fd9228f57e14953dc3faeca2986ef1c331952f8a1fa",
+    "credit": "Thibault Taillandier (cropped)",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "capture_evidence": "Independent portrait with a bronze medal, shared hexagon pattern and blue Olympic ribbon.",
+    "captured": "2024-08-04",
+    "pixel_crop": [
+      230,
+      397,
+      797,
+      998
+    ],
+    "control_id": "paris-2024-olympic-bronze-medal",
+    "physical_instance": "paris-2024-award-apithy-mens-team-sabre-bronze"
+  },
+  {
+    "id": "paris-medal-loung",
+    "role": "gallery",
+    "group": "paris-paralympic-boccia-bc1-20240902",
+    "media_url": "https://live.staticflickr.com/65535/53966594375_fa510ba489_b.jpg",
+    "source_url": "https://www.flickr.com/photos/airlines470/53966594375/",
+    "source_sha256": "e908ec4fc6539409a9c11654bf8d12801543dd6c4aa30e26a173cbf63ff57e90",
+    "credit": "Eric Salard (cropped)",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "capture_evidence": "The Boccia Paralympic gold has the matching gold rays and hexagonal face and a red ribbon. Cropping retains the red ribbon and medal.",
+    "captured": "2024-09-02",
+    "pixel_crop": [
+      305,
+      317,
+      507,
+      635
+    ],
+    "control_id": "paris-2024-paralympic-gold-medal",
+    "physical_instance": "paris-2024-award-loung-boccia-bc1-gold"
+  }
+]

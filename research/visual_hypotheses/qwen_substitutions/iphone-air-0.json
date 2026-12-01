@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the camera lens with a circular camera lens.",
+    "seconds": 1.1369469000001118,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace the black color of object B with white.",
+    "seconds": 1.1298997999992935,
+    "tokens": 11
+  }
+}

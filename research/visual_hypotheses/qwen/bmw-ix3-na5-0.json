@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Different grille design\nA2: Different rear end design\nA3: Different side profile design\nB1: Different front end design\nB2: Different rear end design\nB3: Different side profile design\nB4: Different grille design",
+    "seconds": 4.372370300000512,
+    "new_tokens": 54
+  },
+  "permuted": {
+    "text": "A1: Different front grille design\nA2: Different rear taillight shape\nA3: Different side mirror design\nB1: Different front bumper design\nB2: Different rear bumper design\nB3: Different rear diffuser design\nB4: Different rear wheel design",
+    "seconds": 4.31051269999989,
+    "new_tokens": 59
+  },
+  "positive_only": {
+    "text": "- A1: Blue car with black rims\n- A3: Black car with black roof\n- A4: Silver car with black rims",
+    "seconds": 1.707290500000454,
+    "new_tokens": 30
+  }
+}

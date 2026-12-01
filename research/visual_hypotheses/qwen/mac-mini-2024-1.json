@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: The top view shows a slightly different angle or perspective.\nA2: The side view reveals a subtle difference in the way the device is positioned on the table.\nA3: The bottom view shows a different angle or perspective on the device's base.\nA4: The bottom view shows a different angle or perspective on the device's power cord.\nB1: The top view shows a different angle or perspective.\nB2: The side view shows a different angle or",
+    "seconds": 7.271336800000427,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A square device with a black Apple logo centered on its face.\nB: A square device with a silver Apple logo centered on its face.\nA: A square device with a black Apple logo centered on its face.\nB: A square device with a silver Apple logo centered on its face.\nA: A square device with a black Apple logo centered on its face.\nB: A square device with a silver Apple logo centered on its face.",
+    "seconds": 5.000388500000554,
+    "new_tokens": 91
+  },
+  "positive_only": {
+    "text": "Square, rectangular, rounded corners",
+    "seconds": 0.5278836000006777,
+    "new_tokens": 7
+  }
+}

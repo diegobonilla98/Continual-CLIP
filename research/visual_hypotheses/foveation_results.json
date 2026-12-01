@@ -1,0 +1,44 @@
+{
+  "source": "a47e8c9ae5062e914a910a3b8017202ed69271231651d45e71a5296e58402478",
+  "source_manifest": "43614cd3eef8928158b81439154a3b0714cb805e79d69522870a5066a6ba9ef2",
+  "pair": [
+    "a small separate square physical push button inset into the plastic",
+    "a continuous smooth plastic panel with no separate push button"
+  ],
+  "public_scope": "manually localized cue, one occlusion quartet, two known target and two sibling crops",
+  "models": {
+    "qwen": {
+      "retail_local": 0.8357090353965759,
+      "logo_local": 0.17482885718345642,
+      "retail_local_cue": 0.26989680528640747,
+      "retail_local_logo": 0.8357090353965759,
+      "retail_local_sham": 0.7537007629871368,
+      "kyu_manual_zoom": 0.811890721321106,
+      "retail_front_manual_zoom": 0.8764073550701141,
+      "evan_front_manual_zoom": -0.10311242938041687,
+      "taurus_manual_zoom": -0.19998160004615784
+    },
+    "clip": {
+      "retail_local": -0.003816320328041911,
+      "logo_local": 0.016194187104701996,
+      "retail_local_cue": -0.0070430077612400055,
+      "retail_local_logo": -0.003816320328041911,
+      "retail_local_sham": -0.008632490411400795,
+      "kyu_manual_zoom": 0.020893527194857597,
+      "retail_front_manual_zoom": 0.006935406941920519,
+      "evan_front_manual_zoom": -0.03004814311861992,
+      "taurus_manual_zoom": -0.008607672527432442
+    },
+    "siglip": {
+      "retail_local": 0.007066980469971895,
+      "logo_local": -0.004762506578117609,
+      "retail_local_cue": -0.006236693821847439,
+      "retail_local_logo": 0.007066980469971895,
+      "retail_local_sham": 0.007887646555900574,
+      "kyu_manual_zoom": 0.011989733204245567,
+      "retail_front_manual_zoom": -0.010095730423927307,
+      "evan_front_manual_zoom": -0.04533383250236511,
+      "taurus_manual_zoom": -0.019160937517881393
+    }
+  }
+}

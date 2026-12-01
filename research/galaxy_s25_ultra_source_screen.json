@@ -1,0 +1,71 @@
+{
+  "identity": "Samsung Galaxy S25 Ultra",
+  "official_public_boundary": "2025-01-22",
+  "prior_exposure": {
+    "period": "November 2024",
+    "scope": "Reported prototype and dummy sightings after the 2023 checkpoint boundary. Their production status is unconfirmed.",
+    "source_url": "https://www.androidauthority.com/samsung-galaxy-s25-ultra-hands-on-video-leak-3503038/"
+  },
+  "excluded": [
+    {
+      "source": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86.jpg",
+        "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86.jpg/960px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86.jpg",
+        "sha256": "05b3bad5c6e53dd5c135b6b0283d31f53fe4ee3559ba11d65a7b7cbcda677ace",
+        "title": "File:第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了.jpg",
+        "date": "2025-01-22",
+        "artist": "可恩Ke En"
+      },
+      "reason": "The comparison cover carries an AI-generated content watermark. Exclude from natural-photograph evaluation."
+    },
+    {
+      "source": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%A5%E4%BA%86%EF%BC%81%E7%AC%AC%E4%B8%80%E6%89%8B%E6%8B%BF%E5%88%B0Samsung_S26%E5%85%A8%E7%B3%BB%E5%88%97%EF%BC%81%E8%BF%995%E4%BB%B6%E4%BA%8B%E4%B8%80%E5%AE%9A%E8%A6%81%E7%9F%A5%E9%81%93%EF%BC%9A%E6%9C%80%E8%96%84Ultra%EF%BC%8C60W%E5%BF%AB%E5%85%85%E3%80%81%E6%8E%B0%E6%8E%B0titanium%EF%BC%81_%2820260225%29-00.06.37.198.png",
+        "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%E6%9D%A5%E4%BA%86%EF%BC%81%E7%AC%AC%E4%B8%80%E6%89%8B%E6%8B%BF%E5%88%B0Samsung_S26%E5%85%A8%E7%B3%BB%E5%88%97%EF%BC%81%E8%BF%995%E4%BB%B6%E4%BA%8B%E4%B8%80%E5%AE%9A%E8%A6%81%E7%9F%A5%E9%81%93%EF%BC%9A%E6%9C%80%E8%96%84Ultra%EF%BC%8C60W%E5%BF%AB%E5%85%85%E3%80%81%E6%8E%B0%E6%8E%B0titanium%EF%BC%81_%2820260225%29-00.06.37.198.png/960px-%E6%9D%A5%E4%BA%86%EF%BC%81%E7%AC%AC%E4%B8%80%E6%89%8B%E6%8B%BF%E5%88%B0Samsung_S26%E5%85%A8%E7%B3%BB%E5%88%97%EF%BC%81%E8%BF%995%E4%BB%B6%E4%BA%8B%E4%B8%80%E5%AE%9A%E8%A6%81%E7%9F%A5%E9%81%93%EF%BC%9A%E6%9C%80%E8%96%84Ultra%EF%BC%8C60W%E5%BF%AB%E5%85%85%E3%80%81%E6%8E%B0%E6%8E%B0titanium%EF%BC%81_%2820260225%29-00.06.37.198.png",
+        "sha256": "bb28f8cec82797dc78dc90e0c855e85cfdd14ce6d5b7280986ec7b11309e792b",
+        "title": "File:来了！第一手拿到Samsung S26全系列！这5件事一定要知道：最薄Ultra，60W快充、掰掰titanium！ (20260225)-00.06.37.198.png",
+        "date": "Published on 25 February 2025",
+        "artist": "可恩Ke En"
+      },
+      "earlier_capture": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.01.21.000.png",
+        "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.01.21.000.png/960px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.01.21.000.png",
+        "sha256": "e043554f9c0c0ebb689858d740a85b41ec859a6647355de4ba503f1006f0bf28",
+        "title": "File:第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了？ (2160p 50fps VP9-96kbit AAC)-00.01.21.000.png",
+        "date": "2025-01-22",
+        "artist": "可恩Ke En"
+      },
+      "reason": "The Galaxy S26 review frame shows the same S24 and S25 Ultra camera comparison as the earlier S25 review. The crop and caption differ, so the two publisher digests are different.",
+      "registration": {
+        "opencv_version": "4.9.0",
+        "input": "Grayscale conversions of the pinned 960-pixel-wide source files",
+        "feature_method": "SIFT",
+        "maximum_features": 1200,
+        "nearest_neighbor_ratio": 0.75,
+        "accepted_feature_matches": 52,
+        "transform": "RANSAC partial affine fit",
+        "maximum_reprojection_pixels": 3,
+        "inliers": 17,
+        "earlier_to_later": [
+          [
+            0.8240132848413201,
+            -0.023140216382790704,
+            86.60612449647648
+          ],
+          [
+            0.023140216382790704,
+            0.8240132848413201,
+            -22.89231258517263
+          ]
+        ],
+        "comparison_region_xyxy": [
+          305,
+          94,
+          743,
+          352
+        ],
+        "aligned_luminance_pearson": 0.9199618902904126
+      }
+    }
+  ]
+}

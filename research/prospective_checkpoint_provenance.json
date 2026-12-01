@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "verification_date": "2026-11-30",
+  "models": {
+    "openai/clip-vit-base-patch32": {
+      "pinned_weights_revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+      "pinned_weights_sha256": "99d28a652e6ec46629ab7047a0ac82c69b1fe11e0ce672c43af65d3a9a3fc05d",
+      "earlier_release_date": "2021-05-26",
+      "earlier_release_revision": "1b010d83b87bc6de9a7042033411c1498c84ddac",
+      "earlier_release_file": "pytorch_model.bin",
+      "earlier_release_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "release_evidence": "https://huggingface.co/openai/clip-vit-base-patch32/commit/1b010d83b87bc6de9a7042033411c1498c84ddac",
+      "comparison": "exact_state_dict_tensor_values_names_shapes_and_dtypes",
+      "tensor_count": 400
+    },
+    "google/siglip-base-patch16-224": {
+      "pinned_weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+      "pinned_weights_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+      "earlier_release_date": "2023-12-19",
+      "earlier_release_revision": "5b1f0cc959a26b8e3bc3e6967d547827c05e5026",
+      "earlier_release_file": "model.safetensors",
+      "earlier_release_sha256": "2c63cb7d1f2e95ba501893cbb8faeb4ea9a3af295498d35097126228659c2af8",
+      "release_evidence": "https://huggingface.co/google/siglip-base-patch16-224/commit/5b1f0cc959a26b8e3bc3e6967d547827c05e5026",
+      "comparison": "same_git_lfs_sha256_as_earlier_release"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A sleek, modern design with a low profile and aerodynamic lines.\nB: A more traditional, boxy design with a higher profile and less aerodynamic lines.\nA: A large, angular rear end with sharp lines and a prominent taillight.\nB: A more rounded, smooth rear end with a less pronounced taillight.\nA: A large, prominent front grille with a sleek, aerodynamic design.\nB: A smaller, more rectangular front grille with",
+    "seconds": 7.583326999999372,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A rectangular, elongated shape with a sloping roofline and a long, narrow body.\nB: A more angular, boxy shape with a sharp, angular roofline and a shorter, more compact body.\nA: A curved, rounded shape with a smooth, flowing body.\nB: A more angular, sharp-edged shape with a more pronounced, angular body.\nA: A curved, rounded shape with a smooth, flowing body.\nB: A more angular",
+    "seconds": 5.514099500000157,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "- Rearview mirror\n- Side mirrors\n- Door handles",
+    "seconds": 0.8170857999994041,
+    "new_tokens": 13
+  }
+}

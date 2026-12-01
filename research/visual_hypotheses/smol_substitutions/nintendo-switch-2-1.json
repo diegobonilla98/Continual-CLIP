@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "[visible feature of B] is [visible feature of A].",
+    "seconds": 1.444774800000232,
+    "tokens": 14
+  },
+  "permuted": {
+    "text": "[visible feature of B] is [visible feature of A].",
+    "seconds": 1.5431914999999208,
+    "tokens": 14
+  }
+}

@@ -1,0 +1,13 @@
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.9.0
+huggingface-hub==1.31.0
+tokenizers==0.22.2
+numpy==1.26.4
+Pillow==11.3.0
+streamlit==1.49.1
+safetensors>=0.4.3
+scikit-learn==1.7.2
+threadpoolctl==3.5.0
+requests==2.32.3
+psutil>=5.9

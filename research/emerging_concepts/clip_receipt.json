@@ -1,0 +1,22 @@
+{
+  "features": "f0fde681d773f4f72b7ab96284c65f871f8fdb021be196c92f1e17b26cb83955",
+  "manifest": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "encoder": {
+    "model": "openai/clip-vit-base-patch32",
+    "weights_revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+    "processor_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "dimension": 512,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "batch_total_seconds_including_io": 22.26868430000013,
+  "boards": 1296,
+  "source": "b0b48a248b22b0550adf708b84d39f59bf6fd5ef442fca548c2897640e5cd106",
+  "vocabulary": "592e6b7b23f5a63eabb65c36efdb8b722db09f18b12e25aa9f876bdc6f236bec",
+  "protocol": "f1a184c98ac2f1c40dfc0f174437bc5bff2aab28012371c5881f0fda16f6b3b6"
+}

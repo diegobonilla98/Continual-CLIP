@@ -1,0 +1,19 @@
+{
+  "balanced_gallery_boards": 1024,
+  "unique_board_sources": 1536,
+  "unique_natural_sources": [
+    1252,
+    1279
+  ],
+  "cross_experiment_exact_source_overlap": 0,
+  "all_16_oracle_rules_identifiable_per_teaching_set": true,
+  "result_sha256": {
+    "results.json": "033e76dd66b7f14da7f52db01078d54e09bb341e67d2b333e8204d3fadd6cb09",
+    "natural_results.json": "e26d5ab73f182fa5c67c4d3d6a7382d81558cd46c1183c572135afa37693de0c",
+    "assignment_results.json": "b0fd83cad20c1394df848ff98f0627e41fc102008c85fd4db9a052beef94f614",
+    "specificity_results.json": "48f21f334ab3fea3d072b77819295b6007c32b94f42c3212fec98108c0be0e43",
+    "encoder_control_results.json": "b42d786850aefe5a5fb27c1ce451508b2e58e5058a4f0222bb8f4ada1edb9d2d",
+    "pooled_diagnostic_results.json": "179a7ec28fb86eb29d26b65d6ccac9d5f4f149b5902aa671b3461a84c137c7de",
+    "teaching_results.json": "b3a6fd985804121792cf738cbd338d2836e2b619967d79dc196e684c53486c02"
+  }
+}

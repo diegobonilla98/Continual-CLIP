@@ -1,0 +1,341 @@
+{
+  "manifest": "da86b05ca829d415b35c977f81cce6ae167bd466f39f58e94649dddc9252cb85",
+  "source": "ff498d18412ea8d8aae8c259f6ae37fc382253ce19af6c22027aebb028cac807",
+  "status": "follow-up with fixed total label budget and a shared test set for each paired fold",
+  "models": {
+    "clip": {
+      "primary": {
+        "four_one_mean": {
+          "estimate": {
+            "point": 0.4991190501469176,
+            "ci": [
+              0.4411463632279677,
+              0.5530287316975523
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.23894469575822716,
+            "ci": [
+              -0.34429659630191445,
+              -0.10011608680630861
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "four_one_conjunction": {
+          "estimate": {
+            "point": 0.5171400891152617,
+            "ci": [
+              0.47551538162305185,
+              0.5586085642143096
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.22092365678988296,
+            "ci": [
+              -0.32376570752366907,
+              -0.08235850358083509
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_mean": {
+          "estimate": {
+            "point": 0.536102924919374,
+            "ci": [
+              0.4825204190240676,
+              0.5851803771071504
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.20196082098577076,
+            "ci": [
+              -0.3045469860051561,
+              -0.06347316996363549
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_conjunction": {
+          "estimate": {
+            "point": 0.5453105338812945,
+            "ci": [
+              0.49768026180595765,
+              0.5969182394986216
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.19275321202385023,
+            "ci": [
+              -0.29479030429336817,
+              -0.04919116009570201
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "centroid5": {
+          "estimate": {
+            "point": 0.7380637459051447,
+            "ci": [
+              0.6229166703283165,
+              0.8110907516002019
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "four_one_signed": {
+          "estimate": {
+            "point": 0.5963607984385365,
+            "ci": [
+              0.5487296818198506,
+              0.6355203800960187
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.14170294746660814,
+            "ci": [
+              -0.20607299837134724,
+              -0.04803115112263723
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_signed": {
+          "estimate": {
+            "point": 0.6041763689045146,
+            "ci": [
+              0.5321330039123043,
+              0.6606404660247722
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.13388737700062997,
+            "ci": [
+              -0.20405997974827197,
+              -0.0533261139619519
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        }
+      },
+      "paired_three_two_minus_four_one": [
+        0.028170444766032768,
+        0.004478605501888259,
+        0.06114038708945525
+      ],
+      "fold_counts": {
+        "bmw-ix3-na5": 240,
+        "mercedes-cla-c174": 240,
+        "suzuki-e-vitara": 400,
+        "nissan-leaf-ze2": 240,
+        "nintendo-switch-2": 240,
+        "xiaomi-yu7": 600,
+        "zeekr-7x": 600,
+        "leapmotor-b10": 600,
+        "hyundai-inster": 0,
+        "mac-mini-2024": 840,
+        "byd-bd11": 800,
+        "kia-ev2": 400,
+        "unitree-g1": 240,
+        "meta-quest-3s": 400,
+        "adidas-trionda": 400,
+        "paris-2024-olympic-gold-medal": 240,
+        "paris-2024-paralympic-gold-medal": 360,
+        "artemis-ii-crew-mission-emblem": 120,
+        "nintendo-joy-con-2": 240,
+        "raspberry-pi-pico-2": 120,
+        "china-railway-cr400af-s": 0,
+        "iphone-air": 0,
+        "samsung-galaxy-s25-ultra": 240,
+        "milano-cortina-2026-olympic-torch": 0,
+        "dji-avata-2": 120
+      }
+    },
+    "siglip": {
+      "primary": {
+        "four_one_mean": {
+          "estimate": {
+            "point": 0.6113965760570693,
+            "ci": [
+              0.5350959466444147,
+              0.6795886434023266
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.16280473536402776,
+            "ci": [
+              -0.2775300367335393,
+              -0.04106373658850064
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "four_one_conjunction": {
+          "estimate": {
+            "point": 0.636719074310877,
+            "ci": [
+              0.5795702486912246,
+              0.6870940561402049
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.13748223711021992,
+            "ci": [
+              -0.2363899850583832,
+              -0.027853656697170763
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_mean": {
+          "estimate": {
+            "point": 0.6172945351580486,
+            "ci": [
+              0.5447445318630613,
+              0.6816211462587154
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.15690677626304841,
+            "ci": [
+              -0.277120101733632,
+              -0.026641252203008454
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_conjunction": {
+          "estimate": {
+            "point": 0.6031097278631913,
+            "ci": [
+              0.5501151094170924,
+              0.6471146759661823
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.1710915835579056,
+            "ci": [
+              -0.27744594738872497,
+              -0.06178900480605143
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "centroid5": {
+          "estimate": {
+            "point": 0.774201311421097,
+            "ci": [
+              0.6880076747835865,
+              0.8407418441611623
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "four_one_signed": {
+          "estimate": {
+            "point": 0.6963974557875551,
+            "ci": [
+              0.6381965538954163,
+              0.7523306881817801
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.07780385563354193,
+            "ci": [
+              -0.1865933759030687,
+              0.059212442126873883
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        },
+        "three_two_signed": {
+          "estimate": {
+            "point": 0.6993451767011023,
+            "ci": [
+              0.6299618534770687,
+              0.7540260496542035
+            ],
+            "identities": 21,
+            "blocks": 12
+          },
+          "centroid5": {
+            "point": -0.0748561347199946,
+            "ci": [
+              -0.18736232790720214,
+              0.04917166400893391
+            ],
+            "identities": 21,
+            "blocks": 12
+          }
+        }
+      },
+      "paired_three_two_minus_four_one": [
+        -0.03360934644768567,
+        -0.07972260160899254,
+        -0.000653809317547995
+      ],
+      "fold_counts": {
+        "bmw-ix3-na5": 240,
+        "mercedes-cla-c174": 240,
+        "suzuki-e-vitara": 400,
+        "nissan-leaf-ze2": 240,
+        "nintendo-switch-2": 240,
+        "xiaomi-yu7": 600,
+        "zeekr-7x": 600,
+        "leapmotor-b10": 600,
+        "hyundai-inster": 0,
+        "mac-mini-2024": 840,
+        "byd-bd11": 800,
+        "kia-ev2": 400,
+        "unitree-g1": 240,
+        "meta-quest-3s": 400,
+        "adidas-trionda": 400,
+        "paris-2024-olympic-gold-medal": 240,
+        "paris-2024-paralympic-gold-medal": 360,
+        "artemis-ii-crew-mission-emblem": 120,
+        "nintendo-joy-con-2": 240,
+        "raspberry-pi-pico-2": 120,
+        "china-railway-cr400af-s": 0,
+        "iphone-air": 0,
+        "samsung-galaxy-s25-ultra": 240,
+        "milano-cortina-2026-olympic-torch": 0,
+        "dji-avata-2": 120
+      }
+    }
+  }
+}

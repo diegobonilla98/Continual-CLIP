@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, black, metallic object with a sleek, aerodynamic design.\nB: A rectangular, black, metallic object with a more angular, boxy design.\nA: A circular, black, metallic object with a sleek, aerodynamic design.\nB: A circular, black, metallic object with a more angular, boxy design.\nA: A curved, black, metallic object with a sleek, aerodynamic design.\nB: A curved, black, metallic object",
+    "seconds": 7.350643500000842,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A 1 | B 3\nA 2 | B 4\nA 3 | B 1",
+    "seconds": 1.2580685000002632,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "- Black wheels\n- Black roof rack\n- Black grille",
+    "seconds": 0.8326280000001134,
+    "new_tokens": 13
+  }
+}

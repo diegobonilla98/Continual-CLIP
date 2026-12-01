@@ -1,0 +1,5 @@
+# Fresh capture reserve for the BYD BD11
+
+The method and scores for the original cohort were already inspected. Freeze this new set of dated photographs before inference. The test focuses on the same model with new physical vehicles, operators and capture groups. Group the Oxford Street BYD and Oxford Circus Enviro400EV candid photographs by common photographer and outing on 11 October 2026. Preserve remaining physical units separately. These single-organizer source judgments support vehicle identity, with scene, route and livery available as incidental clues.
+
+Use the original five target supports and original documented siblings for every enrollment configuration and keep all reserve images strictly at test. Report four targets plus one rival and three targets plus two rivals, including plain five positive views, same-budget contrast, full description and type name. Evaluate full photos and literal crops of the main vehicle, retaining operator and route markings. Compare scores on the same-outing pair and macro-average all three-by-three pairs. This is a new image test of one concept chosen for source availability, with no inference interval across concepts.

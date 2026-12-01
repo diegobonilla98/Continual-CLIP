@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: The ball has a more complex pattern of colors and designs.\nA2: The ball has a more modern and sleek design.\nA3: The ball has a more detailed and textured surface.\nA4: The ball has a more prominent and prominent logo.",
+    "seconds": 5.081682800000635,
+    "new_tokens": 55
+  },
+  "permuted": {
+    "text": "A1: The ball has a more complex pattern of colors and designs.\nA2: The ball has a more modern and sleek design.\nA3: The ball has a more detailed and textured surface.\nA4: The ball has a more prominent and prominent logo.",
+    "seconds": 4.290659799999958,
+    "new_tokens": 55
+  },
+  "positive_only": {
+    "text": "Round, multicolored, white base",
+    "seconds": 0.8093099999996411,
+    "new_tokens": 9
+  }
+}

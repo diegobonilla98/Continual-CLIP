@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Different color | A2: Different shape | A3: Different size | A4: Different angle",
+    "seconds": 1.9372423000004346,
+    "new_tokens": 24
+  },
+  "permuted": {
+    "text": "A1: Different color | A2: Different shape | A3: Different size | A4: Different angle",
+    "seconds": 2.07786010000018,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "- White car with black roof\n- Black car with gray roof\n- Blue car with white roof",
+    "seconds": 1.7944759000001795,
+    "new_tokens": 21
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the screen of B with the screen of A.",
+    "seconds": 1.2064651999999114,
+    "tokens": 12
+  },
+  "permuted": {
+    "text": "Replace the screen of B with the screen of A.",
+    "seconds": 1.324232399999346,
+    "tokens": 12
+  }
+}

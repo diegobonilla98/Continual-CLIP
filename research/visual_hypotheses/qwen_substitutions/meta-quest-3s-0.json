@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the small circular buttons on the right side of the object B with the small circular buttons on the left side of the object A.",
+    "seconds": 2.5640699999994467,
+    "tokens": 28
+  },
+  "permuted": {
+    "text": "Replace the black sensor on top of object B with a white sensor.",
+    "seconds": 1.5303383000000395,
+    "tokens": 15
+  }
+}

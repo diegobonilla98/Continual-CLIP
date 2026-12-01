@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [headlights] with [headlights].",
+    "seconds": 1.288767299999563,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace the roof tent with a hard-top roof.",
+    "seconds": 1.2105154999999286,
+    "tokens": 11
+  }
+}

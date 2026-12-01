@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the black square on the right side of the dock with a white square.",
+    "seconds": 1.753600799999731,
+    "tokens": 17
+  },
+  "permuted": {
+    "text": "Replace the USB-C port on the right side of object B with a Thunderbolt 3 port.",
+    "seconds": 2.1315881000000445,
+    "tokens": 21
+  }
+}

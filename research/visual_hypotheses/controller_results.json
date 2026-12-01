@@ -1,0 +1,854 @@
+{
+  "manifest": "43614cd3eef8928158b81439154a3b0714cb805e79d69522870a5066a6ba9ef2",
+  "method": "1097ba49ed980cbc6d23f232c03f1f9b37bed6b81bce12f6f304d4d770a3f67b",
+  "oracle_visual": {
+    "front": {
+      "retail_front": 0.011885210871696472,
+      "leo": 0.14828836917877197,
+      "evan_front": -0.03037121891975403,
+      "taurus": -0.09672752022743225,
+      "retail_rear": 0.03285817801952362,
+      "cue": -0.056620240211486816,
+      "logo": -0.09206351637840271,
+      "sham": -0.07720433175563812
+    },
+    "rear": {
+      "retail_front": 0.6547310650348663,
+      "leo": 0.6153745651245117,
+      "evan_front": 0.6424383521080017,
+      "taurus": 0.5247718840837479,
+      "retail_rear": 0.8579980134963989,
+      "cue": 0.641213983297348,
+      "logo": 0.616195946931839,
+      "sham": 0.5943260490894318
+    }
+  },
+  "generated": {
+    "qwen": {
+      "taught": [],
+      "permuted": [
+        [
+          "Circular button layout",
+          "Square button layout"
+        ]
+      ],
+      "substitute": [
+        [
+          "the circular button on the left side",
+          "the circular button on the right side"
+        ]
+      ],
+      "permuted_substitute": [
+        [
+          "the circular button on the top right",
+          "the circular button on the top left"
+        ]
+      ]
+    },
+    "smol": {
+      "taught": [],
+      "permuted": [],
+      "substitute": [],
+      "permuted_substitute": []
+    }
+  },
+  "models": {
+    "clip": {
+      "full": {
+        "centroid3": {
+          "front_pair_accuracy": 0.25,
+          "image_scores": {
+            "retail_front": 0.9142880439758301,
+            "leo": 0.8515279293060303,
+            "evan_front": 0.9249431490898132,
+            "taurus": 0.8827817440032959,
+            "retail_rear": 0.8407233953475952
+          }
+        },
+        "signed_visual": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.1211778074502945,
+            "leo": 0.2597302198410034,
+            "evan_front": 0.09171479940414429,
+            "taurus": 0.10715247690677643,
+            "retail_rear": 0.09380991011857986
+          }
+        },
+        "text_0": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.35136497020721436,
+            "leo": 0.3026893138885498,
+            "evan_front": 0.3526851236820221,
+            "taurus": 0.30034881830215454,
+            "retail_rear": 0.3221626877784729
+          }
+        },
+        "text_1": {
+          "front_pair_accuracy": 0.0,
+          "image_scores": {
+            "retail_front": 0.3270242512226105,
+            "leo": 0.2858767509460449,
+            "evan_front": 0.3340354561805725,
+            "taurus": 0.3523239195346832,
+            "retail_rear": 0.2836603820323944
+          }
+        },
+        "front": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": -0.003391740145161748,
+            "leo": -0.005801144056022167,
+            "evan_front": -0.009578539058566093,
+            "taurus": -0.008451104164123535,
+            "retail_rear": -0.0099556939676404
+          }
+        },
+        "rear": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0001646154560148716,
+            "leo": -0.0046050576493144035,
+            "evan_front": -0.0012202473590150476,
+            "taurus": -0.003857871750369668,
+            "retail_rear": 0.00023747002705931664
+          }
+        },
+        "qwen_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "qwen_permuted": {
+          "front_pair_accuracy": 0.0,
+          "image_scores": {
+            "retail_front": -0.018310775980353355,
+            "leo": -0.021401504054665565,
+            "evan_front": -0.00968196801841259,
+            "taurus": -0.0054964167065918446,
+            "retail_rear": -0.015227099880576134
+          }
+        },
+        "qwen_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0019088611006736755,
+            "leo": -0.002973075956106186,
+            "evan_front": 0.0016658557578921318,
+            "taurus": -0.0015951773384585977,
+            "retail_rear": 0.001617234549485147
+          }
+        },
+        "qwen_permuted_substitute": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": -0.001124142319895327,
+            "leo": 0.0008245717617683113,
+            "evan_front": -0.00048271933337673545,
+            "taurus": -0.004198293201625347,
+            "retail_rear": 0.0014019554946571589
+          }
+        },
+        "smol_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_permuted": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_permuted_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        }
+      },
+      "object": {
+        "centroid3": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.9061216115951538,
+            "leo": 0.8977808952331543,
+            "evan_front": 0.9408954381942749,
+            "taurus": 0.8886258602142334,
+            "retail_rear": 0.8619028329849243,
+            "cue": 0.9068610668182373,
+            "logo": 0.9157476425170898,
+            "sham": 0.9145984649658203
+          },
+          "mask_deltas": [
+            0.0007394552230834961,
+            0.009626030921936035,
+            0.008476853370666504
+          ]
+        },
+        "signed_visual": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": -0.00986139103770256,
+            "leo": 0.16369496285915375,
+            "evan_front": 0.1530628651380539,
+            "taurus": 0.12348881363868713,
+            "retail_rear": 0.028298385441303253,
+            "cue": -0.008261214941740036,
+            "logo": -0.016357827931642532,
+            "sham": 0.024057183414697647
+          },
+          "mask_deltas": [
+            0.0016001760959625244,
+            -0.006496436893939972,
+            0.03391857445240021
+          ]
+        },
+        "text_0": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.3446013927459717,
+            "leo": 0.3342162072658539,
+            "evan_front": 0.33098316192626953,
+            "taurus": 0.2980495095252991,
+            "retail_rear": 0.328176885843277,
+            "cue": 0.34523916244506836,
+            "logo": 0.3403894603252411,
+            "sham": 0.3414696753025055
+          },
+          "mask_deltas": [
+            0.0006377696990966797,
+            -0.004211932420730591,
+            -0.0031317174434661865
+          ]
+        },
+        "text_1": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.35020965337753296,
+            "leo": 0.32436391711235046,
+            "evan_front": 0.33901166915893555,
+            "taurus": 0.3416086435317993,
+            "retail_rear": 0.2978951334953308,
+            "cue": 0.34862956404685974,
+            "logo": 0.3435424864292145,
+            "sham": 0.34769272804260254
+          },
+          "mask_deltas": [
+            -0.0015800893306732178,
+            -0.0066671669483184814,
+            -0.00251692533493042
+          ]
+        },
+        "front": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": -0.00014691962860524654,
+            "leo": -0.0026635797694325447,
+            "evan_front": -0.004586942959576845,
+            "taurus": -0.007298788987100124,
+            "retail_rear": -0.00524970144033432,
+            "cue": -1.0660383850336075e-05,
+            "logo": -0.0024972776882350445,
+            "sham": -0.002763711614534259
+          },
+          "mask_deltas": [
+            0.00013625924475491047,
+            -0.002350358059629798,
+            -0.0026167919859290123
+          ]
+        },
+        "rear": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.00860222801566124,
+            "leo": -0.004977971315383911,
+            "evan_front": -0.002294458681717515,
+            "taurus": -0.0032375033479183912,
+            "retail_rear": 0.0070745330303907394,
+            "cue": 0.008648259565234184,
+            "logo": 0.005406615789979696,
+            "sham": 0.00732483621686697
+          },
+          "mask_deltas": [
+            4.603154957294464e-05,
+            -0.0031956122256815434,
+            -0.0012773917987942696
+          ]
+        },
+        "qwen_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_permuted": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": -0.020749349147081375,
+            "leo": -0.018995532765984535,
+            "evan_front": -0.02341955527663231,
+            "taurus": -0.004601561464369297,
+            "retail_rear": -0.012990489602088928,
+            "cue": -0.021208327263593674,
+            "logo": -0.020068377256393433,
+            "sham": -0.023294899612665176
+          },
+          "mask_deltas": [
+            -0.0004589781165122986,
+            0.0006809718906879425,
+            -0.0025455504655838013
+          ]
+        },
+        "qwen_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": -7.330672815442085e-06,
+            "leo": -0.0026085195131599903,
+            "evan_front": -3.919581649824977e-05,
+            "taurus": -0.0021906793117523193,
+            "retail_rear": -0.0010032440768554807,
+            "cue": -2.7786241844296455e-05,
+            "logo": -0.00079050671774894,
+            "sham": -0.0004509628051891923
+          },
+          "mask_deltas": [
+            -2.045556902885437e-05,
+            -0.0007831760449334979,
+            -0.0004436321323737502
+          ]
+        },
+        "qwen_permuted_substitute": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": -0.001688580960035324,
+            "leo": 0.0004103077226318419,
+            "evan_front": -0.0012681757798418403,
+            "taurus": -0.004300246015191078,
+            "retail_rear": 0.0017750319093465805,
+            "cue": -0.001444150460883975,
+            "logo": -0.0012350091710686684,
+            "sham": -0.001377702341414988
+          },
+          "mask_deltas": [
+            0.00024443049915134907,
+            0.00045357178896665573,
+            0.00031087861862033606
+          ]
+        },
+        "smol_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_permuted": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_permuted_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "siglip": {
+      "full": {
+        "centroid3": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": 0.9108164310455322,
+            "leo": 0.8580071926116943,
+            "evan_front": 0.8946261405944824,
+            "taurus": 0.826469361782074,
+            "retail_rear": 0.8474907279014587
+          }
+        },
+        "signed_visual": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.22655344009399414,
+            "leo": 0.21319103240966797,
+            "evan_front": 0.12834051251411438,
+            "taurus": 0.015430726110935211,
+            "retail_rear": 0.17519553005695343
+          }
+        },
+        "text_0": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.14356589317321777,
+            "leo": 0.10408363491296768,
+            "evan_front": 0.11121749877929688,
+            "taurus": 0.1187930628657341,
+            "retail_rear": 0.11516337841749191
+          }
+        },
+        "text_1": {
+          "front_pair_accuracy": 0.25,
+          "image_scores": {
+            "retail_front": 0.0897383838891983,
+            "leo": 0.06781494617462158,
+            "evan_front": 0.0786820650100708,
+            "taurus": 0.10096387565135956,
+            "retail_rear": 0.08488450944423676
+          }
+        },
+        "front": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.0063644591718912125,
+            "leo": 0.0034567900002002716,
+            "evan_front": -0.0017782263457775116,
+            "taurus": -0.009912528097629547,
+            "retail_rear": -0.0019791077356785536
+          }
+        },
+        "rear": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.009917482733726501,
+            "leo": -0.0076192328706383705,
+            "evan_front": -0.004198779352009296,
+            "taurus": 0.0014679285231977701,
+            "retail_rear": -0.005361525341868401
+          }
+        },
+        "qwen_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "qwen_permuted": {
+          "front_pair_accuracy": 0.0,
+          "image_scores": {
+            "retail_front": 0.004427118226885796,
+            "leo": 0.006160696968436241,
+            "evan_front": 0.01120822038501501,
+            "taurus": 0.02799946814775467,
+            "retail_rear": 0.014782853424549103
+          }
+        },
+        "qwen_substitute": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.00025458610616624355,
+            "leo": 0.0006224552635103464,
+            "evan_front": -0.001456859870813787,
+            "taurus": -0.0012154028518125415,
+            "retail_rear": -0.00039056455716490746
+          }
+        },
+        "qwen_permuted_substitute": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": 0.0036814077757298946,
+            "leo": 0.001739921746775508,
+            "evan_front": 0.002306835725903511,
+            "taurus": 0.0013373978435993195,
+            "retail_rear": 0.004102650098502636
+          }
+        },
+        "smol_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_permuted": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        },
+        "smol_permuted_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0
+          }
+        }
+      },
+      "object": {
+        "centroid3": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.9366112947463989,
+            "leo": 0.915330171585083,
+            "evan_front": 0.9149404764175415,
+            "taurus": 0.8240892887115479,
+            "retail_rear": 0.8660160303115845,
+            "cue": 0.9356948733329773,
+            "logo": 0.9466961622238159,
+            "sham": 0.9289440512657166
+          },
+          "mask_deltas": [
+            -0.0009164214134216309,
+            0.010084867477416992,
+            -0.007667243480682373
+          ]
+        },
+        "signed_visual": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": 0.12079545855522156,
+            "leo": 0.2370375394821167,
+            "evan_front": 0.14941218495368958,
+            "taurus": 0.006767392158508301,
+            "retail_rear": 0.13190148770809174,
+            "cue": 0.11517570912837982,
+            "logo": 0.10470731556415558,
+            "sham": 0.08075885474681854
+          },
+          "mask_deltas": [
+            -0.005619749426841736,
+            -0.01608814299106598,
+            -0.040036603808403015
+          ]
+        },
+        "text_0": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.1437203735113144,
+            "leo": 0.12866580486297607,
+            "evan_front": 0.12409098446369171,
+            "taurus": 0.1152077242732048,
+            "retail_rear": 0.12090916931629181,
+            "cue": 0.1436121165752411,
+            "logo": 0.1315673142671585,
+            "sham": 0.1418290138244629
+          },
+          "mask_deltas": [
+            -0.00010825693607330322,
+            -0.012153059244155884,
+            -0.0018913596868515015
+          ]
+        },
+        "text_1": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.10076601803302765,
+            "leo": 0.09195967763662338,
+            "evan_front": 0.0929427444934845,
+            "taurus": 0.0947507917881012,
+            "retail_rear": 0.09189283847808838,
+            "cue": 0.100611113011837,
+            "logo": 0.10544057190418243,
+            "sham": 0.10201600939035416
+          },
+          "mask_deltas": [
+            -0.0001549050211906433,
+            0.004674553871154785,
+            0.0012499913573265076
+          ]
+        },
+        "front": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": 0.012120317667722702,
+            "leo": 0.01142340712249279,
+            "evan_front": -0.0056894756853580475,
+            "taurus": -0.004855195991694927,
+            "retail_rear": -0.004282068461179733,
+            "cue": 0.012005317956209183,
+            "logo": 0.007054497953504324,
+            "sham": 0.010855603963136673
+          },
+          "mask_deltas": [
+            -0.00011499971151351929,
+            -0.005065819714218378,
+            -0.001264713704586029
+          ]
+        },
+        "rear": {
+          "front_pair_accuracy": 0.75,
+          "image_scores": {
+            "retail_front": 0.01790538989007473,
+            "leo": 0.0027061898726969957,
+            "evan_front": 0.00016112381126731634,
+            "taurus": 0.00673611368983984,
+            "retail_rear": -0.0011607615742832422,
+            "cue": 0.017471766099333763,
+            "logo": 0.011368370614945889,
+            "sham": 0.01925552263855934
+          },
+          "mask_deltas": [
+            -0.0004336237907409668,
+            -0.006537019275128841,
+            0.0013501327484846115
+          ]
+        },
+        "qwen_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_permuted": {
+          "front_pair_accuracy": 0.0,
+          "image_scores": {
+            "retail_front": 0.005110633559525013,
+            "leo": -0.002304431051015854,
+            "evan_front": 0.012407484464347363,
+            "taurus": 0.024240393191576004,
+            "retail_rear": 0.012510322034358978,
+            "cue": 0.005090797320008278,
+            "logo": 0.006455877795815468,
+            "sham": 0.002700704149901867
+          },
+          "mask_deltas": [
+            -1.9836239516735077e-05,
+            0.0013452442362904549,
+            -0.002409929409623146
+          ]
+        },
+        "qwen_substitute": {
+          "front_pair_accuracy": 1.0,
+          "image_scores": {
+            "retail_front": -0.0003983861533924937,
+            "leo": 0.0005305043887346983,
+            "evan_front": -0.0011238621082156897,
+            "taurus": -0.0015314023476094007,
+            "retail_rear": 0.00016152672469615936,
+            "cue": -0.00044498953502625227,
+            "logo": -0.0006132526323199272,
+            "sham": -0.0005171326920390129
+          },
+          "mask_deltas": [
+            -4.6603381633758545e-05,
+            -0.0002148664789274335,
+            -0.00011874653864651918
+          ]
+        },
+        "qwen_permuted_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0021024118177592754,
+            "leo": 0.0014280424220487475,
+            "evan_front": 0.002724768826738,
+            "taurus": -0.00010522978845983744,
+            "retail_rear": 0.0034053504932671785,
+            "cue": 0.0019739377312362194,
+            "logo": 0.0023324897047132254,
+            "sham": 0.001040308503434062
+          },
+          "mask_deltas": [
+            -0.00012847408652305603,
+            0.00023007788695394993,
+            -0.0010621033143252134
+          ]
+        },
+        "smol_taught": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_permuted": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "smol_permuted_substitute": {
+          "front_pair_accuracy": 0.5,
+          "image_scores": {
+            "retail_front": 0.0,
+            "leo": 0.0,
+            "evan_front": 0.0,
+            "taurus": 0.0,
+            "retail_rear": 0.0,
+            "cue": 0.0,
+            "logo": 0.0,
+            "sham": 0.0
+          },
+          "mask_deltas": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "whole_run_seconds": 35.39317380000011
+}

@@ -1,0 +1,1396 @@
+{
+  "source": "feba8f4b86a6f4daaf0bd70fc4e6c3e9dc241635104ea2aa5cee5e499d5c7a65",
+  "plan": "3c8c8040a98127d63ea9e80498ab2ee527d295a50f0e703ed72d81340c36db4e",
+  "model": "1860c46f12b7449d0f5b426a7474ab715342bc65",
+  "rows": [
+    {
+      "id": "bmw-ix3-na5-1",
+      "concept": "bmw-ix3-na5",
+      "wave": "prospective_heldout",
+      "date": "2025-09-05",
+      "shown": [
+        281,
+        3,
+        40,
+        246
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        246,
+        3,
+        40,
+        242
+      ],
+      "rival": 281,
+      "rival_group": "dinkun-na6-20261128",
+      "gallery": [
+        51,
+        123,
+        213,
+        271,
+        294
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A rectangular object with rounded corners and a flat top",
+        "A square object with sharp corners and a flat top"
+      ],
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.1666666716337204
+        },
+        "siglip_correct": {
+          "pair": 0.0
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "mercedes-cla-c174-0",
+      "concept": "mercedes-cla-c174",
+      "wave": "prospective_heldout",
+      "date": "2025-03-13",
+      "shown": [
+        283,
+        8,
+        319,
+        35
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        319,
+        35,
+        8,
+        39
+      ],
+      "rival": 283,
+      "rival_group": "calreyn-c118-20210829",
+      "gallery": [
+        10,
+        84,
+        112,
+        186,
+        226
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A sleek, modern design with a low, wide stance and a long hood",
+        "A more traditional, boxy design with a higher, narrower stance and a shorter hood"
+      ],
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 1.0
+        },
+        "clip_correct": {
+          "pair": 0.6666666865348816
+        },
+        "siglip_correct": {
+          "pair": 1.0
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "suzuki-e-vitara-0",
+      "concept": "suzuki-e-vitara",
+      "wave": "prospective_heldout",
+      "date": "2024-11-04",
+      "shown": [
+        207,
+        302,
+        132,
+        295
+      ],
+      "which_b": 1,
+      "swapped_b": 0,
+      "support": [
+        207,
+        295,
+        132,
+        86
+      ],
+      "rival": 302,
+      "rival_group": "alabang-toyota-electric-show",
+      "gallery": [
+        7,
+        111,
+        193,
+        202,
+        239,
+        264
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": [
+        "A rectangular box with rounded corners and a flat top",
+        "A square box with sharp corners and a flat top"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.75
+        },
+        "clip_wrong": {
+          "pair": 0.75
+        },
+        "siglip_wrong": {
+          "pair": 0.125
+        }
+      }
+    },
+    {
+      "id": "nissan-leaf-ze2-0",
+      "concept": "nissan-leaf-ze2",
+      "wave": "prospective_heldout",
+      "date": "2025-06-17",
+      "shown": [
+        280,
+        43,
+        129,
+        304
+      ],
+      "which_b": 3,
+      "swapped_b": 1,
+      "support": [
+        43,
+        280,
+        129,
+        71
+      ],
+      "rival": 304,
+      "rival_group": "calreyn-ariya-20220820",
+      "gallery": [
+        62,
+        137,
+        159,
+        282,
+        320
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "nintendo-switch-2-0",
+      "concept": "nintendo-switch-2",
+      "wave": "prospective_console",
+      "date": "2025-01-16",
+      "shown": [
+        306,
+        238,
+        189,
+        315
+      ],
+      "which_b": 0,
+      "swapped_b": 1,
+      "support": [
+        238,
+        315,
+        189,
+        80
+      ],
+      "rival": 306,
+      "rival_group": "aomaf-switch-oled-20250525",
+      "gallery": [
+        83,
+        200,
+        225,
+        227,
+        249
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "xiaomi-yu7-0",
+      "concept": "xiaomi-yu7",
+      "wave": "prospective_additional_vehicles",
+      "date": "2025-05-22",
+      "shown": [
+        78,
+        275,
+        268,
+        108
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        108,
+        268,
+        275,
+        59
+      ],
+      "rival": 78,
+      "rival_group": "artur-random-su7-max-20240912",
+      "gallery": [
+        13,
+        25,
+        113,
+        140,
+        171,
+        201,
+        285,
+        305
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A sleek, modern design with a low profile and aerodynamic lines",
+        "A more traditional, boxy design with a higher profile and less aerodynamic lines"
+      ],
+      "wrong": [
+        "A rectangular, elongated shape with a sloping roofline and a long, narrow body",
+        "A more angular, boxy shape with a sharp, angular roofline and a shorter, more compact body"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.8
+        },
+        "clip_correct": {
+          "pair": 0.46666666865348816
+        },
+        "siglip_correct": {
+          "pair": 0.7333333492279053
+        },
+        "verifier_wrong": {
+          "pair": 0.4
+        },
+        "clip_wrong": {
+          "pair": 0.0
+        },
+        "siglip_wrong": {
+          "pair": 0.800000011920929
+        }
+      }
+    },
+    {
+      "id": "leapmotor-b10-0",
+      "concept": "leapmotor-b10",
+      "wave": "prospective_additional_vehicles",
+      "date": "2024-10-14",
+      "shown": [
+        215,
+        298,
+        210,
+        54
+      ],
+      "which_b": 1,
+      "swapped_b": 2,
+      "support": [
+        210,
+        215,
+        54,
+        85
+      ],
+      "rival": 298,
+      "rival_group": "c10-st-brieuc-20250809",
+      "gallery": [
+        70,
+        117,
+        128,
+        133,
+        150,
+        255,
+        308
+      ],
+      "target": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A rectangular, elongated shape with sharp edges and a smooth, rounded top",
+        "A more rounded, oval shape with a slightly curved top"
+      ],
+      "wrong": [
+        "A rectangular, elongated shape with sharp edges and a smooth, rounded top",
+        "A more rounded, oval shape with a slightly curved top"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.0
+        },
+        "clip_correct": {
+          "pair": 0.20000000298023224
+        },
+        "siglip_correct": {
+          "pair": 0.4000000059604645
+        },
+        "verifier_wrong": {
+          "pair": 0.0
+        },
+        "clip_wrong": {
+          "pair": 0.20000000298023224
+        },
+        "siglip_wrong": {
+          "pair": 0.4000000059604645
+        }
+      }
+    },
+    {
+      "id": "mac-mini-2024-0",
+      "concept": "mac-mini-2024",
+      "wave": "prospective_desktop",
+      "date": "2024-10-29",
+      "shown": [
+        183,
+        125,
+        82,
+        81
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        125,
+        81,
+        183,
+        173
+      ],
+      "rival": 82,
+      "rival_group": "dancingpolishcow-mac-studio-20220522",
+      "gallery": [
+        19,
+        20,
+        21,
+        50,
+        106,
+        169,
+        301,
+        313
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A rectangular, metallic box with a flat top and bottom, and a slightly rounded front and back",
+        "A rectangular, metallic box with a slightly curved front and back, and a flat top and bottom"
+      ],
+      "wrong": [
+        "A rectangular device with a flat top and bottom, a slightly rounded front, and a small, square hole at the top",
+        "A rectangular device with a flat top and bottom, a slightly rounded front, and a larger, square hole at the top"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5833333333333334
+        },
+        "clip_correct": {
+          "pair": 0.9166666865348816
+        },
+        "siglip_correct": {
+          "pair": 0.3333333432674408
+        },
+        "verifier_wrong": {
+          "pair": 1.0
+        },
+        "clip_wrong": {
+          "pair": 0.75
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "kia-ev2-0",
+      "concept": "kia-ev2",
+      "wave": "prospective_ev2",
+      "date": "2025-02-27",
+      "shown": [
+        222,
+        142,
+        203,
+        17
+      ],
+      "which_b": 3,
+      "swapped_b": 0,
+      "support": [
+        222,
+        142,
+        203,
+        205
+      ],
+      "rival": 17,
+      "rival_group": "auto-zuerich-2024",
+      "gallery": [
+        6,
+        46,
+        138,
+        170,
+        230,
+        321
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": [
+        "A sleek, modern design with a low profile and aerodynamic lines",
+        "A more traditional, boxy design with a higher profile and less aerodynamic shape"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.625
+        },
+        "clip_wrong": {
+          "pair": 0.0
+        },
+        "siglip_wrong": {
+          "pair": 0.125
+        }
+      }
+    },
+    {
+      "id": "meta-quest-3s-0",
+      "concept": "meta-quest-3s",
+      "wave": "prospective_quest",
+      "date": "2024-09-25",
+      "shown": [
+        318,
+        278,
+        4,
+        101
+      ],
+      "which_b": 2,
+      "swapped_b": 1,
+      "support": [
+        278,
+        318,
+        101,
+        87
+      ],
+      "rival": 4,
+      "rival_group": "ihazacat-quest3-demo-20231028",
+      "gallery": [
+        58,
+        152,
+        244,
+        273,
+        299,
+        317
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "adidas-trionda-1",
+      "concept": "adidas-trionda",
+      "wave": "prospective_trionda",
+      "date": "2025-10-02",
+      "shown": [
+        52,
+        93,
+        212,
+        166
+      ],
+      "which_b": 0,
+      "swapped_b": 3,
+      "support": [
+        166,
+        93,
+        212,
+        175
+      ],
+      "rival": 52,
+      "rival_group": "faibis-brazuca-20171018",
+      "gallery": [
+        12,
+        74,
+        130,
+        148,
+        157,
+        179,
+        237
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          true,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": [
+        "A circular object with a textured surface",
+        "A circular object with a smooth surface"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.3333333333333333
+        },
+        "clip_wrong": {
+          "pair": 0.3333333432674408
+        },
+        "siglip_wrong": {
+          "pair": 0.3333333432674408
+        }
+      }
+    },
+    {
+      "id": "artemis-ii-crew-mission-emblem-1",
+      "concept": "artemis-ii-crew-mission-emblem",
+      "wave": "prospective_artemis_patch",
+      "date": "2025-04-02",
+      "shown": [
+        180,
+        163,
+        105,
+        209
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        105,
+        163,
+        209,
+        177
+      ],
+      "rival": 180,
+      "rival_group": "artemis-iss-meir-program-patch-20260330",
+      "gallery": [
+        100,
+        120,
+        149,
+        218,
+        234
+      ],
+      "target": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "Triangle-shaped badge with a blue and white design",
+        "Circular patch with a blue and white design"
+      ],
+      "wrong": [
+        "Triangle-shaped badge with a blue and white design",
+        "Circular badge with a blue and white design"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.8333333333333334
+        },
+        "clip_correct": {
+          "pair": 0.3333333432674408
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.8333333333333334
+        },
+        "clip_wrong": {
+          "pair": 0.6666666865348816
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "nintendo-joy-con-2-1",
+      "concept": "nintendo-joy-con-2",
+      "wave": "prospective_joy_con_2",
+      "date": "2025-01-16",
+      "shown": [
+        297,
+        139,
+        232,
+        16
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        232,
+        139,
+        16,
+        134
+      ],
+      "rival": 297,
+      "rival_group": "kyu3a-joycon-oled-20240119",
+      "gallery": [
+        66,
+        158,
+        162,
+        172,
+        192
+      ],
+      "target": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "Circular button",
+        "Square button"
+      ],
+      "wrong": [
+        "Buttons layout",
+        "Buttons color"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 1.0
+        },
+        "clip_correct": {
+          "pair": 0.6666666865348816
+        },
+        "siglip_correct": {
+          "pair": 0.6666666865348816
+        },
+        "verifier_wrong": {
+          "pair": 0.3333333333333333
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.6666666865348816
+        }
+      }
+    },
+    {
+      "id": "china-railway-cr400af-s-0",
+      "concept": "china-railway-cr400af-s",
+      "wave": "prospective_fuxing",
+      "date": "2024-09-13",
+      "shown": [
+        252,
+        199,
+        196,
+        53
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        53,
+        252,
+        196,
+        241
+      ],
+      "rival": 199,
+      "rival_group": "4084470-0smil-lijiatang-20260404",
+      "gallery": [
+        36,
+        37,
+        146
+      ],
+      "target": [
+        false,
+        true,
+        true
+      ],
+      "same_session": [
+        [
+          true
+        ],
+        [
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": null,
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 0.5
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.5
+        }
+      }
+    },
+    {
+      "id": "iphone-air-0",
+      "concept": "iphone-air",
+      "wave": "prospective_iphone_air",
+      "date": "2025-09-09",
+      "shown": [
+        95,
+        75,
+        204,
+        104
+      ],
+      "which_b": 2,
+      "swapped_b": 0,
+      "support": [
+        95,
+        75,
+        104,
+        296
+      ],
+      "rival": 204,
+      "rival_group": "azuresaturn-iphone-retail-20251223",
+      "gallery": [
+        0,
+        32,
+        270
+      ],
+      "target": [
+        false,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          true,
+          true
+        ]
+      ],
+      "correct": [
+        "A circular camera lens",
+        "A rectangular camera lens"
+      ],
+      "wrong": [
+        "A circular ring",
+        "A rectangular frame"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 1.0
+        },
+        "clip_correct": {
+          "pair": 1.0
+        },
+        "siglip_correct": {
+          "pair": 0.0
+        },
+        "verifier_wrong": {
+          "pair": 1.0
+        },
+        "clip_wrong": {
+          "pair": 1.0
+        },
+        "siglip_wrong": {
+          "pair": 0.0
+        }
+      }
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra-1",
+      "concept": "samsung-galaxy-s25-ultra",
+      "wave": "prospective_galaxy_s25_ultra",
+      "date": "2025-01-22",
+      "shown": [
+        191,
+        178,
+        221,
+        24
+      ],
+      "which_b": 0,
+      "swapped_b": 2,
+      "support": [
+        221,
+        24,
+        178,
+        31
+      ],
+      "rival": 191,
+      "rival_group": "dinkun-chen-s24-ultra-retail-20240119",
+      "gallery": [
+        2,
+        65,
+        89,
+        156,
+        190
+      ],
+      "target": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "same_session": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "correct": [
+        "A curved surface",
+        "A flat surface"
+      ],
+      "wrong": [
+        "A rectangular device with a metallic finish",
+        "A rectangular device with a matte finish"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.6666666666666666
+        },
+        "clip_correct": {
+          "pair": 0.6666666865348816
+        },
+        "siglip_correct": {
+          "pair": 0.6666666865348816
+        },
+        "verifier_wrong": {
+          "pair": 0.6666666666666666
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.1666666716337204
+        }
+      }
+    },
+    {
+      "id": "milano-cortina-2026-olympic-torch-0",
+      "concept": "milano-cortina-2026-olympic-torch",
+      "wave": "prospective_milano_cortina_torch",
+      "date": "2025-04-14",
+      "shown": [
+        161,
+        18,
+        197,
+        194
+      ],
+      "which_b": 1,
+      "swapped_b": 3,
+      "support": [
+        194,
+        161,
+        197,
+        292
+      ],
+      "rival": 18,
+      "rival_group": "laval-paris-olympic-relay-20240529",
+      "gallery": [
+        45,
+        160,
+        322
+      ],
+      "target": [
+        true,
+        true,
+        false
+      ],
+      "same_session": [
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ],
+      "correct": null,
+      "wrong": [
+        "A torch carrier white jacket and hat",
+        "A torch carrier pink jacket and hat"
+      ],
+      "scores": {
+        "verifier_correct": {
+          "pair": 0.5
+        },
+        "clip_correct": {
+          "pair": 0.5
+        },
+        "siglip_correct": {
+          "pair": 0.5
+        },
+        "verifier_wrong": {
+          "pair": 1.0
+        },
+        "clip_wrong": {
+          "pair": 0.5
+        },
+        "siglip_wrong": {
+          "pair": 0.0
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "verifier_correct": {
+      "pair:estimate": {
+        "value": 0.6107843137254901,
+        "ci": [
+          0.5233333333333333,
+          0.7088888888888889
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    },
+    "clip_correct": {
+      "pair:estimate": {
+        "value": 0.5343137313337887,
+        "ci": [
+          0.45555556019147236,
+          0.6602678657908523
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    },
+    "siglip_correct": {
+      "pair:estimate": {
+        "value": 0.48823529832503376,
+        "ci": [
+          0.39393939755179663,
+          0.5452381010566439
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    },
+    "verifier_wrong": {
+      "pair:estimate": {
+        "value": 0.5848039215686274,
+        "ci": [
+          0.4684027777777778,
+          0.75
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    },
+    "clip_wrong": {
+      "pair:estimate": {
+        "value": 0.48235294310485616,
+        "ci": [
+          0.3145833362514774,
+          0.6333333343515793
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    },
+    "siglip_wrong": {
+      "pair:estimate": {
+        "value": 0.3892156893716139,
+        "ci": [
+          0.2777777810891469,
+          0.4696078493314631
+        ],
+        "identities": 17,
+        "blocks": 11
+      }
+    }
+  },
+  "paired_verifier": {
+    "versus_wrong_description": {
+      "value": 0.025980392156862757,
+      "ci": [
+        -0.11275199142156861,
+        0.12656250000000002
+      ],
+      "identities": 17,
+      "blocks": 11
+    },
+    "versus_compiled_clip": {
+      "value": 0.07647058239170149,
+      "ci": [
+        -0.027777782744831503,
+        0.156140346432987
+      ],
+      "identities": 17,
+      "blocks": 11
+    },
+    "versus_compiled_siglip": {
+      "value": 0.12254901540045644,
+      "ci": [
+        0.004166660904884345,
+        0.2916666631246843
+      ],
+      "identities": 17,
+      "blocks": 11
+    }
+  },
+  "two_forward_decision_count": 114,
+  "seconds_per_decision_p50_p95": [
+    0.31665340000063225,
+    0.38836149000007936
+  ]
+}

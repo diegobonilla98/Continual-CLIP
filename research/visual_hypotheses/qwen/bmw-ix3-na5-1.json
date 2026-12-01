@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular object with rounded corners and a flat top.\nB: A square object with sharp corners and a flat top.\nA: A circular object with a flat top.\nB: A square object with a flat top.\nA: A curved surface with a sharp edge.\nB: A flat surface with a sharp edge.",
+    "seconds": 5.145934699999998,
+    "new_tokens": 67
+  },
+  "permuted": {
+    "text": "A1: Different wheel design\nA2: Different front grille\nA3: Different rear end design\nB4: Different body color",
+    "seconds": 2.509246399999938,
+    "new_tokens": 29
+  },
+  "positive_only": {
+    "text": "Silver BMW SUV with black roof, black BMW SUV with black roof, BMW SUV with silver roof.",
+    "seconds": 1.8480726999996477,
+    "new_tokens": 21
+  }
+}

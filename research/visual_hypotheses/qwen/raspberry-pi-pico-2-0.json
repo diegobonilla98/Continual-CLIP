@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: Circular port\nB: Rectangular port\nA: Circular port\nB: Rectangular port\nA: Circular port\nB: Rectangular port",
+    "seconds": 3.0928478999994695,
+    "new_tokens": 33
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 3.009877399999823,
+    "new_tokens": 32
+  },
+  "positive_only": {
+    "text": "Rectangular, microcontroller, multiple ports",
+    "seconds": 0.9867831999999908,
+    "new_tokens": 9
+  }
+}

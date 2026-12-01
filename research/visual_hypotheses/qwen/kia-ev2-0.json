@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3",
+    "seconds": 2.0922849000007773,
+    "new_tokens": 24
+  },
+  "permuted": {
+    "text": "A: A sleek, modern design with a low profile and aerodynamic lines.\nB: A more traditional, boxy design with a higher profile and less aerodynamic shape.\nA: A large, prominent grille with a sleek, modern design.\nB: A smaller, more subtle grille with a more traditional, boxy shape.\nA: A large, prominent wheel arch with a low profile.\nB: A smaller, more subtle wheel arch with a higher profile.",
+    "seconds": 6.674493900000016,
+    "new_tokens": 94
+  },
+  "positive_only": {
+    "text": "- Rear end\n- Front grille\n- Headlights",
+    "seconds": 0.8262918000000354,
+    "new_tokens": 12
+  }
+}

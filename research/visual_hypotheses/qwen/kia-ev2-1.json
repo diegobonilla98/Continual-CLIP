@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Angular design\nA2: Smooth, rounded edges\nA3: Sharp, angular headlights\nB1: Smooth, rounded edges\nB2: Angular, sharp headlights\nB3: Sharp, angular body lines",
+    "seconds": 3.631449900000007,
+    "new_tokens": 47
+  },
+  "permuted": {
+    "text": "A1: Different wheel design\nA2: Different front grille\nA3: Different rear end design\nB1: Similar wheel design\nB2: Different headlight design\nB3: Different rear bumper design\nA4: Different side profile design\nB4: Similar headlight design\nB5: Different rear taillight design\nA6: Different front bumper design\nB6: Similar rear bumper design\nB7: Different rear wheel design\nA",
+    "seconds": 6.874699099999816,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "- Black grille\n- Black wheels\n- Black roof",
+    "seconds": 1.1374471999997695,
+    "new_tokens": 12
+  }
+}

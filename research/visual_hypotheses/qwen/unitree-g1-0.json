@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 3\nA 2 | B 4\nA 3 | B 1",
+    "seconds": 2.4485955000000104,
+    "new_tokens": 24
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 2.9419112000005043,
+    "new_tokens": 32
+  },
+  "positive_only": {
+    "text": "A 1: A robot with a blue head and white body.\nA 2: A humanoid robot with a gray body and black head.\nA 4: A robot with a silver body and black head.",
+    "seconds": 4.051554699999542,
+    "new_tokens": 44
+  }
+}

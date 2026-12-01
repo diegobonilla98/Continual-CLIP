@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular device with a black screen and a set of buttons on the top and bottom.\nB: A rectangular device with a black screen and a set of buttons on the top and bottom.\nA: A rectangular device with a black screen and a set of buttons on the top and bottom.\nB: A rectangular device with a black screen and a set of buttons on the top and bottom.\nA: A rectangular device with a black screen and a set of buttons on the",
+    "seconds": 7.609907899999598,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A1: The screen is larger and more colorful.\nA2: The design is more compact and sleek.\nA3: The side panels are thicker and more robust.\nA4: The bottom case is wider and more rounded.",
+    "seconds": 2.5991262000006827,
+    "new_tokens": 47
+  },
+  "positive_only": {
+    "text": "- Black rectangular screen\n- Black rectangular buttons\n- Black rectangular controller",
+    "seconds": 0.9556268999995154,
+    "new_tokens": 15
+  }
+}

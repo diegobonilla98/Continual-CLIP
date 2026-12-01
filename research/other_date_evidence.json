@@ -1,0 +1,491 @@
+{
+  "cutoff": "2023-12-31",
+  "scope": "Consumer hardware, completed structures and new installations screened for source-separated photography. Public-operation dates are photo acquisition boundaries. Earlier architectural plans or renders may exist.",
+  "targets": {
+    "iPhone 16 Pro": {
+      "id": "iphone-16-pro",
+      "family": "smartphone",
+      "date": "2024-09-09",
+      "evidence_url": "https://www.apple.com/environment/pdf/products/iphone/iPhone_16_Pro_and_iPhone_16_Pro_Max_PER_Sept2024.pdf",
+      "scope": "Production iPhone 16 Pro or iPhone 16 Pro Max body with visible evidence of the generation. Exclude screenshots, boxes, accessory-only images, regular iPhone 16 and iPhone 15 Pro.",
+      "screening_min_credits": 7
+    },
+    "iPhone 17 Pro": {
+      "id": "iphone-17-pro",
+      "family": "smartphone",
+      "date": "2025-09-09",
+      "evidence_url": "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/",
+      "scope": "Production iPhone 17 Pro or iPhone 17 Pro Max body with the model-defining rear design visible. Exclude iPhone Air, regular iPhone 17, screenshots, boxes and accessories.",
+      "screening_min_credits": 7
+    },
+    "Hill Dickinson Stadium": {
+      "id": "hill-dickinson-stadium",
+      "family": "sports venue",
+      "date": "2025-01-01",
+      "evidence_url": "https://www.evertonfc.com/news/2025/june/07/hill-dickinson-stadium-nears-fitting-finale/",
+      "scope": "Completed exterior of Everton's new waterfront stadium at Bramley-Moore Dock. Exclude Goodison Park, construction views and renders.",
+      "screening_min_credits": 7,
+      "site": "bramley-moore-dock",
+      "date_basis": "Photo cutoff after the club received the keys in December 2024."
+    },
+    "Intuit Dome": {
+      "id": "intuit-dome",
+      "family": "sports venue",
+      "date": "2024-08-15",
+      "evidence_url": "https://www.nba.com/clippers/intuitdomepress",
+      "scope": "Exterior of the completed Inglewood arena. Exclude construction, adjacent artwork and other arenas.",
+      "screening_min_credits": 7,
+      "site": "intuit-dome",
+      "categories": [
+        "Exterior of Intuit Dome"
+      ]
+    },
+    "Adidas Arena": {
+      "id": "adidas-arena",
+      "family": "sports venue",
+      "date": "2024-02-11",
+      "evidence_url": "https://www.paris.fr/en/pages/new-adidas-arena-opened-27402",
+      "scope": "Completed Porte de la Chapelle arena exterior, with the building visible. Exclude related exterior street scenes without the arena, construction and other Adidas-branded buildings.",
+      "screening_min_credits": 7,
+      "site": "paris-porte-de-la-chapelle"
+    },
+    "Edion Peace Wing Hiroshima": {
+      "id": "edion-peace-wing-hiroshima",
+      "family": "sports venue",
+      "date": "2024-02-01",
+      "evidence_url": "https://www.sanfrecce.co.jp/news/stadiumpark/9508",
+      "scope": "Completed Hiroshima stadium with its built exterior or distinctive stadium bowl clearly visible. Exclude player-closeups or stands with no identifying structure.",
+      "screening_min_credits": 7,
+      "site": "hiroshima-stadium",
+      "allow_interior": true
+    },
+    "2024 Summer Olympics cauldron": {
+      "id": "2024-summer-olympics-cauldron",
+      "family": "event installation",
+      "date": "2024-07-26",
+      "evidence_url": "https://www.olympics.com/ioc/news/paris-2024-olympic-games-opening-ceremony-flame-cauldron",
+      "scope": "The actual Paris cauldron and attached balloon in its 2024 Olympics or Paralympics installation. Exclude unrelated balloons, screenshots, and later re-installations.",
+      "screening_min_credits": 7,
+      "site": "paris-tuileries-2024",
+      "categories": [
+        "2024 Summer Olympics cauldron (2024)"
+      ],
+      "release_caution": "Underlying artwork and event rights need independent review before public redistribution."
+    },
+    "Grand Ring, Expo 2025": {
+      "id": "grand-ring-expo-2025",
+      "family": "expo landmark",
+      "date": "2025-04-13",
+      "evidence_url": "https://www.expo2025.or.jp/en/news/news-20250228-04/",
+      "scope": "Completed Osaka Expo wooden ring with the circular or structural form visible. Exclude constructions, exhibits and photos of an unrelated pavilion taken from the ring.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Public opening follows the official February completion and August 2024 structural connection.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/",
+      "allow_interior": true
+    },
+    "Japan Pavilion of Expo 2025": {
+      "id": "japan-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Japan Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "France Pavilion of Expo 2025": {
+      "id": "france-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed France Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/",
+      "earlier_design_url": "https://www.expo2025.or.jp/en/official-participant/france/",
+      "earlier_design_note": "The organizer links a 2023 design signing. This cohort tests the completed structure and photographic generalization."
+    },
+    "Italy Pavilion of Expo 2025": {
+      "id": "italy-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Italy Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Germany Pavilion of Expo 2025": {
+      "id": "germany-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Germany Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "United States Pavilion of Expo 2025": {
+      "id": "united-states-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed United States Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "China Pavilion of Expo 2025": {
+      "id": "china-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed China Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Spain Pavilion of Expo 2025": {
+      "id": "spain-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Spain Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Austria Pavilion of Expo 2025": {
+      "id": "austria-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Austria Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Czech Republic Pavilion of Expo 2025": {
+      "id": "czech-republic-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Czech Republic Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Kuwait Pavilion of Expo 2025": {
+      "id": "kuwait-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Kuwait Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Saudi Arabia Pavilion of Expo 2025": {
+      "id": "saudi-arabia-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Saudi Arabia Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "United Arab Emirates Pavilion of Expo 2025": {
+      "id": "united-arab-emirates-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed United Arab Emirates Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Canada Pavilion of Expo 2025": {
+      "id": "canada-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Canada Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "South Korea Pavilion of Expo 2025": {
+      "id": "south-korea-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed South Korea Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Netherlands Pavilion of Expo 2025": {
+      "id": "netherlands-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Netherlands Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "United Kingdom Pavilion of Expo 2025": {
+      "id": "united-kingdom-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed United Kingdom Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Portugal Pavilion of Expo 2025": {
+      "id": "portugal-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Portugal Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Poland Pavilion of Expo 2025": {
+      "id": "poland-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Poland Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Belgium Pavilion of Expo 2025": {
+      "id": "belgium-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Belgium Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Australia Pavilion of Expo 2025": {
+      "id": "australia-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Australia Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Switzerland Pavilion of Expo 2025": {
+      "id": "switzerland-pavilion-of-expo-2025",
+      "family": "expo pavilion",
+      "date": "2025-04-22",
+      "evidence_url": "https://www.expo2025.or.jp/en/wp-content/uploads/sites/2/2025/04/04221830_servicehours.pdf",
+      "scope": "Completed Switzerland Pavilion exterior at the Osaka Expo. Exclude interior exhibits, stand-alone signs, renders and pavilions at other expositions.",
+      "screening_min_credits": 7,
+      "site": "expo-2025-osaka",
+      "date_basis": "Conservative public-operation date from the official April pavilion schedule.",
+      "opening_url": "https://www.expo2025.or.jp/en/news/news-20250225-07/"
+    },
+    "Saint-Denis Pleyel (Paris Metro)": {
+      "id": "saint-denis-pleyel-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Saint-Denis Pleyel. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Maison Blanche (Paris Metro)": {
+      "id": "maison-blanche-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Maison Blanche. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Hôpital Bicêtre (Paris Metro)": {
+      "id": "hopital-bicetre-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Hôpital Bicêtre. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Villejuif - Gustave Roussy (Paris Metro)": {
+      "id": "villejuif-gustave-roussy-paris-metro",
+      "family": "metro station",
+      "date": "2025-01-18",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Villejuif - Gustave Roussy. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "L'Haÿ-les-Roses (Paris Metro)": {
+      "id": "l-hay-les-roses-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at L'Haÿ-les-Roses. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Chevilly-Larue (Paris Metro)": {
+      "id": "chevilly-larue-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Chevilly-Larue. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Thiais - Orly (Paris Metro)": {
+      "id": "thiais-orly-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Thiais - Orly. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Aéroport d'Orly (Paris Metro)": {
+      "id": "aeroport-d-orly-paris-metro",
+      "family": "metro station",
+      "date": "2024-06-24",
+      "evidence_url": "https://www.ratp.fr/en/extension-metro-line-14",
+      "scope": "Completed Line 14 station at Aéroport d'Orly. The station architecture or entrance must be visible. Exclude sign-only views, construction, train closeups and other lines.",
+      "screening_min_credits": 7,
+      "site": "paris-metro-line-14",
+      "allow_interior": true
+    },
+    "Tanjong Rhu MRT Station": {
+      "id": "tanjong-rhu-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Tanjong Rhu MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Katong Park MRT Station": {
+      "id": "katong-park-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Katong Park MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Tanjong Katong MRT Station": {
+      "id": "tanjong-katong-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Tanjong Katong MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Marine Parade MRT Station": {
+      "id": "marine-parade-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Marine Parade MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Marine Terrace MRT Station": {
+      "id": "marine-terrace-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Marine Terrace MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Siglap MRT Station": {
+      "id": "siglap-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Siglap MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Bayshore MRT Station": {
+      "id": "bayshore-mrt-station",
+      "family": "metro station",
+      "date": "2024-06-21",
+      "evidence_url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/6/news-releases/explore_seven_new_TEL_stage_4_stations.html",
+      "scope": "Completed Bayshore MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-mrt-tel4",
+      "allow_interior": true
+    },
+    "Punggol Coast MRT Station": {
+      "id": "punggol-coast-mrt-station",
+      "family": "metro station",
+      "date": "2024-12-10",
+      "evidence_url": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2425.pdf",
+      "scope": "Completed Punggol Coast MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-punggol-coast",
+      "allow_interior": true
+    },
+    "Hume MRT Station": {
+      "id": "hume-mrt-station",
+      "family": "metro station",
+      "date": "2025-02-28",
+      "evidence_url": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2425.pdf",
+      "scope": "Completed Hume MRT station in Singapore. The station architecture or entrance must be visible. Exclude construction, stand-alone signage, artworks without context and generic train closeups.",
+      "screening_min_credits": 7,
+      "site": "sg-hume",
+      "allow_interior": true
+    }
+  }
+}

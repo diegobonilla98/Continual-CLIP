@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "One concrete physical change to make object B visibly resemble object A is that it has been replaced with object A.",
+    "seconds": 2.280888899999809,
+    "tokens": 23
+  },
+  "permuted": {
+    "text": "Color.",
+    "seconds": 0.621622199999365,
+    "tokens": 3
+  }
+}

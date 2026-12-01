@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace [shape of the design on the tablet] with [the shape of the design on the patch].",
+    "seconds": 2.069419100000232,
+    "tokens": 22
+  },
+  "permuted": {
+    "text": "Replace [shape of the design on the jacket] with [the design on the sticker].",
+    "seconds": 2.114960799999608,
+    "tokens": 19
+  }
+}

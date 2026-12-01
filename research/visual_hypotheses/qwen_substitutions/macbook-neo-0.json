@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the keyboard with the keyboard of object A.",
+    "seconds": 2.766292700000122,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace the pink keyboard with a white keyboard.",
+    "seconds": 1.089190800000324,
+    "tokens": 10
+  }
+}

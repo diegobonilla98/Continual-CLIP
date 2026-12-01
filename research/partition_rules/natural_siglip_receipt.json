@@ -1,0 +1,17 @@
+{
+  "features": "d4da1e43ad6da9bc304ec5445e8418dec04f453030d0a79daf21fda2f4acb0da",
+  "space": {
+    "model": "google/siglip-base-patch16-224",
+    "weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "processor_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "dimension": 768,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "manifest": "3bc2ba87f1d74b970c6261e61af17d477435ef2dd9761628e12b6cfb7d8696ee",
+  "source": "614db1f43c325532e490c7ede9b91a98f273b40f97f6b0dc7ef2668d24ccce48"
+}

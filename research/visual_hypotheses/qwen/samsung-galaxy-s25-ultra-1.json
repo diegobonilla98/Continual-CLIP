@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A curved surface\nB: A flat surface\nA: A circular design\nB: A rectangular design\nA: A textured surface\nB: A smooth surface",
+    "seconds": 3.406918000000587,
+    "new_tokens": 36
+  },
+  "permuted": {
+    "text": "A: A rectangular device with a metallic finish.\nB: A rectangular device with a matte finish.\nA: A device with a curved screen.\nB: A device with a flat screen.\nA: A device with a large camera module.\nB: A device with a smaller camera module.",
+    "seconds": 5.631621399999858,
+    "new_tokens": 59
+  },
+  "positive_only": {
+    "text": "- Circular camera array\n- Multiple buttons\n- Circular home button",
+    "seconds": 1.6163194999999178,
+    "new_tokens": 14
+  }
+}

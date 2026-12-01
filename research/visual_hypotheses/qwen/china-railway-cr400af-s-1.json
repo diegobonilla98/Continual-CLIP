@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3\nA 4 | B 4",
+    "seconds": 3.3032247999999527,
+    "new_tokens": 32
+  },
+  "permuted": {
+    "text": "A 1 | B 1\nA 2 | B 2\nA 3 | B 3",
+    "seconds": 2.311607399999957,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "Red, white, blue stripes.",
+    "seconds": 0.716633200000615,
+    "new_tokens": 8
+  }
+}

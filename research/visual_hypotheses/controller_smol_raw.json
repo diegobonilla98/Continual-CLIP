@@ -1,0 +1,22 @@
+{
+  "taught": {
+    "text": "A.",
+    "seconds": 0.699911499999871,
+    "new_tokens": 3
+  },
+  "permuted": {
+    "text": "A.",
+    "seconds": 0.48301699999956327,
+    "new_tokens": 3
+  },
+  "substitute": {
+    "text": "Color.",
+    "seconds": 0.46006820000002335,
+    "new_tokens": 3
+  },
+  "permuted_substitute": {
+    "text": "Color.",
+    "seconds": 0.4444392000004882,
+    "new_tokens": 3
+  }
+}

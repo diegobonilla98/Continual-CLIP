@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A 1: Rear end\nB 4: Rear end\nA 2: Rear end\nB 4: Rear end\nA 3: Rear end\nB 4: Rear end\nA 1: Rear end\nB 4: Rear end\nA 2: Rear end\nB 4: Rear end\nA 3: Rear end\nB 4: Rear end\nA 1: Rear end\nB 4: Rear",
+    "seconds": 6.344907600000624,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A 1: Slanted rear window\nB 1: Straight rear window\nA 2: Rear bumper design\nB 2: Rear bumper design\nA 3: Rear wheel arch design\nB 3: Rear wheel arch design\nA 4: Rear taillight design\nB 4: Rear taillight design\nA 5: Rear side mirror design\nB 5: Rear side mirror design\nA 6: Rear windshield design",
+    "seconds": 5.49488620000011,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Green body, silver trim, black wheels.",
+    "seconds": 0.7465709999996761,
+    "new_tokens": 10
+  }
+}

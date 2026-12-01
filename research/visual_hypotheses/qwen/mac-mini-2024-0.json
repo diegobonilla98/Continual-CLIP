@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A rectangular, metallic box with a flat top and bottom, and a slightly rounded front and back.\nB: A rectangular, metallic box with a slightly curved front and back, and a flat top and bottom.\nA: A rectangular, metallic box with a flat top and bottom, and a slightly rounded front and back.\nB: A rectangular, metallic box with a slightly curved front and back, and a flat top and bottom.",
+    "seconds": 7.033948299999793,
+    "new_tokens": 89
+  },
+  "permuted": {
+    "text": "A: A rectangular device with a flat top and bottom, a slightly rounded front, and a small, square hole at the top.\nB: A rectangular device with a flat top and bottom, a slightly rounded front, and a larger, square hole at the top.\nA: A rectangular device with a flat top and bottom, a slightly rounded front, and a small, square hole at the top.\nB: A rectangular device with a flat top and bottom, a slightly rounded",
+    "seconds": 5.158810300000368,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Square, rectangular, rounded corners",
+    "seconds": 0.5232562999999573,
+    "new_tokens": 7
+  }
+}

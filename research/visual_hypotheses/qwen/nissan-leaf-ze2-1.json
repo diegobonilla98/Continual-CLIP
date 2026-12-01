@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Different front grille design\nA2: Different rear taillight shape\nA3: Different side mirror design\nB1: Different front bumper design\nB2: Different rear bumper design\nB3: Different rear wheel design",
+    "seconds": 4.407460600000377,
+    "new_tokens": 50
+  },
+  "permuted": {
+    "text": "A1: Different front grille design\nA2: Different rear wheel design\nA3: Different side mirror design\nA4: Different rear bumper design",
+    "seconds": 2.856426299999839,
+    "new_tokens": 32
+  },
+  "positive_only": {
+    "text": "Blue color, white color, blue color",
+    "seconds": 0.8888108000001012,
+    "new_tokens": 9
+  }
+}

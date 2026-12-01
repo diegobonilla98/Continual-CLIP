@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: The screen is larger and has a different resolution.\nA2: The keyboard layout is different.\nA3: The design of the bezels is different.\nA4: The overall size and shape are different.",
+    "seconds": 4.1071954999997615,
+    "new_tokens": 46
+  },
+  "permuted": {
+    "text": "A1: The screen is larger and has a different resolution.\nA2: The keyboard layout is different.\nA3: The design of the bezels is different.\nA4: The overall shape is different.",
+    "seconds": 3.5027491000000737,
+    "new_tokens": 44
+  },
+  "positive_only": {
+    "text": "- White keyboard\n- Green screen\n- White trackpad",
+    "seconds": 0.7739332000001014,
+    "new_tokens": 13
+  }
+}

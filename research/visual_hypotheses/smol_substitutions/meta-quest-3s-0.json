@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "[visible feature of B] is a white object.",
+    "seconds": 1.3210394999996424,
+    "tokens": 12
+  },
+  "permuted": {
+    "text": "[visible feature of B] is [visible feature of A].",
+    "seconds": 1.5450058999995235,
+    "tokens": 14
+  }
+}

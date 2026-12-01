@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the red, blue, and white stripes on the top of the ball with the blue, white, and red stripes on the bottom of the ball.",
+    "seconds": 2.832943699999305,
+    "tokens": 32
+  },
+  "permuted": {
+    "text": "Replace the blue and white color scheme with the red and blue color scheme.",
+    "seconds": 1.7102928000003885,
+    "tokens": 16
+  }
+}

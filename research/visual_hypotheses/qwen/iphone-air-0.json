@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A circular camera lens\nB: A rectangular camera lens\nA: A red ring around the camera lens\nB: A red ring around the camera lens",
+    "seconds": 3.2725913000003857,
+    "new_tokens": 34
+  },
+  "permuted": {
+    "text": "A: A circular ring\nB: A rectangular frame\nA: A camera lens\nB: A camera lens",
+    "seconds": 2.368763599999511,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "White case with camera, black case with camera, white case with camera",
+    "seconds": 1.5055253000000448,
+    "new_tokens": 15
+  }
+}

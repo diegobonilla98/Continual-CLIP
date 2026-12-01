@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A circular object with a pattern of concentric circles and a central logo.\nB: A circular object with a pattern of concentric circles and a central logo.\nA: A circular object with a pattern of concentric circles and a central logo.\nB: A circular object with a pattern of concentric circles and a central logo.\nA: A circular object with a pattern of concentric circles and a central logo.\nB: A circular object with a pattern of concentric",
+    "seconds": 9.059897299999648,
+    "new_tokens": 96
+  },
+  "permuted": {
+    "text": "A: A circular object with a textured surface.\nB: A circular object with a smooth surface.\nA: A ball with a logo on it.\nB: A ball without a logo on it.\nA: A ball with a pattern on it.\nB: A ball without a pattern on it.",
+    "seconds": 4.8456114000000525,
+    "new_tokens": 61
+  },
+  "positive_only": {
+    "text": "White, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue, white, red, blue,",
+    "seconds": 7.764605599999413,
+    "new_tokens": 96
+  }
+}

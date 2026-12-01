@@ -1,0 +1,22 @@
+{
+  "taught": {
+    "text": "A 1: Circular button layout\nA 2: Circular button layout\nA 3: Circular button layout\nB 4: Square button layout",
+    "seconds": 5.422178400000121,
+    "new_tokens": 32
+  },
+  "permuted": {
+    "text": "A: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout\nA: Circular button layout\nB: Square button layout",
+    "seconds": 6.161965999999666,
+    "new_tokens": 96
+  },
+  "substitute": {
+    "text": "Replace the circular button on the right side of object B with the circular button on the left side of object A.",
+    "seconds": 1.6396272000001773,
+    "new_tokens": 24
+  },
+  "permuted_substitute": {
+    "text": "Replace the circular button on the top left of B with the circular button on the top right of A.",
+    "seconds": 1.402634100000796,
+    "new_tokens": 22
+  }
+}

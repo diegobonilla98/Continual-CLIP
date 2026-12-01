@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Different color | A2: Different shape | A3: Different size\nB1: Different color | B2: Different shape | B3: Different size",
+    "seconds": 2.807721700000002,
+    "new_tokens": 36
+  },
+  "permuted": {
+    "text": "A1: Different color | A2: Different shape | A3: Different size | A4: Different design",
+    "seconds": 1.9333683000004385,
+    "new_tokens": 24
+  },
+  "positive_only": {
+    "text": "- Headlights\n- Grille\n- Bumper",
+    "seconds": 1.2119969000004858,
+    "new_tokens": 12
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the Adidas logo on the bottom of the ball with the FIFA logo.",
+    "seconds": 1.6532982000007905,
+    "tokens": 16
+  },
+  "permuted": {
+    "text": "Replace the FIFA logo on the ball with the Adidas logo.",
+    "seconds": 1.3409197999999378,
+    "tokens": 13
+  }
+}

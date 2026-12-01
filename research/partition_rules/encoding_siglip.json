@@ -1,0 +1,28 @@
+{
+  "space": {
+    "model": "google/siglip-base-patch16-224",
+    "weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "processor_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "dimension": 768,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "timings": {
+    "board_seconds": 10.78441580000083,
+    "interior_seconds": 12.323525599999812,
+    "encoded_interiors": 1536
+  },
+  "boards": 1280,
+  "arrays": "4a86865f13b143efb3d3c09e7a796a0d817db60f3d1412733cde7437ab383da0",
+  "manifest": "6d372fef489e970863c6efb65ad6c01b8705dc888c1cc32e915ba32655859fbd",
+  "protocol": "96bcda96308908efaa82a374364d40d55940301dd148aeb76c508f9636a8f770",
+  "source": {
+    "encode.py": "c7b11bccefeba6e2b177516b412a35065d1ada80d847b3bbe25b0253bec80a4f",
+    "boards.py": "9c9350704bce497a6d2b582714bed2f419782533540d0cc5ae8bc29eae1aad23"
+  }
+}

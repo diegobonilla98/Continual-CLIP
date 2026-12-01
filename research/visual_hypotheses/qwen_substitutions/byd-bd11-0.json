@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the windows on the top of the bus with the windows on the bottom of the bus.",
+    "seconds": 2.054150699999809,
+    "tokens": 20
+  },
+  "permuted": {
+    "text": "Replace the windows on the top level of object B with the windows on the top level of object A.",
+    "seconds": 2.1583951000002344,
+    "tokens": 22
+  }
+}

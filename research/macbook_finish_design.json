@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "status": "exploratory_single_capture_group_frozen_before_scoring",
+  "base_design_sha256": "0a0630b1ea34ccfcd535bbf60a20b22b55de7cd78fc425a13cd1bc061e6a0ebb",
+  "enrollment": {
+    "asset-841b9a54ea08bc7b077f": "citrus",
+    "asset-0708677df426b47f62ca": "silver",
+    "asset-7e1a0cbd7075291ce4b4": "blush",
+    "asset-677934691e228188c125": "citrus",
+    "asset-0d84dfb243a8abf74440": "citrus"
+  },
+  "excluded_enrollment": {
+    "asset-7d4a0145e4593fa383eb": "Same creator as the two gallery positives.",
+    "asset-6e0cf16e1947d4350a0d": "Potential creator alias shared with an inherited Air control."
+  },
+  "assets": [
+    {
+      "id": "neo-indigo",
+      "group": "kyu3-nagoya-neo-april18",
+      "creator": "kyu3",
+      "finish": "indigo",
+      "captured": "2026-04-18",
+      "credit": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Macbook_Neo_Indigo_No-TouchID_model_-_1.jpg/960px-Macbook_Neo_Indigo_No-TouchID_model_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macbook_Neo_Indigo_No-TouchID_model_-_1.jpg",
+      "commons_sha1": "dac3c00439c6395cce3bf04aded1ce346c877d51",
+      "source_sha256": "4932fbcb5cc44bbc5d5a72d478401741cb040e0daa21ee65b15de6d39e62a4d0",
+      "evidence": "Indigo no-Touch-ID device showing the chassis and keyboard in the Nagoya Apple Store."
+    },
+    {
+      "id": "neo-silver",
+      "group": "kyu3-nagoya-neo-april18",
+      "creator": "kyu3",
+      "finish": "silver",
+      "captured": "2026-04-18",
+      "credit": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Macbook_Neo_Silver_TouchID_model.jpg/960px-Macbook_Neo_Silver_TouchID_model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macbook_Neo_Silver_TouchID_model.jpg",
+      "commons_sha1": "968797f7b2ff7b81a38cac74eb55f4c6d49295dd",
+      "source_sha256": "2ec5b7bf79154001c2618762d703c61b4ace443ee7c71a87c5abea5e4e145fac",
+      "evidence": "Silver Touch-ID device in the same Nagoya Apple Store and visit, with closely matched viewpoint."
+    },
+    {
+      "id": "air-midnight",
+      "group": "kyu3-nagoya-air-july2022",
+      "creator": "kyu3",
+      "finish": "midnight",
+      "captured": "2022-07-30",
+      "credit": "KKPCW（Kyu3）",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/M2_Macbook_Air_Midnight_model_-_1.jpg/960px-M2_Macbook_Air_Midnight_model_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Midnight_model_-_1.jpg",
+      "commons_sha1": "ab5f4cb987e73ec0d487943b5f76280eebd42b51",
+      "source_sha256": "4f492637a600216383ca74e4039e6e3645445df4f00c77214b1e01a9cac70424",
+      "evidence": "Midnight M2 MacBook Air showing the chassis, notch and keyboard in a Nagoya retail setting. Same documented capture group as the existing Starlight Air. The current publisher version blurs the screen and the earlier version is hidden."
+    },
+    {
+      "id": "surface-laptop-go",
+      "group": "ckazemi-surface-go-july2022",
+      "creator": "ckazemi",
+      "finish": "platinum",
+      "captured": "2022-07-04",
+      "credit": "Ckazemi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_platinum_Microsoft_Surface_Laptop_Go.jpg/960px-A_platinum_Microsoft_Surface_Laptop_Go.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_platinum_Microsoft_Surface_Laptop_Go.jpg",
+      "commons_sha1": "00b6da41b5eb3651b447056de9cfb45948777f4d",
+      "source_sha256": "bae4467a1b6b95db193020f5d0d182822d24b790b8d3081656850b9b0ba29126",
+      "evidence": "Compact aluminum laptop with light gray keys, document on screen and front view."
+    },
+    {
+      "id": "surface-laptop-7",
+      "group": "strangeapparition-surface7-july2024",
+      "creator": "strangeapparition2011",
+      "finish": "platinum",
+      "captured": "2024-07-11",
+      "credit": "StrangeApparition2011",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Microsoft_Surface_Laptop_7.jpg/960px-Microsoft_Surface_Laptop_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Surface_Laptop_7.jpg",
+      "commons_sha1": "920bca82c0a1611cd9cbf4d309c37f5f7acfbf0e",
+      "source_sha256": "0c2d2c2260484d8b2346f3471d32bfc33f6b4448215705ad349adbfde4c28e0f",
+      "evidence": "Compact laptop with light gray keys photographed from an upper three-quarter view. The Windows start-up mark is visible."
+    }
+  ]
+}

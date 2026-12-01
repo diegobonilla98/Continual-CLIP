@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: The front grille is larger and more pronounced.\nA2: The rear wheel arches are more pronounced and angular.\nA3: The side mirrors are larger and more rounded.\nA4: The rear taillights are more prominent and rectangular.",
+    "seconds": 3.7429343000003428,
+    "new_tokens": 53
+  },
+  "permuted": {
+    "text": "A: A rectangular, boxy shape with a flat top and bottom.\nB: A more rounded, curved shape with a slightly sloped top and bottom.\nA: A large, rectangular, boxy shape with a flat top and bottom.\nB: A more rounded, curved shape with a slightly sloped top and bottom.\nA: A large, rectangular, boxy shape with a flat top and bottom.\nB: A more rounded, curved shape with a slightly sloped",
+    "seconds": 6.026732399999673,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Front grille, headlights, bumper.",
+    "seconds": 0.5180482999994638,
+    "new_tokens": 8
+  }
+}

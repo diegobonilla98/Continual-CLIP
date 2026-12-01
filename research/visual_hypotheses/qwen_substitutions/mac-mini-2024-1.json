@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the black logo with the white logo.",
+    "seconds": 1.1691043999999238,
+    "tokens": 10
+  },
+  "permuted": {
+    "text": "Replace the silver color of object B with the silver color of object A.",
+    "seconds": 1.5883824000002278,
+    "tokens": 16
+  }
+}

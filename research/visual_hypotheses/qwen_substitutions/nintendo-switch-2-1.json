@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the red and blue controllers with black controllers.",
+    "seconds": 1.2490867999995316,
+    "tokens": 11
+  },
+  "permuted": {
+    "text": "Replace the screen of B with the screen of A.",
+    "seconds": 1.3778709999996863,
+    "tokens": 12
+  }
+}

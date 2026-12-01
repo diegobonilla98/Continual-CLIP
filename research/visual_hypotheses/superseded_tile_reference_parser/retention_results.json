@@ -1,0 +1,182 @@
+{
+  "plan": "3c8c8040a98127d63ea9e80498ab2ee527d295a50f0e703ed72d81340c36db4e",
+  "source": "b50ae7043d4f7d482d85e658db5f97ae30331700c07472bf5e70fb0dda1217a1",
+  "models": {
+    "clip": {
+      "concepts": 17,
+      "successful_generated_registrations": 11,
+      "old_species_unchanged": 48,
+      "legacy_queries": 48,
+      "legacy_images": 1536,
+      "unscoped_raw_score_competition_on_birds": 0.0,
+      "unscoped_positive_explanation_score_on_birds": 1.0,
+      "original_relevance_judgments": 38,
+      "removed_relevant": 4,
+      "rank_replays": [
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        }
+      ],
+      "timing": {
+        "base_ms_p50_p95": [
+          12.05504999961704,
+          15.432749999717998
+        ],
+        "compiled_ms_p50_p95": [
+          11.916399999790883,
+          15.335800000457311
+        ],
+        "paired_delta_ms_p50_p95": [
+          0.09090000048672664,
+          1.9977750005182315
+        ]
+      },
+      "compiled_bytes_per_concept": 2048
+    },
+    "siglip": {
+      "concepts": 17,
+      "successful_generated_registrations": 11,
+      "old_species_unchanged": 48,
+      "legacy_queries": 48,
+      "legacy_images": 1536,
+      "unscoped_raw_score_competition_on_birds": 0.13216145833333334,
+      "unscoped_positive_explanation_score_on_birds": 1.0,
+      "original_relevance_judgments": 38,
+      "removed_relevant": 4,
+      "rank_replays": [
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        },
+        {
+          "rank_changes_on_protected": 0,
+          "ap_losses_on_unprotected": 0,
+          "older_query_checks": 136,
+          "alias_failures": 0
+        }
+      ],
+      "timing": {
+        "base_ms_p50_p95": [
+          16.23364999977639,
+          18.898524999485744
+        ],
+        "compiled_ms_p50_p95": [
+          17.311950000475917,
+          18.856575000199882
+        ],
+        "paired_delta_ms_p50_p95": [
+          0.17969999953493243,
+          4.705125000100452
+        ]
+      },
+      "compiled_bytes_per_concept": 3072
+    }
+  }
+}

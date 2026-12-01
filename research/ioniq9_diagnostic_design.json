@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "status": "exploratory_single_review",
+  "target": "Hyundai Ioniq 9",
+  "revealed": "2024-11-20",
+  "reveal_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-redefines-ev-mobility-with-ioniq-9-electric-suv-big-on-space-%E2%80%93-bigger-on-innovation-0000000870",
+  "production_reference": {
+    "date": "2024-11-20",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-redefines-ev-mobility-with-ioniq-9-electric-suv-big-on-space-%E2%80%93-bigger-on-innovation-0000000870"
+  },
+  "scope": "Production Ioniq 9 exterior. Exclude the SEVEN concept and other Ioniq models.",
+  "design_notes": [
+    "One reviewer screened visible identity and source records before scoring. Group IDs refer to provisional capture sessions.",
+    "Use two held-out target groups and a fixed gallery of four close controls. Average all eligible 1-, 3- and 5-shot choices inside each split. Gallery splits share photos.",
+    "Photographer credit can repeat across dates and events. Auto show editions, time and documented locations support source grouping.",
+    "Both original RGB and grayscale images are scored. Grayscale preserves license-plate text, event graphics and foreground layout.",
+    "Prompts were drafted before scoring these identities. The weight and kernel beta are fixed at the existing demonstration values."
+  ],
+  "prompts": {
+    "real_name": "a photo of a Hyundai Ioniq 9",
+    "coarse": "a photo of a Hyundai electric SUV",
+    "detailed": "a photo of a long three-row Hyundai electric SUV with a smooth curved roof, slim full-width pixel lights at the front and tall vertical pixel tail lights at the rear corners",
+    "attributes": [
+      "a photo of a long three-row Hyundai electric SUV with a curved roofline",
+      "a photo of a Hyundai electric SUV with a slim full-width row of square front lights",
+      "a photo of a Hyundai electric SUV with tall vertical pixel tail lights at both rear corners"
+    ]
+  },
+  "exclusions": {
+    "asset-2769a812bdc26befc8fa": "The file title and photographed rear indicate Ioniq 9, but the original description names Ioniq 5 N Line. Exclude the conflicting record.",
+    "asset-acaac17ce332a5add97c": "The other New York International Auto Show photo, retained outside the diagnostic to avoid cross-role event overlap.",
+    "asset-21ce15421a6c8aa51785": "Event context remains uncertain. The coverage already includes documented show, dealer and street groups."
+  },
+  "photos": [
+    {
+      "id": "asset-35e82ac495dcd617fec5",
+      "sha256": "35e82ac495dcd617fec5d95f09e697ccc440e67aa585732b20b03d869728a5d2",
+      "date": "2026-03-28",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_9.jpg",
+      "role": "positive",
+      "group": "towne-hyundai-march2026",
+      "evidence": "Original Denville dealer photo. The file page links a derivative crop, which stays outside the test."
+    },
+    {
+      "id": "asset-d3f9351df02fe01b95d5",
+      "sha256": "d3f9351df02fe01b95d53b657a40fa45363c5f94d9071ea77ef86306826eeede",
+      "date": "2025-10-17",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_9_au_salon_auto_Lanaudi%C3%A8re_2025.jpg",
+      "role": "positive",
+      "group": "lanaudiere-auto-show-2025",
+      "evidence": "Own work at Salon auto Lanaudiere, Quebec. Production Ioniq 9 from the front."
+    },
+    {
+      "id": "asset-87c851a1a4ac9b11ea67",
+      "sha256": "87c851a1a4ac9b11ea67f2290e20883955bb84b9164cc30dafca15a5e71965e6",
+      "date": "2025-07-10",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_ioniq_9_1.jpg",
+      "role": "positive",
+      "group": "calreyn-ioniq9-july2025",
+      "evidence": "Own work in July, shown at an outdoor display with a green body and a clear front flank."
+    },
+    {
+      "id": "asset-0fa623f49abcbdb63911",
+      "sha256": "0fa623f49abcbdb639113417cc4dc97f8e06150199cc987463551dd0f81f22b9",
+      "date": "2025-02-24",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_AWD_Calligraphy_ME1_Nocturne_Gray_Metallic_(2).jpg",
+      "role": "positive",
+      "group": "goyang-motorstudio-february2025",
+      "evidence": "Own work at Hyundai Motorstudio Goyang, with a visible Ioniq 9 front and an accessory roof rack."
+    },
+    {
+      "id": "asset-399c547dbe7b4f329c37",
+      "sha256": "399c547dbe7b4f329c370d80505fb1a093987b16e5ca4ac431a3ca1be593b5e8",
+      "date": "2025-09-07",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_IONIQ_9_Preferred_AWD%2B_Ultimate_Calligraphy_Package_in_Celadon_Grey,_front_right,_2025-09-07.jpg",
+      "role": "positive",
+      "group": "sault-ste-marie-september2025",
+      "evidence": "Own work in Sault Ste. Marie, showing the front and flank in a parking area."
+    },
+    {
+      "id": "asset-68663f739cee668af608",
+      "sha256": "68663f739cee668af60884ceef3562c9f45b7513390ffa5aad64259baec95486",
+      "date": "2025-11-01",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_001.jpg",
+      "role": "positive",
+      "group": "justanothercar-ioniq9-november2025",
+      "evidence": "Own-work Ioniq 9 street capture in November. The file shows a white model from the front and side."
+    },
+    {
+      "id": "asset-ef6f11514961cb15c1ab",
+      "sha256": "ef6f11514961cb15c1ab796e0bb1907f52edd9a9c03732b6d9c53c32a5a57d29",
+      "date": "2025-04-25",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Ioniq_9,_rear_NYIAS_2025.jpg",
+      "role": "positive",
+      "group": "nyias-2025",
+      "evidence": "Rear Ioniq 9 by Kevauto at the Javits Center in April. Only one representative from the New York auto show."
+    },
+    {
+      "id": "asset-ee8c1ab439cf2cec39e3",
+      "sha256": "ee8c1ab439cf2cec39e300dbdef0d9684d417468dd245d47a3423bf854ba5776",
+      "date": "2026-02-01",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_IONIQ_9_155734.jpg",
+      "role": "positive",
+      "group": "neu-ulm-dealer-february2026",
+      "evidence": "Own work at a dealer in Neu-Ulm. Its outdoor rear three-quarter view differs from the New York show."
+    },
+    {
+      "id": "asset-ae9c60b81bebf8d73e5e",
+      "sha256": "ae9c60b81bebf8d73e5e121722d66fc64947d57bfcf2e53dafa55dd5be8610e1",
+      "date": "2025-06-19",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26_Hyundai_Ioniq_9_Performance_Calligraphy.jpg",
+      "role": "positive",
+      "group": "earnhardt-san-tan-june2025",
+      "evidence": "Own-work dealer photo at Earnhardt San Tan Hyundai in Gilbert, Arizona. Clear blue production Calligraphy front and side."
+    },
+    {
+      "id": "asset-e43ee45124d464228ea7",
+      "sha256": "e43ee45124d464228ea749ad8a9629a01645c218eca86437a014e73f49f3635f",
+      "date": "2024-03-03",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Kia_EV9_1.jpg",
+      "role": "control",
+      "group": "benespit-ev9-march2024",
+      "evidence": "Own work from March 2024, a white EV9 charging in an outdoor parking area."
+    },
+    {
+      "id": "asset-6da4abeda76b6d56d0fb",
+      "sha256": "6da4abeda76b6d56d0fb2df378b951e146a34def642c778f389fe21958e351be",
+      "date": "2023-09-06",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kia_EV9_IAA_2023_1X7A0696.jpg",
+      "role": "control",
+      "group": "iaa-2023-kia-ev9",
+      "evidence": "Own work at IAA 2023. EV9 rear body and tail lights make this a rear-view match for the target."
+    },
+    {
+      "id": "asset-4ef2b7c1c4a8a6e4360d",
+      "sha256": "4ef2b7c1c4a8a6e4360de4e787262ced3e272949b1258d7b0fc41efcad1e757f",
+      "date": "2022-09-15",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Signature_Long_Range,_GIIAS,_Grand_City,_Central_Surabaya.jpg",
+      "role": "control",
+      "group": "giias-surabaya-2022",
+      "evidence": "Original photo of an Ioniq 5 at the GIIAS Surabaya automobile exhibition."
+    },
+    {
+      "id": "asset-03b81ee293fe5c939b37",
+      "sha256": "03b81ee293fe5c939b37c78602d2bd38acd0ea246ddf29402537063e9b313563",
+      "date": "2021-12-01",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_(2021,_Weymouth,_UK_-_side_%26_rear).jpg",
+      "role": "control",
+      "group": "andrew-bone-ioniq5-december2021",
+      "evidence": "Photo credited to Andrew Bone and traceable to his Flickr original, showing the Ioniq 5 from the rear."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "manifest": "6d372fef489e970863c6efb65ad6c01b8705dc888c1cc32e915ba32655859fbd",
+  "unique_source_sha256": 1536,
+  "verified_against_release": {
+    "train": 1024,
+    "test": 256,
+    "birds": 256
+  }
+}

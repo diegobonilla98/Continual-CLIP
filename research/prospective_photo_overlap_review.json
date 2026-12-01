@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "automatic_report_sha256": "663e5f1447ac7b7f3865f30245ff5f4cfcca171784747308e4e53936120280e5",
+  "scope": "Organizer inspection of all geometric registrations in the frozen 23-identity pilot snapshot. This check assesses photographic reuse and supplies no independent relevance judgments.",
+  "findings": [
+    {
+      "photos": [
+        "photo-d12adce6497a04cf1a0b1f78",
+        "photo-dadcbd2cdb4792e02d4f73ee"
+      ],
+      "sha256": [
+        "d12adce6497a04cf1a0b1f78cb66b4cee9e540edc18579ea1b33b60cd74095b6",
+        "dadcbd2cdb4792e02d4f73eefc7f2e1f0bb28d63ffe5f162b19d589e85d43725"
+      ],
+      "distinct_capture_evidence": "Two overhead Pico 2 photos in different orientations and settings. The gallery board is plugged into USB and the colored surface, connector highlights and shadows differ.",
+      "same_physical_unit": "unverified"
+    },
+    {
+      "photos": [
+        "photo-d12adce6497a04cf1a0b1f78",
+        "photo-c32a798dc9b361ac53576365"
+      ],
+      "sha256": [
+        "d12adce6497a04cf1a0b1f78cb66b4cee9e540edc18579ea1b33b60cd74095b6",
+        "c32a798dc9b361ac535763652a40ac284c88defecac8c604c8ecc741afb017fa"
+      ],
+      "distinct_capture_evidence": "The enrollment board is bare. The other photo depicts a board installed in a breadboard, with soldered header pins and wiring across the photographed chip area.",
+      "same_physical_unit": "unverified"
+    },
+    {
+      "photos": [
+        "photo-d12adce6497a04cf1a0b1f78",
+        "photo-b9f1a6cb7969e57656d286d4"
+      ],
+      "sha256": [
+        "d12adce6497a04cf1a0b1f78cb66b4cee9e540edc18579ea1b33b60cd74095b6",
+        "b9f1a6cb7969e57656d286d4717d6d6c191719bc6fb160c993c27e7c12aa70b7"
+      ],
+      "distinct_capture_evidence": "Two generations share pads and board dimensions. The gallery photo shows the oblique first-generation Pico and its 2020 marking.",
+      "same_physical_unit": "different models"
+    },
+    {
+      "photos": [
+        "photo-ab9227887d23ea67289db5b3",
+        "photo-dadcbd2cdb4792e02d4f73ee"
+      ],
+      "sha256": [
+        "ab9227887d23ea67289db5b3fb782615b142e3eea655c118f090be301d27ed24",
+        "dadcbd2cdb4792e02d4f73eefc7f2e1f0bb28d63ffe5f162b19d589e85d43725"
+      ],
+      "distinct_capture_evidence": "The enrollment board has a free USB socket. The gallery photo has a plugged USB cable, a different background and different shadows.",
+      "same_physical_unit": "unverified"
+    },
+    {
+      "photos": [
+        "photo-ab9227887d23ea67289db5b3",
+        "photo-c32a798dc9b361ac53576365"
+      ],
+      "sha256": [
+        "ab9227887d23ea67289db5b3fb782615b142e3eea655c118f090be301d27ed24",
+        "c32a798dc9b361ac535763652a40ac284c88defecac8c604c8ecc741afb017fa"
+      ],
+      "distinct_capture_evidence": "The gallery board is installed in a breadboard and partly occluded by jumper leads. The enrollment view shows a bare board photographed at a different scale and in another setting.",
+      "same_physical_unit": "unverified"
+    }
+  ]
+}

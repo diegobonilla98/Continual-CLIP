@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A: A sleek, modern design with a low, wide stance and a long hood.\nB: A more traditional, boxy design with a higher, narrower stance and a shorter hood.\nA: A large, angular rear end with a prominent taillight.\nB: A more rounded, smooth rear end with a smaller taillight.\nA: A large, prominent rear diffuser.\nB: A smaller, less prominent rear diffuser.",
+    "seconds": 7.292854899999838,
+    "new_tokens": 91
+  },
+  "permuted": {
+    "text": "A 1: Slender, sleek design with a low, wide stance.\nA 2: Wide, muscular design with a high, wide stance.\nA 3: Sharp, angular design with a low, wide stance.\nA 4: Smooth, flowing design with a low, wide stance.",
+    "seconds": 3.831409100000201,
+    "new_tokens": 62
+  },
+  "positive_only": {
+    "text": "Red, sedan, black roof",
+    "seconds": 0.6794902999999977,
+    "new_tokens": 7
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "taught": {
+    "text": "A1: Different color | A2: Different shape\nA3: Different size | A4: Different angle",
+    "seconds": 2.029231299999992,
+    "new_tokens": 24
+  },
+  "permuted": {
+    "text": "A1: The front grille is larger and more pronounced on A1 compared to A2.\nA2: The front bumper is more aggressive and angular on A1 compared to A2.\nA3: The side mirrors are larger and more rounded on A3 compared to A4.\nA4: The rear lights are more angular and elongated on A4 compared to A3.\nB1: The front bumper is more pronounced and angular on B1 compared to B4.",
+    "seconds": 8.021285499999976,
+    "new_tokens": 96
+  },
+  "positive_only": {
+    "text": "Green body, white roof, black trim.",
+    "seconds": 1.0943099999994956,
+    "new_tokens": 10
+  }
+}

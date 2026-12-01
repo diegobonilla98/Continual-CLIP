@@ -1,0 +1,12 @@
+{
+  "taught": {
+    "text": "Replace the camera on the top of object B with a camera on the bottom of object A.",
+    "seconds": 2.028479500000685,
+    "tokens": 20
+  },
+  "permuted": {
+    "text": "Replace the wheels on object B with four wheels.",
+    "seconds": 1.340416600000026,
+    "tokens": 11
+  }
+}

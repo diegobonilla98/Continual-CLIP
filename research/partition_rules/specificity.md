@@ -1,0 +1,7 @@
+# Specificity audit
+
+This exploratory audit follows inspection of both natural cohorts. Freeze the fresh cohort and its balanced teaching draws. Count whole species with both equal-color and different-color gallery photos before calculating model results. Compare the learned equality rule within each of those species by tie-aware paired AUC, averaged over species and teaching draws. A constant species-specific score earns 0.5. This eliminates fixed species identity alone; other image-level correlates remain.
+
+Compare four crown/breast phrase vectors against four wing/tail and four beak/leg phrases with identical color contrasts and assignments. Compare 64 random orientations of the crown/breast phrase residuals preserving the full Gram matrix and their projections onto the common mean direction. Report the 95th percentile of null means as a descriptive control. Reindex all four phrase columns with the same permutation at enrollment and test and verify predictions. Check the range of cell-macro effects after excluding each rare support photograph. Exact identification of the English names of latent cells cannot follow from a learner invariant to their permutation.
+
+Count species with both off-diagonal cells to expose the limits on testing role reversal from natural data. Gallery outcomes are annotations on different photographs. Neither the within-species measure nor the wrong-part prompt comparison intervenes on the physical plumage.
