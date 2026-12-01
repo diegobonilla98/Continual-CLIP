@@ -1,0 +1,3 @@
+# Competition across program lengths
+
+After the four-sector study, append all 7,776 five-sector programs to the persistent store. Test the original 1,296 four-sector classes against all 9,072 programs, and test 256 five-sector classes chosen by a fixed random seed on all four independent 2024 driver banks. Include every older class when measuring displacement. The original degree-three scorer normalizes each tensor level separately. Report unchanged state and expanded-catalog accuracy separately, including the fraction of previously correct outputs displaced. These test sequences are spliced telemetry, with six enrolled atoms and supplied composition. Positive results do not count as thousands of independently acquired natural concepts.
