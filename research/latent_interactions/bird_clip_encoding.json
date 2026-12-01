@@ -1,0 +1,23 @@
+{
+  "feature_sha256": "5796fa6aaec47744c264131ada7636350ca30d443fca2214c464df5c7e178a8f",
+  "space": {
+    "model": "openai/clip-vit-base-patch32",
+    "weights_revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+    "processor_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "dimension": 512,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "photos": 2118,
+  "seconds": 52.13221909999993,
+  "device": "cuda",
+  "source": "06169dc35b10fc1bbcc420020264184cb63115a89fd12b7856ac20cf2840d264",
+  "manifests": {
+    "natural_manifest": "3bc2ba87f1d74b970c6261e61af17d477435ef2dd9761628e12b6cfb7d8696ee",
+    "assignment_manifest": "10c36d4d3f75af86c476561c86a5dae2c651117038b574023842c3b4770107e0"
+  }
+}

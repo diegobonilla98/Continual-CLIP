@@ -1,0 +1,12 @@
+{
+  "result_sha256": {
+    "bird_results.json": "2649479d864400fcd16cd359bbaae692017514239c0077e36829629c37c8cf70",
+    "product_results.json": "f52c9307ebe08447ee57484e7cc52d0091454d42cf42265dba49d1bef6478ad6",
+    "reserve_results.json": "cdf93ff371ccacf9d44165ded0de31b8af1c4b2127835952ebffdf1cafe37827",
+    "layer_results.json": "d4734ebe452cf487b2f365caaf95581a1a087a027c98ffbf2eee063f9ba4f979"
+  },
+  "original_teaching_draws": 64,
+  "fresh_files": 866,
+  "group_separation": true,
+  "exact_factorization_and_additive_null": true
+}

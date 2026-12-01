@@ -1,0 +1,23 @@
+{
+  "feature_sha256": "be2204ddc3ea7b11e88ed334697ee6fe7777d2f65b8b191d10232f85a824d84a",
+  "space": {
+    "model": "google/siglip-base-patch16-224",
+    "weights_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "processor_revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+    "dimension": 768,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "photos": 2118,
+  "seconds": 58.6899011000005,
+  "device": "cuda",
+  "source": "06169dc35b10fc1bbcc420020264184cb63115a89fd12b7856ac20cf2840d264",
+  "manifests": {
+    "natural_manifest": "3bc2ba87f1d74b970c6261e61af17d477435ef2dd9761628e12b6cfb7d8696ee",
+    "assignment_manifest": "10c36d4d3f75af86c476561c86a5dae2c651117038b574023842c3b4770107e0"
+  }
+}

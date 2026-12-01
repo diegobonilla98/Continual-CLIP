@@ -1,0 +1,3 @@
+# Transfer to an independent product reserve
+
+Specified after the staged product comparison. Apply the fixed spatial descriptors to the six previously acquired BYD BD11 reserve photos. Use only the historical product supports and sibling groups for enrollment. Reuse the earlier bus crop coordinates. Compare RGB full, grayscale full, hand-boxed vehicle and grayscale vehicle. Record pairwise and same-outing accuracy against the five-positive global centroid and matched slot scrambling. One matched outing and six photos allow an independent capture check for one identity. They cannot establish across-concept generalization.
