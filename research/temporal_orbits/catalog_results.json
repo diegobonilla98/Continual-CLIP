@@ -1,0 +1,230 @@
+{
+  "classes": 1296,
+  "build_seconds": 0.03806540000005043,
+  "max_abba_baab_coordinate_gaps": [
+    1.1102230246251565e-16,
+    1.1102230246251565e-16,
+    0.023951725352806243
+  ],
+  "min_abba_baab_coordinate_gaps": [
+    0.0,
+    2.7755575615628914e-17,
+    0.007490081333707113
+  ],
+  "catalog_bytes": {
+    "level_1": 93312,
+    "level_2": 933120,
+    "level_3": 8491392,
+    "ordered_template": 4478976
+  },
+  "drivers": {
+    "4": {
+      "atoms": [
+        "miami_9507_4_8_0",
+        "miami_9507_4_8_1",
+        "miami_9507_4_8_2",
+        "vegas_9644_4_8_0",
+        "vegas_9644_4_8_1",
+        "vegas_9644_4_8_2"
+      ],
+      "methods": {
+        "level_1": {
+          "all": 0.08873456790123457,
+          "same_inventory": 0.09722222222222222,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 0.8125,
+            "256": 0.35659722222222223,
+            "1296": 0.08463541666666666
+          }
+        },
+        "level_2": {
+          "all": 0.9344135802469136,
+          "same_inventory": 0.9876543209876543,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 0.96875,
+            "1296": 0.9375
+          }
+        },
+        "level_3": {
+          "all": 0.9814814814814815,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        },
+        "ordered_template": {
+          "all": 1.0,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        }
+      }
+    },
+    "16": {
+      "atoms": [
+        "miami_9507_16_8_0",
+        "miami_9507_16_8_1",
+        "miami_9507_16_8_2",
+        "vegas_9644_16_8_0",
+        "vegas_9644_16_8_1",
+        "vegas_9644_16_8_2"
+      ],
+      "methods": {
+        "level_1": {
+          "all": 0.0933641975308642,
+          "same_inventory": 0.09722222222222222,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 0.84375,
+            "256": 0.3784722222222222,
+            "1296": 0.08984375
+          }
+        },
+        "level_2": {
+          "all": 0.9753086419753086,
+          "same_inventory": 0.9822530864197531,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 0.96875
+          }
+        },
+        "level_3": {
+          "all": 0.9969135802469136,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        },
+        "ordered_template": {
+          "all": 0.9945987654320988,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        }
+      }
+    },
+    "63": {
+      "atoms": [
+        "miami_9507_63_8_0",
+        "miami_9507_63_8_1",
+        "miami_9507_63_8_2",
+        "vegas_9644_63_8_0",
+        "vegas_9644_63_8_1",
+        "vegas_9644_63_8_2"
+      ],
+      "methods": {
+        "level_1": {
+          "all": 0.08719135802469136,
+          "same_inventory": 0.09722222222222222,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 0.8125,
+            "256": 0.35659722222222223,
+            "1296": 0.08463541666666666
+          }
+        },
+        "level_2": {
+          "all": 0.9320987654320988,
+          "same_inventory": 0.9853395061728395,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 0.96875,
+            "1296": 0.9375
+          }
+        },
+        "level_3": {
+          "all": 0.970679012345679,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        },
+        "ordered_template": {
+          "all": 1.0,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        }
+      }
+    },
+    "81": {
+      "atoms": [
+        "miami_9507_81_8_0",
+        "miami_9507_81_8_1",
+        "miami_9507_81_8_2",
+        "vegas_9644_81_8_0",
+        "vegas_9644_81_8_1",
+        "vegas_9644_81_8_2"
+      ],
+      "methods": {
+        "level_1": {
+          "all": 0.09027777777777778,
+          "same_inventory": 0.09722222222222222,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 0.8125,
+            "256": 0.35659722222222223,
+            "1296": 0.08203125
+          }
+        },
+        "level_2": {
+          "all": 0.9621913580246914,
+          "same_inventory": 0.9845679012345679,
+          "collision": 0.5,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 0.96875,
+            "1296": 0.953125
+          }
+        },
+        "level_3": {
+          "all": 0.9915123456790124,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        },
+        "ordered_template": {
+          "all": 1.0,
+          "same_inventory": 1.0,
+          "collision": 1.0,
+          "first_32_as_catalog_grows": {
+            "32": 1.0,
+            "256": 1.0,
+            "1296": 1.0
+          }
+        }
+      }
+    }
+  }
+}

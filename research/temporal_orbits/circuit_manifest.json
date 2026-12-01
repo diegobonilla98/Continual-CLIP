@@ -1,0 +1,1614 @@
+{
+  "sources": {
+    "11f87c6ed2f00e5506cfe669e98801100bc1bb7f7e9f6f35f332ca5b23aafbb7": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 1
+      },
+      "sha256": "80902000a903ad15b2b89f92bdce849aa9ef491a152b1951fa41a9c80b911d6e"
+    },
+    "0cb7af5dcb5728edc85cbe91b24bb8aedd35bc77b056df5fac0cd0c7a6cb2b7e": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 1,
+        "date>": "2023-11-19T06:20:08.757000+00:00",
+        "date<": "2023-11-19T06:20:39.790000+00:00"
+      },
+      "sha256": "adc577d65969abcc9e93d587746532309367c80cf6b0101acef58f0649786ab9"
+    },
+    "c433ddb49afe1491f877ae2fa1bcf733de525739113021669ca54d082de48b08": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 14
+      },
+      "sha256": "85733ccfe305fabfffc43e5ae602bab7bc400caf880842e126b18bb02c263901"
+    },
+    "05a16a360ab636b9da757ba4b6c5b90876671db34f5435798a2a93ce90e4d848": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 14,
+        "date>": "2023-11-19T06:20:51.276000+00:00",
+        "date<": "2023-11-19T06:21:27.326000+00:00"
+      },
+      "sha256": "db6b31d5f3ef5db42382f8fbe1c52421b9d0d155058dc0b94c6cd4728f8b3101"
+    },
+    "cb1c4380a9e4aa9400fa7f7d78281f436ff1b8035a9b00cb34c85e1665847e97": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 44
+      },
+      "sha256": "d226d9adcf1e61c38dbcd1d1b0972c5ace0a9c9b8c21dc546cbbf77beb32a1a2"
+    },
+    "ee7daf69adeb6c55ae2ab7649bed9bf17f36003f2417f592cf3ff2e6ddcfacad": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9189,
+        "driver_number": 44,
+        "date>": "2023-11-19T06:21:21.355000+00:00",
+        "date<": "2023-11-19T06:22:00.711000+00:00"
+      },
+      "sha256": "d96467d3d0104375a44a3bad9346e31ff083ff068d2611671fe9e658cffdf127"
+    },
+    "25fe5d657858041830cfc32a13d39ae3038ba63a5717b4c55dfc126e5c3dc7fc": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 4
+      },
+      "sha256": "eede8286fc4d2710791056d328aa1b0a3e0e34466df0d47653acba3a454a09f9"
+    },
+    "717e9fba70e26d7252544781b3981f0df7499a54a8180283fa28005a2a849f23": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 4,
+        "date>": "2024-11-24T06:15:22.531000+00:00",
+        "date<": "2024-11-24T06:18:08.305000+00:00"
+      },
+      "sha256": "06648e01ee513b64384fdd81a8139fe0c8329fc5cbf58bf957071522f1ee0ba8"
+    },
+    "f8c1107eb55cb669afc217246c3623b09d203383938adc5cf1fe8ce0794c13f1": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 4,
+        "date>": "2024-11-24T06:28:58.574000+00:00",
+        "date<": "2024-11-24T06:31:41.812000+00:00"
+      },
+      "sha256": "02be7e0086d8e3150f7c99446991f86a41b0298d111f5161265fb78592493d3e"
+    },
+    "89f5ad39eaa5eb8782c0d5ebea6dcb20bc99c5e0c206a20f6151a13d3bf304ed": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 4,
+        "date>": "2024-11-24T06:42:06.234000+00:00",
+        "date<": "2024-11-24T06:44:48.506000+00:00"
+      },
+      "sha256": "e0e08d6ff332ae01bec443948ab8b8079ed3f63d82387f8b7d82a250179e5e44"
+    },
+    "73287926d036ec12c88ea14042dde3eb66c3e25dd5028e65d609a80b58b9f333": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 16
+      },
+      "sha256": "a2648af359a1b35fe0dbee9e649ee51f1ebe415d3ff7757c9cf401ddd1aad8c0"
+    },
+    "18839117559afc65938ed08525a3c0ae84c305282a110821959278d88fa4e6fd": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 16,
+        "date>": "2024-11-24T06:15:17.382000+00:00",
+        "date<": "2024-11-24T06:18:05.970000+00:00"
+      },
+      "sha256": "33ea8c4c440fa188e2e0c784f74efdb582f466a605a87ef425a5365fc4dff5ab"
+    },
+    "1e5cc2ac0d03f081426791456b149bff32a52112f9f0d15c58d06e2fa0167123": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 16,
+        "date>": "2024-11-24T06:28:56.753000+00:00",
+        "date<": "2024-11-24T06:31:39.915000+00:00"
+      },
+      "sha256": "fc1883c7c8c5fb20c1e2332b3e91bb35c3f461a522fe0b5a4cfb2add1bf5b191"
+    },
+    "4561b62668ae47788cade97cd4ec5925df631e240c0dc90ac89de4a46faf458f": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 16,
+        "date>": "2024-11-24T06:42:00.040000+00:00",
+        "date<": "2024-11-24T06:44:40.157000+00:00"
+      },
+      "sha256": "34b10a83bf86a6d6895b0611fe2e96a6a737ae8eed50db7d135799e97fc71c6a"
+    },
+    "21a3037608ae6cf74e9de11fc633e63591af45cd42a65a29717e628a0fef9f0c": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 63
+      },
+      "sha256": "db326a2f5334156b2bd3b560dc804e186e452e8bcfc11c358f93cca93afa34f3"
+    },
+    "b0052f28c574d5c0a40f77320a8b59a7c690194923d2edbeb02251f35e0a6749": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 63,
+        "date>": "2024-11-24T06:15:14.368000+00:00",
+        "date<": "2024-11-24T06:17:56.174000+00:00"
+      },
+      "sha256": "41425f11b2a149f26f8554e66b1b618cb8d9ae09bc436efb94a0d8a5b5428a7b"
+    },
+    "063e62cb8c35cf60c168997430061cf1b812408887864f0c438ed66e23bf2225": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 63,
+        "date>": "2024-11-24T06:28:43.764000+00:00",
+        "date<": "2024-11-24T06:31:24.614000+00:00"
+      },
+      "sha256": "9285c46a9b8ba0e203e843d18d508cd4761ff8f89b02aadff69925095f40b249"
+    },
+    "39f0f04ff55857db4ed8089661208666c031bc858b5ca30298b279a39d11c0be": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 63,
+        "date>": "2024-11-24T06:41:45.867000+00:00",
+        "date<": "2024-11-24T06:44:26.234000+00:00"
+      },
+      "sha256": "45f93f7c3202f0c6642fb11079b2008ce044d48832cb902f48444eebeec013a8"
+    },
+    "038fac27b59248d9107de65cf7dc5d7cf0fb6bf9185e4f9cbdb5374bc3bad990": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 81
+      },
+      "sha256": "0a21a67a35535c4c8295df4c1931b84832a6b8810a1c884ea6cf1972f5782bc8"
+    },
+    "75612867727e128c50f549dc4c52dd60899ff350cdb7303a013a31c15fcd3a33": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 81,
+        "date>": "2024-11-24T06:15:25.002000+00:00",
+        "date<": "2024-11-24T06:18:11.565000+00:00"
+      },
+      "sha256": "90d6ad6c04abbe50bf2eaf9bfb090360236460ea3017ad9250694193a0c0957e"
+    },
+    "ea59a2465eb6e905bc45663251ca9cd46e09acda811f0c760dbe4578b17c2bb5": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 81,
+        "date>": "2024-11-24T06:29:07.142000+00:00",
+        "date<": "2024-11-24T06:31:51.415000+00:00"
+      },
+      "sha256": "272dc21c049875653de0d83c7bebb79d1e372c4072b2ca4b9f6ae1d3db4086b4"
+    },
+    "a1aa3359983c8369437a2e02abb4dd751681fd76e1934e25effc2fb06a22be18": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9644,
+        "driver_number": 81,
+        "date>": "2024-11-24T06:42:17.452000+00:00",
+        "date<": "2024-11-24T06:45:01.382000+00:00"
+      },
+      "sha256": "b70a4991cf0031191a8891e8b06f7e5d4edba8144605061cfb18cf82b129d04d"
+    },
+    "4f89ca62987c6648e8912cf58874d440d057eb822202bb9066da47e5ebfab78b": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 1
+      },
+      "sha256": "51a7b0c97c1a7f7f3bce0f795dd2f3e782a2c69e242d846c1e28acd022a50618"
+    },
+    "c3bda5ee8f42abd9b8485be342b6763333196612f04a8e3ba546a5f3c0b3c59d": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 1,
+        "date>": "2023-05-07T19:44:48.191000+00:00",
+        "date<": "2023-05-07T19:45:22.387000+00:00"
+      },
+      "sha256": "6fc929f419994e651b177dd4cd07a814b7dbc9db27beb66f87b598a29d29650b"
+    },
+    "e65131764fd0bf3de0a84d4e01c7e0938448433720ea785b9f33f9d9442d24fa": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 14
+      },
+      "sha256": "d85743ad8e2607ff20d2fed53b71916055185e56f425acee94834a51f5652bee"
+    },
+    "1339c058cd8febd6d0c5b6bef2d7f09a0fbb9b322efaf1ebf5cc8e0cdf1cc503": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 14,
+        "date>": "2023-05-07T19:45:16.749000+00:00",
+        "date<": "2023-05-07T19:45:53.928000+00:00"
+      },
+      "sha256": "2e35ebc3ee0a9fba9c85eb9d839f832990b3764a9615847567f721262b5897bc"
+    },
+    "e6a2905b3653ae18815374af961b66ee62bbdfbb9ef03595c07fc062fa039e95": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 44
+      },
+      "sha256": "d96834c25b5d202ec1341189e67d1edf7b041142cd8cb56e36af772b0e506d7a"
+    },
+    "4740ea14a8cd07ba84303c1dc06136e215e597335ee252172257377292e16b95": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9078,
+        "driver_number": 44,
+        "date>": "2023-05-07T19:46:03.852000+00:00",
+        "date<": "2023-05-07T19:46:31.915000+00:00"
+      },
+      "sha256": "51302ec632507072c5ad67134cdc33ec0e8a462d2f3108f20d5edc8353e234a6"
+    },
+    "9dc8c9a2d2cc350a6447bf890ac1054697822f68233ad83b0fdc7b6e4385ff39": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 4
+      },
+      "sha256": "6ba7bdbcbc2a49da6077f24917c4566f904cd9a1931bc24204fd62e2d01ec664"
+    },
+    "04f6cbb9644a49c3554ba116e286c5c887c09f0232c0596d2e8927c6f8022265": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 4,
+        "date>": "2024-05-05T20:14:23.264000+00:00",
+        "date<": "2024-05-05T20:17:05.691000+00:00"
+      },
+      "sha256": "289d51b3a2a141e175045624b8c95cefb2fcd3e0057866d3fb39a70da1d4f1f4"
+    },
+    "596e859a744f736d77779157506c0197c093fd2a65a6f151bc4cfa78916704c1": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 4,
+        "date>": "2024-05-05T20:26:50.651000+00:00",
+        "date<": "2024-05-05T20:29:33.071000+00:00"
+      },
+      "sha256": "9ea5386195d17b8ccc3eaa3668070797fa72931b02287362ec2742ac7ee8b027"
+    },
+    "e0e1eab72489b9da9550b31a4bf0710e73f3bfc995316260debd5dff20fb5011": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 4,
+        "date>": "2024-05-05T20:39:26.964000+00:00",
+        "date<": "2024-05-05T20:42:07.234000+00:00"
+      },
+      "sha256": "8186fd84909c1c2f868b9a99b146023f37b4c9fe082e935752787b60d2e0bb97"
+    },
+    "54ede21d1228c240584b6774e62cffe7fc1e2c0369793b026d251b80a2e176a7": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 16
+      },
+      "sha256": "69018e0b5245f012670a64536fbeddd146bb73bf53b75d07b6ae18d5fc659c8b"
+    },
+    "7ce8d20b8b3617ee3ffc55cd610d76c1a2d07f0cb1b65f54fa52f07815789b5a": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 16,
+        "date>": "2024-05-05T20:14:19.372000+00:00",
+        "date<": "2024-05-05T20:17:01.744000+00:00"
+      },
+      "sha256": "8ca43b9788fe420ec98839fe46abf79a07cab283fe0e568fde11a6af54e0bd84"
+    },
+    "376f9fcd9280d097cd0dbfba94016934dfeb864ce421e2ec6ed04e62014dfa76": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 16,
+        "date>": "2024-05-05T20:26:44.548000+00:00",
+        "date<": "2024-05-05T20:29:26.530000+00:00"
+      },
+      "sha256": "4469c1f012505abe482b145878333f02b9c06200c4a4f01d3ead238493629d79"
+    },
+    "be12ab6a4c03f7810fa1bfab14ea63928dfc25084b564f4a7af87d3fd151344d": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 16,
+        "date>": "2024-05-05T20:39:40.551000+00:00",
+        "date<": "2024-05-05T20:42:21.215000+00:00"
+      },
+      "sha256": "0764843028a19c8e43fd8d1d52756e40a32c34084881c1b9af8e5dcc890c7012"
+    },
+    "6fd8bae0a71479d882ae333e9e71a8207ac8c40b78b342e34031653c0420db11": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 63
+      },
+      "sha256": "09a763e1821bcff0b8592a807f0720973997a60b93d51cb5799b94bd64986ba3"
+    },
+    "e316f4cac288373dbb63e83e087e2a16cb3b3d7d0d83e36bf336d28829bfa26c": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 63,
+        "date>": "2024-05-05T20:14:28.926000+00:00",
+        "date<": "2024-05-05T20:17:13.129000+00:00"
+      },
+      "sha256": "08aca2c015603db22620d1b335c355884a97324d511ad0403a7b458845863315"
+    },
+    "614ff9be5561e84b336963c2d78d820a097be429bc58dd98c06eb60b1a4b1738": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 63,
+        "date>": "2024-05-05T20:27:02.175000+00:00",
+        "date<": "2024-05-05T20:29:44.956000+00:00"
+      },
+      "sha256": "affdf86e162734e06f94d6fb764dcc691544658e1c9437dc9964563ab7d9753b"
+    },
+    "97d85f37780afc6d3c59b1ae7a2ccfad2ba5f88aad471220314b692f6aa280ba": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 63,
+        "date>": "2024-05-05T20:43:11.403000+00:00",
+        "date<": "2024-05-05T20:45:52.390000+00:00"
+      },
+      "sha256": "57cee65473e72b5f730cc86cedcc2090ba76f9669c7e79e450e1dd999deb9f87"
+    },
+    "432012c27da61ae8a219be5c8dd99910efc20f474fe296f8738ba8588ce6d88d": {
+      "endpoint": "laps",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 81
+      },
+      "sha256": "9b8b745d265f563ea1db6e364a24d9b824f7afb0c14228d0e754b2e1b401d762"
+    },
+    "d55b51353fa6dc6463e2ada180531dd3d0ecb344c2700062533035a02a4f21c4": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 81,
+        "date>": "2024-05-05T20:14:18.645000+00:00",
+        "date<": "2024-05-05T20:17:00.779000+00:00"
+      },
+      "sha256": "e71d554810ad4dbcde0ec0b3c7f3daedacb37ebd8c2f08f4080562f10a72689e"
+    },
+    "8e5f744708144a5e5b8d4a5ab259ed8b7ea58415427e711f6b824e23699bf4d3": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 81,
+        "date>": "2024-05-05T20:26:43.844000+00:00",
+        "date<": "2024-05-05T20:29:25.612000+00:00"
+      },
+      "sha256": "a059f945401969f346d75c6942d1c46bec626209a8c4b75dac487f48b483fdca"
+    },
+    "8e24ee1540b1d302a17801252b83d0bd416df4e20b902fcb254c31c137ac906e": {
+      "endpoint": "location",
+      "params": {
+        "session_key": 9507,
+        "driver_number": 81,
+        "date>": "2024-05-05T20:39:21.188000+00:00",
+        "date<": "2024-05-05T20:42:02.115000+00:00"
+      },
+      "sha256": "187a6925fe54c138be9ca514f887881500bb02c3785b85ae9c164a15822cad72"
+    }
+  },
+  "clips": [
+    {
+      "key": "vegas_9189_1_8_0",
+      "track": "vegas",
+      "session": 9189,
+      "driver": 1,
+      "lap": 8,
+      "sector": 0,
+      "training": true,
+      "start": "2023-11-19T06:20:09.757000+00:00",
+      "end": "2023-11-19T06:20:38.790000+00:00",
+      "position_count": 115,
+      "digest": "49e80d113f04fbef329685bec3f6e0775ac55798bfb7e373af7e06806a44297e"
+    },
+    {
+      "key": "vegas_9189_14_8_1",
+      "track": "vegas",
+      "session": 9189,
+      "driver": 14,
+      "lap": 8,
+      "sector": 1,
+      "training": true,
+      "start": "2023-11-19T06:20:52.276000+00:00",
+      "end": "2023-11-19T06:21:26.326000+00:00",
+      "position_count": 136,
+      "digest": "1925a756721cfbbf8641cecd602b9863c43795690975fe79e25c4a22a3ded44a"
+    },
+    {
+      "key": "vegas_9189_44_8_2",
+      "track": "vegas",
+      "session": 9189,
+      "driver": 44,
+      "lap": 8,
+      "sector": 2,
+      "training": true,
+      "start": "2023-11-19T06:21:22.355000+00:00",
+      "end": "2023-11-19T06:21:59.711000+00:00",
+      "position_count": 154,
+      "digest": "5c39e50a3d7512487ac39d124ada8505ecc62253fcfb6270c636ddbab2c16102"
+    },
+    {
+      "key": "vegas_9644_4_8_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:15:23.531000+00:00",
+      "end": "2024-11-24T06:17:03.989000+00:00",
+      "position_count": 383,
+      "digest": "cf93213ab9fb48d8f84cc3dfff20b517d5ab07215a8cac752b85b3be51ef9b89"
+    },
+    {
+      "key": "vegas_9644_4_8_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:15:52.413000+00:00",
+      "end": "2024-11-24T06:17:33.155000+00:00",
+      "position_count": 384,
+      "digest": "86c152927d195747ee81a59f41dfd54033fce462edb70984a0c42bf7c401f9c2"
+    },
+    {
+      "key": "vegas_9644_4_8_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:16:26.396000+00:00",
+      "end": "2024-11-24T06:18:07.305000+00:00",
+      "position_count": 392,
+      "digest": "31648afb5ec6f303127ec8b4c624e91bd5ff574615bee212e8a16723ffb57a59"
+    },
+    {
+      "key": "vegas_9644_4_16_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:28:59.574000+00:00",
+      "end": "2024-11-24T06:30:37.886000+00:00",
+      "position_count": 389,
+      "digest": "708d61c897d4711053e7f2b7b2475bfd946e970cbf90b366d935d836e4a18bf4"
+    },
+    {
+      "key": "vegas_9644_4_16_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:29:27.615000+00:00",
+      "end": "2024-11-24T06:31:06.585000+00:00",
+      "position_count": 390,
+      "digest": "6e37221d1ca6dcefe9fd525d1b02c3fb71d5c70c5c1d482b09a790064ddd45d0"
+    },
+    {
+      "key": "vegas_9644_4_16_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:30:00.600000+00:00",
+      "end": "2024-11-24T06:31:40.812000+00:00",
+      "position_count": 390,
+      "digest": "a9739663130465bdcc36e85525630213346d36804f14e29b00d266dcdfb65c14"
+    },
+    {
+      "key": "vegas_9644_4_24_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:42:07.234000+00:00",
+      "end": "2024-11-24T06:43:45.706000+00:00",
+      "position_count": 392,
+      "digest": "64c485009c31c09f443d2ec9fa084174ff4e39486155519dbd25d3f2afbaf6c7"
+    },
+    {
+      "key": "vegas_9644_4_24_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:42:35.295000+00:00",
+      "end": "2024-11-24T06:44:13.744000+00:00",
+      "position_count": 383,
+      "digest": "6e3cdd18e2c6e5b3150fdd32da26318aa96098efc90cd5817c8c3d4e5ae195ec"
+    },
+    {
+      "key": "vegas_9644_4_24_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 4,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:43:08.808000+00:00",
+      "end": "2024-11-24T06:44:47.506000+00:00",
+      "position_count": 385,
+      "digest": "41e0fe04e1729926af7affafd32b3358c8e951b0ebc3761df3309bad34ed47d8"
+    },
+    {
+      "key": "vegas_9644_16_8_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:15:18.382000+00:00",
+      "end": "2024-11-24T06:17:00.221000+00:00",
+      "position_count": 389,
+      "digest": "cd9b42dc90e1ef6a461bba7db6f564c710e1fc478e24200c29f50bf5eb55fc3c"
+    },
+    {
+      "key": "vegas_9644_16_8_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:15:47.661000+00:00",
+      "end": "2024-11-24T06:17:30.113000+00:00",
+      "position_count": 388,
+      "digest": "0b359194c48eeb72bbb5bf02327974258e41cf112f1ad54458552106429231b8"
+    },
+    {
+      "key": "vegas_9644_16_8_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:16:22.240000+00:00",
+      "end": "2024-11-24T06:18:04.970000+00:00",
+      "position_count": 395,
+      "digest": "4494390cace8e607b2df9267c4585afca5244231c54605d21e558df8b72616d6"
+    },
+    {
+      "key": "vegas_9644_16_16_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:28:57.753000+00:00",
+      "end": "2024-11-24T06:30:36.227000+00:00",
+      "position_count": 390,
+      "digest": "f26c7301866ad59e797d5381163bd7f89504d0b83349e45426fcadf62a1b57fb"
+    },
+    {
+      "key": "vegas_9644_16_16_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:29:25.961000+00:00",
+      "end": "2024-11-24T06:31:04.975000+00:00",
+      "position_count": 389,
+      "digest": "12a27c21c53e12125c000c6e18f1472cf9691a68fc2be4481fe5f3db19d841ac"
+    },
+    {
+      "key": "vegas_9644_16_16_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:29:59.349000+00:00",
+      "end": "2024-11-24T06:31:38.915000+00:00",
+      "position_count": 388,
+      "digest": "54f16cc843bc0f114e3a9dc5e73a8e89170c7bfb8259098c84709267c1d02e1a"
+    },
+    {
+      "key": "vegas_9644_16_24_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:42:01.040000+00:00",
+      "end": "2024-11-24T06:43:38.199000+00:00",
+      "position_count": 385,
+      "digest": "ed5e5c343cc7ad47b4cd77f1c1ee3bd761abce1630f6e4a6de15e211b05d5242"
+    },
+    {
+      "key": "vegas_9644_16_24_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:42:28.930000+00:00",
+      "end": "2024-11-24T06:44:06.199000+00:00",
+      "position_count": 383,
+      "digest": "897d8ff0e2334e1d36e1a4770602ee9c446daf92b685076b7b6fb86c11bd5356"
+    },
+    {
+      "key": "vegas_9644_16_24_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 16,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:43:01.856000+00:00",
+      "end": "2024-11-24T06:44:39.157000+00:00",
+      "position_count": 383,
+      "digest": "5a657bb1b17c45b352d8f85f69a76a7006133b58947e81218af1dfef28a5cda8"
+    },
+    {
+      "key": "vegas_9644_63_8_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:15:15.368000+00:00",
+      "end": "2024-11-24T06:16:53.707000+00:00",
+      "position_count": 374,
+      "digest": "2ecf035c8beaa532e558336ec40734d301a486f4edb74103f52c4d7b535b7020"
+    },
+    {
+      "key": "vegas_9644_63_8_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:15:43.474000+00:00",
+      "end": "2024-11-24T06:17:21.881000+00:00",
+      "position_count": 372,
+      "digest": "0751323075705c1b5e25bbf576a778d5b50e2bacb5c53bbcdeb824298cbd758a"
+    },
+    {
+      "key": "vegas_9644_63_8_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:16:16.648000+00:00",
+      "end": "2024-11-24T06:17:55.174000+00:00",
+      "position_count": 376,
+      "digest": "d52249c00c2b44e72be52b00bf48ddcce4ec10d403786e608adb753674b530c5"
+    },
+    {
+      "key": "vegas_9644_63_16_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:28:44.764000+00:00",
+      "end": "2024-11-24T06:30:22.663000+00:00",
+      "position_count": 385,
+      "digest": "2bbf813c3030820c14545299b4f3eeb23f0ae27df2bd6824323058d83a19c5e6"
+    },
+    {
+      "key": "vegas_9644_63_16_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:29:12.799000+00:00",
+      "end": "2024-11-24T06:30:50.688000+00:00",
+      "position_count": 389,
+      "digest": "07b3f201e774cbe7f5159219736a6deb05ffb908df89255d6e2c53751e750b72"
+    },
+    {
+      "key": "vegas_9644_63_16_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:29:45.742000+00:00",
+      "end": "2024-11-24T06:31:23.614000+00:00",
+      "position_count": 379,
+      "digest": "80721afd9bab343c99e9970ed9520b6d581c2ca85189a3a0180fbf15aa3115e7"
+    },
+    {
+      "key": "vegas_9644_63_24_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:41:46.867000+00:00",
+      "end": "2024-11-24T06:43:24.463000+00:00",
+      "position_count": 384,
+      "digest": "e39a2201c35372e8d5a49faf7736a776e4960e60db8dc1753cb04320a90ac10c"
+    },
+    {
+      "key": "vegas_9644_63_24_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:42:14.828000+00:00",
+      "end": "2024-11-24T06:43:52.391000+00:00",
+      "position_count": 389,
+      "digest": "bc22e17a989c2c3cdebc5f8b55862643cfb00d7bb868d1f4e96b81bb9db15339"
+    },
+    {
+      "key": "vegas_9644_63_24_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 63,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:42:47.564000+00:00",
+      "end": "2024-11-24T06:44:25.234000+00:00",
+      "position_count": 385,
+      "digest": "21e0ecb76483add0e8fb4098d0874952467ccfa45ca27925bdd04605a46e37d2"
+    },
+    {
+      "key": "vegas_9644_81_8_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:15:26.002000+00:00",
+      "end": "2024-11-24T06:17:06.331000+00:00",
+      "position_count": 381,
+      "digest": "da9ddab6b3284f0c4428cbcbee309810db5099cb8377be789e00c0c098369bd9"
+    },
+    {
+      "key": "vegas_9644_81_8_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:15:54.720000+00:00",
+      "end": "2024-11-24T06:17:35.816000+00:00",
+      "position_count": 385,
+      "digest": "a06133c613a264bd50042adcffb0afeb684dd23db0f0a7ad235a19f0c23cad25"
+    },
+    {
+      "key": "vegas_9644_81_8_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:16:28.611000+00:00",
+      "end": "2024-11-24T06:18:10.565000+00:00",
+      "position_count": 393,
+      "digest": "1a6923705704eb6e5744abe2e3ee9962a7f424aad748f9812e1dccd7d94355e4"
+    },
+    {
+      "key": "vegas_9644_81_16_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:29:08.142000+00:00",
+      "end": "2024-11-24T06:30:48.022000+00:00",
+      "position_count": 392,
+      "digest": "e00d31d61082c7664523deed18e2a71a3b50ff1ee4b09ec5886d968ccbf160e2"
+    },
+    {
+      "key": "vegas_9644_81_16_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:29:36.910000+00:00",
+      "end": "2024-11-24T06:31:17.046000+00:00",
+      "position_count": 391,
+      "digest": "2759cd9d73581cf4356f638e287794d69baf836b0fdf4dbde17e3d9afaea739a"
+    },
+    {
+      "key": "vegas_9644_81_16_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:30:11.041000+00:00",
+      "end": "2024-11-24T06:31:50.415000+00:00",
+      "position_count": 389,
+      "digest": "0f7364625d788066c267f0f138758cc8b5991c838f8c7ad59d940ad166992730"
+    },
+    {
+      "key": "vegas_9644_81_24_0",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-11-24T06:42:18.452000+00:00",
+      "end": "2024-11-24T06:43:57.663000+00:00",
+      "position_count": 395,
+      "digest": "a5c6cf2b425d61113bb1f88f0bd06eed6674ec6975ff48585b3237718d4450b6"
+    },
+    {
+      "key": "vegas_9644_81_24_1",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-11-24T06:42:46.910000+00:00",
+      "end": "2024-11-24T06:44:26.245000+00:00",
+      "position_count": 393,
+      "digest": "2a451747ae7bf082837e22d7febaee29c653089d24669160929a134cbad17135"
+    },
+    {
+      "key": "vegas_9644_81_24_2",
+      "track": "vegas",
+      "session": 9644,
+      "driver": 81,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-11-24T06:43:20.874000+00:00",
+      "end": "2024-11-24T06:45:00.382000+00:00",
+      "position_count": 389,
+      "digest": "0982a92e1e42ce88b3482452f7f5575c9376a94612f9e9ea77c72066ea928096"
+    },
+    {
+      "key": "miami_9078_1_8_0",
+      "track": "miami",
+      "session": 9078,
+      "driver": 1,
+      "lap": 8,
+      "sector": 0,
+      "training": true,
+      "start": "2023-05-07T19:44:49.191000+00:00",
+      "end": "2023-05-07T19:45:21.387000+00:00",
+      "position_count": 124,
+      "digest": "5d6d74a08e4c6edb0334d721dcb01018068ab7e54b3e911b8c63312e2694e3a6"
+    },
+    {
+      "key": "miami_9078_14_8_1",
+      "track": "miami",
+      "session": 9078,
+      "driver": 14,
+      "lap": 8,
+      "sector": 1,
+      "training": true,
+      "start": "2023-05-07T19:45:17.749000+00:00",
+      "end": "2023-05-07T19:45:52.928000+00:00",
+      "position_count": 135,
+      "digest": "484118c834d501782d58da1a56be98767ba2ae030cb544156a5309ae0c760d45"
+    },
+    {
+      "key": "miami_9078_44_8_2",
+      "track": "miami",
+      "session": 9078,
+      "driver": 44,
+      "lap": 8,
+      "sector": 2,
+      "training": true,
+      "start": "2023-05-07T19:46:04.852000+00:00",
+      "end": "2023-05-07T19:46:30.915000+00:00",
+      "position_count": 105,
+      "digest": "1b4a897836659afa000e032f69ebdf0a443732c02d0d1c677bc0525ca90feccc"
+    },
+    {
+      "key": "miami_9507_4_8_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:14:24.264000+00:00",
+      "end": "2024-05-05T20:15:57.352000+00:00",
+      "position_count": 355,
+      "digest": "baf25d34c47f86dc902aa4a26daa27bb31a029b06e8196ab78c7483bbf60d423"
+    },
+    {
+      "key": "miami_9507_4_8_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:14:55.868000+00:00",
+      "end": "2024-05-05T20:16:29.076000+00:00",
+      "position_count": 355,
+      "digest": "ba660968a87a619f85ae4d46809670b9895fbdc5886e3a5e0b49a4ca98ce14e9"
+    },
+    {
+      "key": "miami_9507_4_8_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:15:31.296000+00:00",
+      "end": "2024-05-05T20:17:04.691000+00:00",
+      "position_count": 363,
+      "digest": "75b64cd90cf557aa96db690b558d5645c0907616f847ae5e0769b97bf3813981"
+    },
+    {
+      "key": "miami_9507_4_16_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:26:51.651000+00:00",
+      "end": "2024-05-05T20:28:24.739000+00:00",
+      "position_count": 353,
+      "digest": "b637fb67c22da7641206295fce80588f3393ceb29c6b046d720db469c751fe8c"
+    },
+    {
+      "key": "miami_9507_4_16_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:27:23.215000+00:00",
+      "end": "2024-05-05T20:28:56.468000+00:00",
+      "position_count": 359,
+      "digest": "86a23b3ae05d5ddae249d260c3e4750df0ab7bb176f75e0328d828a50d72a22b"
+    },
+    {
+      "key": "miami_9507_4_16_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:27:58.901000+00:00",
+      "end": "2024-05-05T20:29:32.071000+00:00",
+      "position_count": 363,
+      "digest": "0f2ad73e20d042441f9134faa1770ce5c5ea94b190f6b613ddd21297bf1970ff"
+    },
+    {
+      "key": "miami_9507_4_24_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:39:27.964000+00:00",
+      "end": "2024-05-05T20:40:59.960000+00:00",
+      "position_count": 355,
+      "digest": "bb00cc4d1b8b0b0c6277b8fd358aef89d76b008777ae4541c1395504271dad8f"
+    },
+    {
+      "key": "miami_9507_4_24_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:39:58.790000+00:00",
+      "end": "2024-05-05T20:41:30.977000+00:00",
+      "position_count": 363,
+      "digest": "65535a34422d8c43417ab658b5721ef310d31947c19a70ebd7503982f0bc2d43"
+    },
+    {
+      "key": "miami_9507_4_24_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 4,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:40:34.073000+00:00",
+      "end": "2024-05-05T20:42:06.234000+00:00",
+      "position_count": 361,
+      "digest": "2d1b9aa40d2b60040ba99a29ebffa556ad40a75a0a5729c70cfd0cd8fb71dcca"
+    },
+    {
+      "key": "miami_9507_16_8_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:14:20.372000+00:00",
+      "end": "2024-05-05T20:15:53.487000+00:00",
+      "position_count": 355,
+      "digest": "d3da8e979cc5f54e1135801d5e70df6218c35c919a9d7b08f8c00aa152ab9cf6"
+    },
+    {
+      "key": "miami_9507_16_8_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:14:51.959000+00:00",
+      "end": "2024-05-05T20:16:25.246000+00:00",
+      "position_count": 353,
+      "digest": "e5b6b6e3ced1f57af0d181b9d2adc566c41a6cb61411ae66ef0477d79fe5381f"
+    },
+    {
+      "key": "miami_9507_16_8_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:15:27.638000+00:00",
+      "end": "2024-05-05T20:17:00.744000+00:00",
+      "position_count": 363,
+      "digest": "7333968a1939cb5a205621333e9762a2e5fc17221ab9d74f390bb1b9754cc977"
+    },
+    {
+      "key": "miami_9507_16_16_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:26:45.548000+00:00",
+      "end": "2024-05-05T20:28:18.445000+00:00",
+      "position_count": 352,
+      "digest": "4f1c94679ed96d2d9f0703a062da1e5f86fbccc1c94fbd6971a6fbdf39b8e8e3"
+    },
+    {
+      "key": "miami_9507_16_16_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:27:17.273000+00:00",
+      "end": "2024-05-05T20:28:50.128000+00:00",
+      "position_count": 358,
+      "digest": "c0033784e5c413b1f4bce93c7facc79346b9e6fdbae92368b5dddb0eaa8efff0"
+    },
+    {
+      "key": "miami_9507_16_16_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:27:52.642000+00:00",
+      "end": "2024-05-05T20:29:25.530000+00:00",
+      "position_count": 360,
+      "digest": "0def1fc8a7f2f6a5cb9fab049eb2cfed6c45badf8b4af66c168a65a0427705c8"
+    },
+    {
+      "key": "miami_9507_16_24_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:39:41.551000+00:00",
+      "end": "2024-05-05T20:41:13.860000+00:00",
+      "position_count": 360,
+      "digest": "4cd796b3723795c7f0c98fd75dc54d7932ed51a7ef286e61791bb79b10e3ffcc"
+    },
+    {
+      "key": "miami_9507_16_24_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:40:12.672000+00:00",
+      "end": "2024-05-05T20:41:44.786000+00:00",
+      "position_count": 366,
+      "digest": "e9c9746efd213ef934c0dd96ffb37fe2a5c67d21d54db1613aaa866d4cdfbf02"
+    },
+    {
+      "key": "miami_9507_16_24_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 16,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:40:47.962000+00:00",
+      "end": "2024-05-05T20:42:20.215000+00:00",
+      "position_count": 361,
+      "digest": "cd0be85267333ad1e5e8b1879d62d559472bd9f54f189ba34e517fae9f0dfd10"
+    },
+    {
+      "key": "miami_9507_63_8_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:14:29.926000+00:00",
+      "end": "2024-05-05T20:16:03.860000+00:00",
+      "position_count": 357,
+      "digest": "16b0cb16ee4f36453be1a87ae50de14001807f67427d839b5d86dae9546230cb"
+    },
+    {
+      "key": "miami_9507_63_8_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:15:01.973000+00:00",
+      "end": "2024-05-05T20:16:36.358000+00:00",
+      "position_count": 363,
+      "digest": "1ec9b768a03734a09060c1cdbba10451a0634c8a6697571f3311b4c69e56e96a"
+    },
+    {
+      "key": "miami_9507_63_8_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:15:37.860000+00:00",
+      "end": "2024-05-05T20:17:12.129000+00:00",
+      "position_count": 364,
+      "digest": "2aa5095d9ffe2afe81e8174b836ff1ad16ba601a2f135b18e09828de4bff64dd"
+    },
+    {
+      "key": "miami_9507_63_16_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:27:03.175000+00:00",
+      "end": "2024-05-05T20:28:36.602000+00:00",
+      "position_count": 356,
+      "digest": "695b6e0807592be2f5cf9aed4087585d40011248193f6de5d08a1f1153fb3472"
+    },
+    {
+      "key": "miami_9507_63_16_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:27:34.891000+00:00",
+      "end": "2024-05-05T20:29:08.251000+00:00",
+      "position_count": 361,
+      "digest": "71eadbc744b001d5afbc64baea79a8588373fc89c3530dbf7c683b6007c3e7ca"
+    },
+    {
+      "key": "miami_9507_63_16_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:28:10.548000+00:00",
+      "end": "2024-05-05T20:29:43.956000+00:00",
+      "position_count": 366,
+      "digest": "2b4d3c0de1f10dbf96311dd4d049789684e5466bed37672c921387d8ad04dc30"
+    },
+    {
+      "key": "miami_9507_63_26_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 26,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:43:12.403000+00:00",
+      "end": "2024-05-05T20:44:44.778000+00:00",
+      "position_count": 350,
+      "digest": "85da916240b75c522737cddc1580bb9644effbd0e22d3a68d279375e0eb8633a"
+    },
+    {
+      "key": "miami_9507_63_26_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 26,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:43:43.565000+00:00",
+      "end": "2024-05-05T20:45:16.108000+00:00",
+      "position_count": 356,
+      "digest": "f2800786d46f8b02b0a379b10c81666609bae75678dd4da6a447a7b866c3b04d"
+    },
+    {
+      "key": "miami_9507_63_26_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 63,
+      "lap": 26,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:44:18.851000+00:00",
+      "end": "2024-05-05T20:45:51.390000+00:00",
+      "position_count": 358,
+      "digest": "c33e8cde8f6ccea2fbe4ee17dd3c7663fd42b834de0019fab642538f24408fe8"
+    },
+    {
+      "key": "miami_9507_81_8_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 8,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:14:19.645000+00:00",
+      "end": "2024-05-05T20:15:52.740000+00:00",
+      "position_count": 354,
+      "digest": "3a03cb1b4d85873c3abe79b3c4f403535f50eb42299b39fdcfee429f7ae35080"
+    },
+    {
+      "key": "miami_9507_81_8_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 8,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:14:51.251000+00:00",
+      "end": "2024-05-05T20:16:24.467000+00:00",
+      "position_count": 352,
+      "digest": "b8b762394dc8744042ced2c65dd1e3c877dc0c7d78f3a5d72e37c02617deb72e"
+    },
+    {
+      "key": "miami_9507_81_8_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 8,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:15:26.653000+00:00",
+      "end": "2024-05-05T20:16:59.779000+00:00",
+      "position_count": 363,
+      "digest": "bcf06f675d9b418a6c0ec05c67b4f5bb5ad60be9be469d97dc6218a4b480b0fa"
+    },
+    {
+      "key": "miami_9507_81_16_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 16,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:26:44.844000+00:00",
+      "end": "2024-05-05T20:28:17.599000+00:00",
+      "position_count": 352,
+      "digest": "69e6f1e1dfb6f0942d51316c6d75cc935922f9c3bd3f301ab9c65a0d0c56d2a9"
+    },
+    {
+      "key": "miami_9507_81_16_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 16,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:27:16.292000+00:00",
+      "end": "2024-05-05T20:28:49.161000+00:00",
+      "position_count": 357,
+      "digest": "ef0f6b09b3dbafb8f1c6a800066c29026e2fce87d3211311b6e2743b41100cc4"
+    },
+    {
+      "key": "miami_9507_81_16_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 16,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:27:51.609000+00:00",
+      "end": "2024-05-05T20:29:24.612000+00:00",
+      "position_count": 361,
+      "digest": "057ec5bc07ab01a672d58833609eeacbc097cad08b1c33fbbfa71ed688e84929"
+    },
+    {
+      "key": "miami_9507_81_24_0",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 24,
+      "sector": 0,
+      "training": false,
+      "start": "2024-05-05T20:39:22.188000+00:00",
+      "end": "2024-05-05T20:40:54.697000+00:00",
+      "position_count": 352,
+      "digest": "85949d1d5381dd356e8ef39ef247d13c1a6440a247246df9b944bfa728ab16e3"
+    },
+    {
+      "key": "miami_9507_81_24_1",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 24,
+      "sector": 1,
+      "training": false,
+      "start": "2024-05-05T20:39:53.200000+00:00",
+      "end": "2024-05-05T20:41:25.700000+00:00",
+      "position_count": 366,
+      "digest": "abbafe00a4d4d9ab68c6bd99780d424cba8e1d187326b04fa96027500a4259f0"
+    },
+    {
+      "key": "miami_9507_81_24_2",
+      "track": "miami",
+      "session": 9507,
+      "driver": 81,
+      "lap": 24,
+      "sector": 2,
+      "training": false,
+      "start": "2024-05-05T20:40:28.526000+00:00",
+      "end": "2024-05-05T20:42:01.115000+00:00",
+      "position_count": 365,
+      "digest": "50078c4aebf30b403fa22d27ad76d741df5d1168c057b686a05e04424df1232b"
+    }
+  ],
+  "blocks": [
+    {
+      "track": "vegas",
+      "driver": 1,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 14,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 44,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 4,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 4,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "vegas",
+      "driver": 4,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "vegas",
+      "driver": 16,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 16,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "vegas",
+      "driver": 16,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "vegas",
+      "driver": 63,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 63,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "vegas",
+      "driver": 63,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "vegas",
+      "driver": 81,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "vegas",
+      "driver": 81,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "vegas",
+      "driver": 81,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "miami",
+      "driver": 1,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 14,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 44,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 4,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 4,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "miami",
+      "driver": 4,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "miami",
+      "driver": 16,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 16,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "miami",
+      "driver": 16,
+      "window": 24,
+      "selected": 24
+    },
+    {
+      "track": "miami",
+      "driver": 63,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 63,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "miami",
+      "driver": 63,
+      "window": 24,
+      "selected": 26
+    },
+    {
+      "track": "miami",
+      "driver": 81,
+      "window": 8,
+      "selected": 8
+    },
+    {
+      "track": "miami",
+      "driver": 81,
+      "window": 16,
+      "selected": 16
+    },
+    {
+      "track": "miami",
+      "driver": 81,
+      "window": 24,
+      "selected": 24
+    }
+  ]
+}

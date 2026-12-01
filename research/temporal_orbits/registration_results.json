@@ -1,0 +1,12 @@
+{
+  "recordings": 3,
+  "frames_per_clip": 48,
+  "views_per_clip": 2,
+  "first_seconds": 0.21223140000074636,
+  "warm_seconds_median_p95": [
+    0.1775586999992811,
+    0.18437340000036784
+  ],
+  "warmed_runs": 11,
+  "scope": "binned frames from local cache through saved program"
+}

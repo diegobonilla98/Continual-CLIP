@@ -1,0 +1,22 @@
+{
+  "model": {
+    "model": "openai/clip-vit-base-patch32",
+    "weights_revision": "c237dc49a33fc61debc9276459120b7eac67e7ef",
+    "processor_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "dimension": 512,
+    "representation": "projected-pooled-fp32-unit-v1",
+    "transformers": "5.9.0",
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "tokenizers": "0.22.2",
+    "pillow": "11.3.0"
+  },
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.11.0+cu130",
+  "opencv": "4.9.0",
+  "numpy": "1.26.4",
+  "manifest": "e346bfae208c5caf07191f7182c297172453dce51d808191f8220319c6e124d4",
+  "recordings": 616,
+  "seconds": 43.54493209999964
+}

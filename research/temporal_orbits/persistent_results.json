@@ -1,0 +1,13 @@
+{
+  "atomic_programs": 6,
+  "composed_programs": 1296,
+  "initial_rows": 0,
+  "payload_digest": "dc708f2be05695b16940617946e082cf4ace887d42df6e7873fac81e6092d75e",
+  "old_rows_checked": 32,
+  "roundtrip_checks": 1296,
+  "sqlite_bytes": 10711040,
+  "registration_ms_median_p95": [
+    7.399100000000001,
+    11.151575000000001
+  ]
+}

@@ -1,0 +1,4202 @@
+[
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "39006.webm",
+    "sha256": "00022c17feeb541922af3c84384196d130d298d17913cb598d9f22b1768b2fdc"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "162061.webm",
+    "sha256": "00162f5185016fadb7460c60c348ae6f6d0cfdeb39c187aa0875053076c35e9a"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "144562.webm",
+    "sha256": "00c05cc7ac1671c16be3578d114763f46f4bd83ce82a3d6b95e8c9a9cb336a3e"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "85207.webm",
+    "sha256": "016f1e857970f412d960b6f6a3fba40a08cd31f41e9a82c9a796836e684fd95a"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "16259.webm",
+    "sha256": "01c6bcb4b99f5c9fa49e9c5564d6cc437a063931a9174986d780007f18d1e52f"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "193473.webm",
+    "sha256": "01cbd22b45c84821d0e49960bccfa06e8b5a13c7539102dcd96891fae6143301"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "131082.webm",
+    "sha256": "01d0ccd60f33e29a9eed1b46a263b57dc3efadd1bf77b9df57fc56cf2e9f57b5"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "54354.webm",
+    "sha256": "02afbd69143beb7433364698be587dfc3b6742ab9728deb2f2995f5ac6bb98fc"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "63981.webm",
+    "sha256": "02c965e0875f5d1c423634a88ddc4b61d2cba1c2b055c704438959b1ac0a89ee"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "180341.webm",
+    "sha256": "0303cf48e2d09963e48582aeb33ffbd5e3826f3ad32a26b8b3be1390506c9db7"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "101217.webm",
+    "sha256": "03e241917c9b434d3f4545b36e5179711664142176c1394701e35a881469b247"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "129488.webm",
+    "sha256": "0506ac72cd46cb9f3eb758504cc2a88cc4381d73d3eb4f8b82b1e04fdca2e458"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "05512b2f720ef89afbb7ff8c0aa533b85b51c45cc604e01840774f1a3c4f368a",
+    "source": "ibmGestureTrain/user04_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "136046.webm",
+    "sha256": "05aacb8f1554cede23529ed2d5eea6cad2c6157c5b9e0e2fed5451166d3c4b96"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "130060.webm",
+    "sha256": "07bd812503fb14662a30f0bd616eb8a9cb764efdd30a34b8c06d1e86ff1053aa"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "207771.webm",
+    "sha256": "07fd9f0c8662230272717daeececbd8dabc89a8caaa035ef87db507d6f591934"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "081247c33f2e210fe43fbe0a39795d98770db2c29e9301c201fd2034caf019e9",
+    "source": "ibmGestureTrain/user03_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "69354.webm",
+    "sha256": "0891080de975148a019775820961833c856bb0d93d14126dfb10db921290ae8a"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "89270.webm",
+    "sha256": "090bc90497b1020b856646d0f653ee6235aac01de7e3e4115722e0045eb9b421"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "42661.webm",
+    "sha256": "093141caa87a33fb7199a33e77219e328a5a73d55428cc6b1d8429144b27f2f1"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "872.webm",
+    "sha256": "09b722414dc38112b90f03f28ef9adfe0ed2a76cb243ecd59eade7a9c4016c4e"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "126292.webm",
+    "sha256": "0a4a1be4e448abaf351bedb8400a8eddf715ad0d796d792a9ed45633250e08bd"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "122281.webm",
+    "sha256": "0a4c6cf669a97218e4726bad8c491b295860cf797f5be953237e74f4e64c3178"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "111309.webm",
+    "sha256": "0ab1e8701fdeb3aeb99e0395aa66003f169c15667926ed94c368c1c518f8eb4c"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "64511.webm",
+    "sha256": "0b273dc2e11eb6b5cdbc59a2b5187c564e665e72c071033ec2ad5e600a0907c9"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "99776.webm",
+    "sha256": "0b378b1105bf7eb52dcb52cac33ad7b3564b15c83ede8eaceed55fef3311bf2c"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "110181.webm",
+    "sha256": "0b4b97302899bb127019683090fe2898c8ce821e5ed6a32a619f7230ea46b506"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "204764.webm",
+    "sha256": "0be57ee9150b848fa88724f278e2be58d835f14284f798fee31c79c0193ef0ec"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "148919.webm",
+    "sha256": "0c2cf13376bae27310ca4b42a7fb371d3b3055eda6d00adf268b9c6bf48e38e2"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "152065.webm",
+    "sha256": "0cbc5aa87f29c560d07a75f16328bb034e94fe14f70e87b6ef348faf8cfcc4a7"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "8053.webm",
+    "sha256": "0d15414e63bce63b7b599893642ba7443959be1517062b741d6e6bb56e432a64"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "95559.webm",
+    "sha256": "0d612e0acdad9e88544040607d0ad2396e03cc904e83fe0e53e828a83ab67f7c"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "36317.webm",
+    "sha256": "0db39fac94b78332f76ef3317d274781224c42dba5ea0207b511cf483833e29f"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "86412.webm",
+    "sha256": "0deada7625aa2ce294aef6932fa772ef9ef39963e589f0a27b9b64e5043b5ac6"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "lab",
+    "label": 6,
+    "sha256": "0e57c1b904b4625565ab0ad7eaf61c456743498b9a8965d38b97538d49d98b3d",
+    "source": "ibmGestureTest/user26_lab/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "170686.webm",
+    "sha256": "0f311905c1a3960c7b8947baf9ac96046f734deccf043278c1d16ed3cdde3eb9"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "0f78bfff276bdde4d35a56ec314d35704d63d866de7c34c83592285d149c269c",
+    "source": "ibmGestureTrain/user03_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "140919.webm",
+    "sha256": "1240aba8888f8de279d29b8124767fa1f1d361075b1b1f98a52fecfc3de7c261"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "43138.webm",
+    "sha256": "129676d86376457e299bdff5ac920b81f0ff8d9e569ca4c96e9542be87cd2622"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "117597.webm",
+    "sha256": "12ea2cf319440696a60c3bc7b75182e788a61f9c9d55255caded146f933f9213"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "14519.webm",
+    "sha256": "1332b9ba0788ed5478f2f6bdd45a7de59fdad6b7c1b709082e907897ee6c9f6f"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "102538.webm",
+    "sha256": "138bf81e3731f4226289bfcc31aca19b4ffff37eedb1033dee13e8d80e22102f"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "165792.webm",
+    "sha256": "14b87c0bc569387339760a886dac90baceb3fc079bb7302582305b5a23096cfc"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "56944.webm",
+    "sha256": "16c607ca397bf0468daf3172939fea00818f967c290df8260fac6f2b2d911e9e"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "53972.webm",
+    "sha256": "16ee3e1ea23ccb4453942787c18eb65ba4528bef352cd0e66356cbe86ee103ad"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "178294.webm",
+    "sha256": "173cdba407e5540effb8095e3ff8aee1bf81d71d484f519b36b85ef82176cec5"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "18966.webm",
+    "sha256": "17916293913e0dde11b682b4acd93ff2c0db224b1e0aa4289e63fb9348e8451b"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "117490.webm",
+    "sha256": "17a01959df8f822585c45d3b711ffd09137bf105d3adc9bdbad0281a9b67c44a"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "91511.webm",
+    "sha256": "17b1cc4f519dd0cbaf4cdb7bd5a5f4589c2ca332049d97c941577223ee18b140"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "10866.webm",
+    "sha256": "18b6203559725eec27cf354d849fa0a5751fe5eebcc5db008834d1fff14ef06a"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "56735.webm",
+    "sha256": "192dcd4e95e886c89dab996a6acd7229331526542bfd43046da91c4a2aeb19de"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "112624.webm",
+    "sha256": "1aa6147e996b61cdaddfdea9c324b64bc68dc779476fb625bf92b805240cc803"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "65211.webm",
+    "sha256": "1b44ece1ca8d4a54338e80850a9e0376e3aef8bc833750159c4b1ef76d28cc05"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "25370.webm",
+    "sha256": "1b47bb5b22fb89fbfa0a94307aeab8054e61c8ec320fdf29994ab4b30f585b5e"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "lab",
+    "label": 4,
+    "sha256": "1b7f3bed0d993ac121bd2d2f237b241e547d6298b3c04df1203e26c3dd012341",
+    "source": "ibmGestureTrain/user01_lab/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "led",
+    "label": 3,
+    "sha256": "1c47db1135dfc57496fcda1eb3f51c42b792ff19707d91fa3ed9138fe15d30c2",
+    "source": "ibmGestureTest/user26_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "171899.webm",
+    "sha256": "1c589c0afef2e4290354b12d62970d390b38d133fd3cf558a9263ef260ea8efa"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "led",
+    "label": 6,
+    "sha256": "1c67309220e6efe80b7380d22fcf0dfbd50b30b851a4cae1e45d88e5f1a6bb62",
+    "source": "ibmGestureTest/user24_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "93613.webm",
+    "sha256": "1d34f265fbf5e4ddea583d78e3fcac06cadd310587c2233fe1d60f9a7f297079"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "1d90addbb25e56568098f8fc7e24982c26f56035dd9f950098608ec4cd62e844",
+    "source": "ibmGestureTrain/user03_fluorescent/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "lab",
+    "label": 5,
+    "sha256": "1e42c3b0af7f6b69b165ff2414388fbe1a526ca5fbb241cf21f2204a2a167c86",
+    "source": "ibmGestureTest/user26_lab/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "134371.webm",
+    "sha256": "1e6edf8f4ec4a5eb9fe6ea033ddf800ee9bb8f6a561310fb31d7bda34d9001e2"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "15959.webm",
+    "sha256": "1ea4859a2c34b12bf3b6f72a7c5e5eccab536229423bf5178490e5764f579a0a"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "lab",
+    "label": 6,
+    "sha256": "1ecfb0ec5bf8f8523429b21adb74a298116613a4f272819ef4d9e3262a6ecc41",
+    "source": "ibmGestureTrain/user01_lab/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "1ee216bca7312c28bcf0ea83d5abd7fa9f7e2861dffb2a3b9bf971bc7070fa05",
+    "source": "ibmGestureTest/user26_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "98361.webm",
+    "sha256": "20988fc45b642bf2d47287f9281cfc2bfbcbad4d60f9482c9b3557643919bcb5"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "led",
+    "label": 4,
+    "sha256": "20db936ebcf25064d51baa314a1f0cd19c24aff33fcdc3975f7931082fb41039",
+    "source": "ibmGestureTest/user25_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "22ac1ef96951ca63aefeecf3af6f7b23a8f6147dc82125bbdc0e8b41cb249129",
+    "source": "ibmGestureTest/user26_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "159928.webm",
+    "sha256": "2305301012058ab8426981eacbf2d0c750340e0cedb03a535128f240965f7de4"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "35939.webm",
+    "sha256": "23bdb12008143b3ad4f137fa28dbe8caf6ba13273c0622ac0f2acbae928deb2f"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "13481.webm",
+    "sha256": "241f4034a030bf133ee1d85829ac9aae9ba42b6488e527c68277edc968aa51c1"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "25961.webm",
+    "sha256": "2528bf712f8768eef5ea2b72adec874d75e1aab40b6070616d055e97950a0fbe"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "led",
+    "label": 6,
+    "sha256": "25381d227abe98cc35b8c87143ec986e7cc8cb3f83465f6cb774552391161365",
+    "source": "ibmGestureTrain/user03_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "106936.webm",
+    "sha256": "25ff420e4e898650aa6c7f4d01757b77590adb9410f803ca2bc0a94bd28de6fe"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "73154.webm",
+    "sha256": "26f1ff8d92fdf36919f397ee31d79986ba838d6b0818bbaa24a3a1e5a54aca54"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "13980.webm",
+    "sha256": "2736e21c5f52887a814ef2c46b2dde47203b42aed74194c8cad14957d0023bcf"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "215234.webm",
+    "sha256": "27733997bf58f071e0bd9ef35e325db4f272fbe62d36f78108a9442b63d8dc40"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "27e743864ac211b7161219cb02d052112e08bfe27e92c3b7167836d6c7c260f5",
+    "source": "ibmGestureTest/user25_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "54965.webm",
+    "sha256": "2879d36a4cf449bb8ac2673cdd13640089bf4e1ccec89b3214ba2a325f2eeb34"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "179611.webm",
+    "sha256": "29ce60ce4213dc7383139351f17b89fd931a150530f9a9be92a0305f7ab43c0b"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "203901.webm",
+    "sha256": "2a442b9dac3f4fd1371a9e8f5dcc661179544f690836a63c013b383ec21a4a5f"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "135581.webm",
+    "sha256": "2a7b337cc34b58a1fc2fc210d000adab8458fe70b3ebe21ba2847dd04da10f01"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "33531.webm",
+    "sha256": "2a9e3fe805f16fd8c3f178e0e45d88c284ee8b08e0a5aae8a6c876f1298bdc93"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "105191.webm",
+    "sha256": "2ab1085de93392cf4687565e01f30dbc9701df5541bad1dc6691a1a6b237cdda"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "20376.webm",
+    "sha256": "2af3221348069a501c61f56738273f1b29e3d50217bdac12f308ec981d98850f"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "65134.webm",
+    "sha256": "2b29e49a64fc93644bf728e0601f44f1e4a7812ddf117d3d3f19447ad165e7af"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "lab",
+    "label": 3,
+    "sha256": "2bf5a0b61a7a25088b554a28d789badbe4f8b29d6fb38846eb8bb3711cb284d3",
+    "source": "ibmGestureTest/user26_lab/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "210472.webm",
+    "sha256": "2bfbd297ce32214dd70e157b9d3c51ae6d3439e4a27a5a430ad0a39a92a7b907"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "187028.webm",
+    "sha256": "2c52a9fb13bc1757f61d8e1adbaf5b3b4ddcfb0cc4aa12df527b6bd6db6fbf0f"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "170112.webm",
+    "sha256": "2cd1cfeeb2c0662975d33fd8cb497355e7a0bde8d69d26822dca3420807ed5c8"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "71030.webm",
+    "sha256": "2cd8f8d7b6ff4de7a596512eed54cd0444c35fc5b5b992e2b2000701575971bc"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "164131.webm",
+    "sha256": "2d2924de11ed6267bdd7ee02797778af71310e6a004a9628ab58dcc80fc45f63"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "2d3d50a3d86850d43f582b4dbc39918b4a26544f5d99bd35730548c33d4501dd",
+    "source": "ibmGestureTrain/user02_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "114815.webm",
+    "sha256": "2d42be0e7cd9f9d578316517c019e9975ff3fb8661a2b21d6a1a73c1e14bc2e7"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "29373.webm",
+    "sha256": "2dc34367ee362af969d174f79f02d040c5a68aa783f2f61dabe8875974047587"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "215058.webm",
+    "sha256": "2dd7d5f26b4479a0fb06c5e3d4664a93691bc3c735002081e853a202557e1e49"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "82109.webm",
+    "sha256": "2e13810c78b939996cc525705590b1602ad5c86b6d8b33f8d9a1ce4869f0e073"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "23226.webm",
+    "sha256": "2e1635061e62ea0de6415ce3180a9eecce9b7ba828ab42a120001d5e62ba27b6"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "2e176ce01162e3b60f1000a78f11dcbeaaaf4a0a27e4dd700d1c5064c8a8812f",
+    "source": "ibmGestureTest/user28_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "121922.webm",
+    "sha256": "2e98ec556fd7c75f1f27245c0c5c38742bd8f4e642076218d5e2a26455bf324b"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "66941.webm",
+    "sha256": "2f3447cfcd72b0261d41e80e3b145803d92c78b7e6cbfa522f65e9610bbc7389"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "90646.webm",
+    "sha256": "2f64b320a6e724422bdaf22a11eec17a2b69d1d924e0220b497893c549728f01"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "98943.webm",
+    "sha256": "2f88f09b622ace76973a014384cacaacdc60d5b285d757ed0082bb990cd087ce"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "60467.webm",
+    "sha256": "2fbdaf967d55971d354041140aacb09d2d8f2831d6b4b9e6fc505d991a99c12a"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "154697.webm",
+    "sha256": "302ee34ede3814a80f1259f638f1156cf6538bcfae65a48aa7bd213eae561b43"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "38646.webm",
+    "sha256": "31726e2dfde9bf522829ba514f66bbd8f5c67e3260db982076c3dbe97668c18f"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "natural",
+    "label": 6,
+    "sha256": "317e7573d67d4ddf7fb9e80b08f48d53b9f4163d0be81887561abe7b2a40007c",
+    "source": "ibmGestureTrain/user01_natural/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "natural",
+    "label": 6,
+    "sha256": "31eb37d1901620c49ada322d0561fc6ead17434ad1c312c1aff30ae16d5b7aad",
+    "source": "ibmGestureTest/user27_natural/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "109256.webm",
+    "sha256": "320866fe27a4285b28e86ac6dc4fdc71d9fa00cfa73cc8510f27d8ca2fbfecb4"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "204753.webm",
+    "sha256": "324ffe1185dcb585e36c6efc6d29ab0ceab8f7f2587e525bca4aa665bb8756cd"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "203086.webm",
+    "sha256": "32723a5d24107ecfe51c3718951217eb369489f3533709bd3a51b9fa9a8d2939"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "32e1268f6e3f49e1b4509bd845e52ac7400f925d7240f278d51fbfba9ef54de4",
+    "source": "ibmGestureTest/user29_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "181003.webm",
+    "sha256": "33a8952a2423bb479327875146bb6d894d4a4b7fc0d524d7b796b4d348164ef8"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "200847.webm",
+    "sha256": "33ac024d3794e1c33641cc01d67452e56ac59d4ffc11483c7c1f167d30fb511b"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "131938.webm",
+    "sha256": "343529b21419e1ddb9e6e2708010955e06035880c6171547235e717eb6dea723"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "33158.webm",
+    "sha256": "34453c19813971c1c2ad80fc28db79728ffad4ae4feff3712411b5f81f3fca62"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "5009.webm",
+    "sha256": "3569a2f89fe7ba7d8f8344de39ca058e86253cc91aa1a4e8ed2e956c12dfd354"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "357c4f820dcdec2a327db281bdc64bba5046d0bf784597e7698acc3db94fd52a",
+    "source": "ibmGestureTest/user27_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "3597700a3b17872f4b8725057b4c1ced54f71cfa32a6b429b463c5b0fd668fd2",
+    "source": "ibmGestureTest/user29_fluorescent/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "35c0d37efb4ea5c7fe459985d28c7b5444144411de4db47264bbbeca693e1cbb",
+    "source": "ibmGestureTest/user27_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "64319.webm",
+    "sha256": "361ad3f069be027c1bd67928af51c493089b4dcd5787507df42a03509c1858fe"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "166003.webm",
+    "sha256": "366522182ba498a317106197a59e8785a575f2b389b6c87880e0b1ac6bb7e16f"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "36d7a7a085d2aee4eaa1971b673f0e7afab7e74e7b4d67b5e9eb17e214cc0fd4",
+    "source": "ibmGestureTrain/user04_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "217571.webm",
+    "sha256": "3778fdd5f0a5921eb3c208ba3f217014005ad41a7bb44c464565ded5abb375be"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "103641.webm",
+    "sha256": "3792f8ff6069ccf272a9e3f577633a2ad8b7170ac4f696269b0ddaf2b00e0a7d"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "natural",
+    "label": 6,
+    "sha256": "379cdae7780f676c0645142f9910f1656838d1b8fc6eeb8611cf976516d52fc1",
+    "source": "ibmGestureTest/user26_natural/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "lab",
+    "label": 6,
+    "sha256": "37b19d5b53feed4bca6032cc0ae862ebd1e188ce679799f94cec44a534572301",
+    "source": "ibmGestureTest/user29_lab/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "70585.webm",
+    "sha256": "3898a9d1b34e40b2879cf7a0586bfbbe0767f1e07b97880d45b684448146d3c7"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "natural",
+    "label": 5,
+    "sha256": "3902ea1ed1f4e40d3b1f708926fc87d4045a1a96f2779ef094acad0be349064a",
+    "source": "ibmGestureTrain/user01_natural/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "39591927edbd294a4ff794e81e44bb11f0955636b6ada32a6db38de2eddbdc70",
+    "source": "ibmGestureTest/user29_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "36139.webm",
+    "sha256": "39871cd09c9e7d6cdecc9f5a7004357e7f34faab350fb1e344bd2c7d60f6cc13"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "173521.webm",
+    "sha256": "399990584efae3a6cbfa24fc1e4171152ea0d2e7b4eda733f74a1bcfcad111e3"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "74226.webm",
+    "sha256": "39d5e450fbc16406156d8c70b7702c615ceab8798b08fe1eac16e4e8c90eca57"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "142356.webm",
+    "sha256": "3b332d756cf298438cbc454882047d44ea183af54a37d44fc03504a3dd76e842"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "7935.webm",
+    "sha256": "3bea8131711cce225cd63c27aae34064f4165b166777c5b77425dd2768db7aeb"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "143941.webm",
+    "sha256": "3bfbb3688d4881ea75f7a2186cb441de6376e3141a6bd528d548c833b602af76"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "217641.webm",
+    "sha256": "3c07873b15dd6f8de253e178775c43b00bc6f8b0ee4bea596801a1dea8043f31"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "lab",
+    "label": 3,
+    "sha256": "3d122855f82635a78249deb6f86bf4843b55bc081bc5ccf4a904d5070328781d",
+    "source": "ibmGestureTrain/user02_lab/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "69703.webm",
+    "sha256": "3f1f35e2fe013f18d09913946ba153628972eda383416c4ceae971302352208d"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "led",
+    "label": 5,
+    "sha256": "3fcface784815bd6acccfa0de145ab93b0c4aa5002a2224ca2fed6c025f079f1",
+    "source": "ibmGestureTest/user24_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "19088.webm",
+    "sha256": "3fd2369d5b13aeaceaf5736c51e65a19960649fd5eefe28411157513ddb0eb78"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "206.webm",
+    "sha256": "4047ba44b13a8b10a09db57d667bdd87c679d0f0924c54e6086c5f677653ef1b"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "lab",
+    "label": 4,
+    "sha256": "4059966343c9accedd4c09c88c00071b5dee56e63655481118fcbb082beb91bb",
+    "source": "ibmGestureTest/user29_lab/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "led",
+    "label": 4,
+    "sha256": "40904eba4dad3454d6f4220c560e1320faa28279db2e5e99fac796aedaa99d4a",
+    "source": "ibmGestureTrain/user01_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "214537.webm",
+    "sha256": "410b7a2b89ec9a331ce1e4c59fef1ebe746291a5aede21da462e2db231236259"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "led",
+    "label": 6,
+    "sha256": "4127673c8c3a1283378b419ed061e3c78f8a23801ab9bcbf46758202b1f3d309",
+    "source": "ibmGestureTrain/user01_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "56383.webm",
+    "sha256": "4128bb46017cd41dc7cb9190587321c89ccbfa0c54f550918daf837f59158fdb"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "natural",
+    "label": 6,
+    "sha256": "419b7af01a1b7479cad69b1c4abd1b99b7be53003a196b84a049c5b292e090db",
+    "source": "ibmGestureTrain/user02_natural/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "420fd7ca43c5dc8f2b328a62d746eb61ba3102c7c7a15920d48aa360fb0b229e",
+    "source": "ibmGestureTrain/user01_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "216772.webm",
+    "sha256": "433e16b7e4862b4bd69d421be99dc4e3a8836ebf5b63e83c3dc949c79538253a"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "led",
+    "label": 5,
+    "sha256": "437edd7ef30eba680871b0712af4a06f7cd2fa345414a25edb44bcf649ffb2fe",
+    "source": "ibmGestureTrain/user01_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "83372.webm",
+    "sha256": "4386e33aaaf2c64ea9eb9506f7ecd8ec5c6992c8ccc9f1d84a65788d223257d9"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "44514d3513479ee66ff9fdc9b08027b9f99a310edc630e49952303b56fda096f",
+    "source": "ibmGestureTrain/user04_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "4456c40ea5b860b6b82572e9ec2347d85d4145363d14c5b4015970a8292eb263",
+    "source": "ibmGestureTest/user28_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "103842.webm",
+    "sha256": "454bc1ffcdd5ce57918054feea7336e79032ac8b1d21d201b70f060a5699be48"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "42504.webm",
+    "sha256": "45c06015672984cb51d7536cff44a46ffa82a80f19a0fc727b106feadccb6e4e"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "119183.webm",
+    "sha256": "45f4cd2595fee2d264bab323ccfab5b1d07d03be073e7c215a4ac73e46ae3dbe"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "125857.webm",
+    "sha256": "461d43bec6a6e66da7cdfdba9e9f3406a9aa5f90a16f0850281d2385f3cb878a"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "led",
+    "label": 3,
+    "sha256": "46a360a789016bbb999370e2452e475e4d56bf35cd32487618257b19ff3e8a85",
+    "source": "ibmGestureTest/user27_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "6785.webm",
+    "sha256": "46a5e48887f53414822371b34174a0349d742b74797e971ed9d4663814459164"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "200719.webm",
+    "sha256": "46a985d82946042a3b3329c61bcd5cd2b494f2bb22372826eba166d0e6a210fc"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "57358.webm",
+    "sha256": "4708ffc22ad36323845c33c7dee1af90b00f973a2d54e57a1c87762f36a4b0eb"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "47a6548fa8cd3166a23751ad03e3d7a373442dbd8d1413eb7743221707c9e441",
+    "source": "ibmGestureTrain/user02_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "126890.webm",
+    "sha256": "47c0ae1b92e05659d5a9718086f156be26e9341b7a9b39b3ee14e7de287fd106"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "114789.webm",
+    "sha256": "4817188a79e54231a8fb46fe246069eef354cacb0e67ea11e343778304570adf"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "4852c21ef4a0ba3bcdb83ec454f82722e41008da849da5bf331c734022cd8e59",
+    "source": "ibmGestureTest/user28_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "33581.webm",
+    "sha256": "485b0b233a474a1e7dd92df1c429c402e371bd851c7c26d150df87c2f77123e8"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "lab",
+    "label": 3,
+    "sha256": "486bf1d9f7661d0cba3a6732361568d8a205a5e26a313955c129672e404c7bca",
+    "source": "ibmGestureTrain/user01_lab/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "61162.webm",
+    "sha256": "4899e135734295969d8670ad8888ff64ebe0bd06638e41cb55f52277d4537b5f"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "158538.webm",
+    "sha256": "48b2420077b4e0790f9e47d7e0cbe4f6f3c3d5e2d66c05aeb6ddcc7529251b5f"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "183031.webm",
+    "sha256": "49366f4967ee02d092600d17d7f0eb268db64acb085997c1bc485173bda8bb01"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "165705.webm",
+    "sha256": "4a358e19fbff14e436930a948d4bbffce96d9430dfbfaeac40cb81ff8ab86b14"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "49546.webm",
+    "sha256": "4a37f5c61cee435c38f50a26f51b0213146d0df4bd693db7fdb83bb595443556"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "184342.webm",
+    "sha256": "4a3ce0ac3b8d5cac9adb937a62dd7ab974631467076b433fa444e20183dea170"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "11978.webm",
+    "sha256": "4a751bd302f6542d746f472eba8ae9f1d7dd3d94e47a6244d6b0838ddb675c2f"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "15926.webm",
+    "sha256": "4a767f792b82d339520ee44a750e41b77e6ef39f2247a9529f260cb14ade0da2"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "led",
+    "label": 3,
+    "sha256": "4a7f4a00e6f55ac0726c63c7e4787708e62360c23fb01ca8c8012bac3f71fd61",
+    "source": "ibmGestureTrain/user03_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "32363.webm",
+    "sha256": "4abb82265b77786e30c734c789113e8bb6eb50433f56dcc7aa1781c3101d52ac"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "56568.webm",
+    "sha256": "4b3ffe8944c8dca8310511d2e98a4e943d8afe99f483d5d4a6dfc2ee52560aa7"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "11747.webm",
+    "sha256": "4ccc0d3acab6e0842e4fe7fec929dd59317364b3103c6a6f0129e55fab3aef3c"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "143051.webm",
+    "sha256": "4d1b391b0bfdd897b7d889252e9fb3c019240515b2993bebebf09e2682e8dd64"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "49358.webm",
+    "sha256": "4d438121bf7b210c6a7b353416351f1e7d1bf9339ab1a4f61c93a92611e293e6"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "24837.webm",
+    "sha256": "4de19f427e0ed96c21680996634b7b75e2e0f7aeb3d3febf1b5e7f12cb850fa5"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "126211.webm",
+    "sha256": "4eb51b5d88dfb197e034c5db74ae091324888662df6a16c3a6f06e78a3aedd4f"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "17650.webm",
+    "sha256": "4fad89fc71ec416263cdfa4aecbef138e4a2f3cacde9ecb71212fea1865efd3d"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "179237.webm",
+    "sha256": "4fe9cee9e4b82c4927749ffff594262096c6cbc5aff337612a6a55bc9e73c8aa"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "198844.webm",
+    "sha256": "50113a5293ff06266af1e2b72e9710d8c96e8a94d4c32642a38864e17ed19e43"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "216809.webm",
+    "sha256": "503b6dd8d017451e0c64d36a52792a633a36d699cf56b7caf2cc4e70d0c2f3cf"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "natural",
+    "label": 5,
+    "sha256": "5050225f8ad89150e4e230604a174feb4b6295adac6cca8176d0373c68b19eb0",
+    "source": "ibmGestureTest/user29_natural/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "50b8ad37c7fb7f81db209b2aaaaf79f1ecd7163def466ac18f3a759933e76b8c",
+    "source": "ibmGestureTrain/user03_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "5112fb6c904dbc73134d73a1a7a5cb9d6ec1f9071b4b3f9546fc0961c8cb3d96",
+    "source": "ibmGestureTest/user27_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "29495.webm",
+    "sha256": "5149316f39e00bd43f423a6cffd6c53b7b8aed7e482788667a82ce6dffdf8f71"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "33395.webm",
+    "sha256": "5158163b8333bbf714edf80f2f1ec546b7dfb7e23d37bd41bb91874498ff2423"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "led",
+    "label": 5,
+    "sha256": "516dd85867104f2327404cd016c097d9d0c044d933af3005fc121b32f16bae83",
+    "source": "ibmGestureTrain/user02_led/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "led",
+    "label": 4,
+    "sha256": "51cde5effb9ee16e005177d4ffd9979c65889979b5a8c7c3b989871f5f2bede5",
+    "source": "ibmGestureTest/user29_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "51de97f30a08a97495eb843b3d0b29d35c2a13623b6c3f6e0d455540c2156f86",
+    "source": "ibmGestureTrain/user01_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "natural",
+    "label": 4,
+    "sha256": "51e6c719998a02b9ee08a8a6d6afd4423ed28750dabeb8183988c3f21e9bea4d",
+    "source": "ibmGestureTest/user27_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "38226.webm",
+    "sha256": "51edbe96459708d4c681e6035dc99fbd72588b55bbb5baec3dfd70a053a6d90e"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "193595.webm",
+    "sha256": "5200d9db181b685a25c53c730b6e2bd617e83623b0f855bdb74ff2de1a3778b7"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "led",
+    "label": 5,
+    "sha256": "52797d5dd610ca72306487994c492ef71328c441abc7fbfc030ed1c41dedd21c",
+    "source": "ibmGestureTest/user27_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "203992.webm",
+    "sha256": "52841a7bb0397efe67152c713362bf626a5ad68ac25916aab63abef56ea69e8c"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "546ac60f3996c075e878841ce4012ee7dc798a1933555293ac81d856bfab4c9a",
+    "source": "ibmGestureTest/user26_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "155923.webm",
+    "sha256": "548eb21b974fcd1124b773f403f344fb0789ef76d3c72b14bdacee00922100e4"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "31654.webm",
+    "sha256": "55944b51d6ecb0baf7ecd5bf37e8a3d67ac0b32fa93e29e1976c0dd5ec58dcd7"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "158353.webm",
+    "sha256": "55bab18dabefa96fa1daf256d6d93faf87f17452a026fd3c373abf581c392279"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "140317.webm",
+    "sha256": "5656c34f9ff8e7a8da9c2d995a8da52008198b3e713093dc3c1d46b0a17da696"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "lab",
+    "label": 4,
+    "sha256": "5794342803133622a4e124b9e3d7fc9fcd00a1cddc7810b55ed1cb1eff63b09b",
+    "source": "ibmGestureTest/user26_lab/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "63599.webm",
+    "sha256": "58097a8b723801d4152a480c8d9e3bd4b423d74f30491f15a95d3fce85215bed"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "168029.webm",
+    "sha256": "599cd10e298c6a01ec91f63516971357705f76a4a757d34e4cf069474237e849"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "144311.webm",
+    "sha256": "59bbda9729d545c89ff9a05b137ba0a896cb5d72d116f4050cf3aaae20912d7f"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "natural",
+    "label": 6,
+    "sha256": "5c68cfed60b3bdba7f93b5f46bbae55aeae643a180881d252a288dae3bba2a58",
+    "source": "ibmGestureTrain/user03_natural/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "209704.webm",
+    "sha256": "5cc8c584eef5e45729edd1ee127b67fad5188edf4349acd4f897d76092c098c1"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "104140.webm",
+    "sha256": "5d4f5efb7ef0cc9d6bc57869f5fbcc86fce10a29e688ff061f0196d4dcd1a3e9"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "natural",
+    "label": 5,
+    "sha256": "5d80be3cc3bf28901fa666553c8d0b977d65e07a5db5b58e8eac237cd7d242d0",
+    "source": "ibmGestureTrain/user04_natural/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "151151.webm",
+    "sha256": "5d997834459bb6ac630c9087cf045f0e5e6bf205684ec1d4a1fc1ab8f172d34d"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "led",
+    "label": 6,
+    "sha256": "5de74cf5a99a0d78c81eb67901e390ad597a0bbcf2ba56fb21651f1b9febc3eb",
+    "source": "ibmGestureTest/user28_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "91736.webm",
+    "sha256": "5e12222e4cd3a7cfe451e542038cd043e75b2677214188706e028f681d53ce66"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "lab",
+    "label": 4,
+    "sha256": "5e5e3ff41af0ba79c5ee07289480ccee8fe15b1825601e0d3e2338cdb1b1c641",
+    "source": "ibmGestureTest/user28_lab/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "154208.webm",
+    "sha256": "5e9de8509c43447998625725bf2a4d8fd0b65d3d0cf0d660ee173f44ba0105ff"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "led",
+    "label": 6,
+    "sha256": "5ec8a703bc4223792dd4fb8d85250960da95c51d0ffb74d4d557b3a2174451be",
+    "source": "ibmGestureTest/user26_led/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "5f7a7188bb6f9d7b3e6b6258dc546863a395a032ad310ff92e3bcac08590cb19",
+    "source": "ibmGestureTest/user25_fluorescent/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "5f955a30b888ae5e9f7cbe1ed8e07f1b234871098f2a72524bae3637cf346471",
+    "source": "ibmGestureTrain/user02_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "27484.webm",
+    "sha256": "60c1efc9200b6ee73df2994b7e5c1ead0187a894a9002438e9ebb1371190cae7"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "67793.webm",
+    "sha256": "6152522210c39ae6561deaa4eba96c1d82340a1b5bef9c8b450fa841a641e9b5"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "led",
+    "label": 4,
+    "sha256": "61e5dcdd189ba008ac424d47975bec0fbd0bf55ca9ba2e0b91e9bdaf94edfdaa",
+    "source": "ibmGestureTrain/user02_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "39277.webm",
+    "sha256": "621b717f26479eaf8b1e76a6abb5b081a6334fc4930ed614ec0c37d28003179b"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "104036.webm",
+    "sha256": "6250ad0a3b4c89be5d782e4068518cc9a73c6160ec42b6158642dfb1aa77abb4"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "216055.webm",
+    "sha256": "625872a564cfd359072a8c42d90245d579bfbc12c258d1c95b87ce1f4abaca3f"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "8564.webm",
+    "sha256": "627298aa4a6363f88bd0b81566b8ce923c0dc8f7fa51ac055dfa21bb2bd03648"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "160452.webm",
+    "sha256": "62b1691c15f14076efae1d252a4c297df420304dcdb57839b4ac9acc1a7cb506"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "207402.webm",
+    "sha256": "630eeec113bf67cf3c408b7ec2565d2c119ab41c7db559a69f1cf3978c7ce192"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "95339.webm",
+    "sha256": "633e62b895a7364002fe6b595f8aed70310d9d40f490172d13f8564efd58bffb"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "199743.webm",
+    "sha256": "6350252dd33c66916ca3421592ff3f8056245e8c14976c11755f692dce7ff5a4"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "67341.webm",
+    "sha256": "63760453fbd262f63e7154ec09b46da06d32f7aba3b18a8bd13b348a3e97b668"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "637c391b6c2825e210d84222ad1d542a8d58215ca06456ef4e22bc7f868bca3f",
+    "source": "ibmGestureTrain/user02_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "63aa9757d972f3cac43d3cb3cf88f7293f3a2eb510bc84be25b67251b76bda80",
+    "source": "ibmGestureTrain/user02_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "natural",
+    "label": 5,
+    "sha256": "63c2bafdcf5096d1bd97f089ee2506d816913854a65bdc1edef03eccbfc4bf6a",
+    "source": "ibmGestureTrain/user03_natural/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "led",
+    "label": 6,
+    "sha256": "64150cdf2ed2531889afdffacab9bf9d806f835743b02f633a582c2580c4a452",
+    "source": "ibmGestureTest/user29_led/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "natural",
+    "label": 6,
+    "sha256": "643dc4a94d749fb9cf7139bba0bbb250a68b6500972a906087783b59bf4df77b",
+    "source": "ibmGestureTest/user28_natural/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "18436.webm",
+    "sha256": "646a3b1aecceb445a9ae633c9e23c9c3297cfca0c3ff4b9af089e440b9bc9822"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "9152.webm",
+    "sha256": "6503a3ba2ba53a81f0fce63c09250454f1a908201bf320fc2735dc6d7e2be41d"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "117341.webm",
+    "sha256": "656bdad1c031af0f8e05e3db3592884013233b66420c5671577e0cf68ba8d888"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "140033.webm",
+    "sha256": "659b7a36d084cd38a4a0589a2fa0f7d8fe6bb8b3098543052d59576759c6133b"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "166933.webm",
+    "sha256": "65be6aecb361459ca4341084d9e522fcd2ee8330dbb64c45a67fec76b525424b"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "natural",
+    "label": 5,
+    "sha256": "65f022c47b4d6cfaf9b96b91b894325d9216f92e676eba061c6a26f195cca91f",
+    "source": "ibmGestureTest/user26_natural/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "61881.webm",
+    "sha256": "660d819e773475a3f7cfd8385b97e5c83ea64aa9e6139a062163fb9e6df246d5"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "130528.webm",
+    "sha256": "66972a7290269f3502eeb0abc576cea19777726afb77281aa797e4d8c242533a"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "168229.webm",
+    "sha256": "669fd0c368104f68a1fc7fcae74235deec81d1763765e6d09b440f356f05b929"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "led",
+    "label": 4,
+    "sha256": "66e7e49e9dbc848682fb2e4b0681b37cfb0fcd0cbfa3736574f05899a40409c4",
+    "source": "ibmGestureTrain/user04_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "55925.webm",
+    "sha256": "672777434001cc9f23239255e649df318114ddc65cb0b705e8a67c5e156189ab"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "led",
+    "label": 6,
+    "sha256": "67ae77c757ef3f1095efc66c5cc20cedf70ef59a266c5e50d136df082e8d07c5",
+    "source": "ibmGestureTest/user27_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "148770.webm",
+    "sha256": "67dd979d8b4c3bc1392805b7cf30df1b630db3c5f56bf0ef04339b368eb96056"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "175512.webm",
+    "sha256": "681185b4f1f4a611587eb39c15ba7255a3e1a8413b44b43517973111830d77ca"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "45227.webm",
+    "sha256": "689e8f869ce15aa912d3a4ab9db574522f02aab471a83f62c884eae0402df43d"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "68cffabfa7973b8113f86d1a1e42a7f183978e3a8a1e1590ee4445698163195a",
+    "source": "ibmGestureTest/user26_fluorescent/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "lab",
+    "label": 6,
+    "sha256": "69093d101f2bc28823fa3c36020e24df8921af994888cca85285b8034fde1621",
+    "source": "ibmGestureTest/user28_lab/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "173643.webm",
+    "sha256": "69dc32fd36e97540f15f17b9f045fc3869dd38f86a0da6d0703c2d067bf1e117"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "69e2d8c752de930fb1d6cd2b5b81a34d882c68af02b8acbb6dad8ec3e81adc05",
+    "source": "ibmGestureTest/user28_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "210912.webm",
+    "sha256": "6af8ba76d03d1bb4e30dfe3a90aa08f73a81abeccd6ffbdd765b160098736079"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "181378.webm",
+    "sha256": "6bbb79c8109bb4f41e14eb5af76b222c3ca603d1dfad0c74c55b5892cc57ebc3"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "89496.webm",
+    "sha256": "6c06d1c1d6e670912b9754252c050724aaac109dc1a359f88c56b565dd93ce31"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "48472.webm",
+    "sha256": "6c86eb048ae6b9b3faf99d601f52effb7e40d271dac72c63f00f4020d1875b07"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "127009.webm",
+    "sha256": "6cc0e02a595070883000a70f18e274a0e5ab403edd4ddc31f9139d75ad38039c"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "210327.webm",
+    "sha256": "6cc14f1298383124259cdb5dbaebe3c55833cba32f8a1ed2d2779bd6915c972c"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "96312.webm",
+    "sha256": "6cd49bc99afa4e9748802188b0995d906c7be8452f06bc3ec61792c906ca1d86"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "147451.webm",
+    "sha256": "6cefbff54a264a782ef45ec6083294f07e3f7b3cb7bbefab5a6f1ad0752c0cac"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "142852.webm",
+    "sha256": "6dfbe755809136f8f18627b855af656d67d04a348030013aab3fef5a86ebd135"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "6e012a3a41858ca61f19810319382180c8fddfcd510322a07cfa8b0451245dfc",
+    "source": "ibmGestureTest/user29_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "149489.webm",
+    "sha256": "6e534d3b2ea066ab2da1d7cc3507d9cc1f7b9235b17bdc528c7c0f3d76f15781"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "196021.webm",
+    "sha256": "6ed1dd13b9557465513a37a65bd32eb7ca04032e0db6e2324467681c0d965f08"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "3304.webm",
+    "sha256": "6f7987e53dc1590511da239e91b277de45ea120b19a29086396459171ac4461e"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "natural",
+    "label": 4,
+    "sha256": "708975dccde67515992cfc5375cef99de257929a5630616b6dcbdde7934e4498",
+    "source": "ibmGestureTest/user28_natural/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "natural",
+    "label": 3,
+    "sha256": "70b71e68dd292808be3239233eea91853160191b040425d1dacf0c5ea84ffba3",
+    "source": "ibmGestureTest/user26_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "184328.webm",
+    "sha256": "71c987269b1037b85a3eb5c59f33ab84f65a71b36aae65fa31f23aa789ba05fc"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "16512.webm",
+    "sha256": "71f2cdfee08ee2a34b90fa15d04a6fd6e1c4d6faacc7e96e81f420e4f5fa090f"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "163470.webm",
+    "sha256": "7292404b31f46b6677b9610c6f096cfe4ae0ea2c569d3412606c274842b46ae2"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "23014.webm",
+    "sha256": "72a989b795af014fbf43542054e99d2dec4b6db32518669f248629a87e0015b2"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "93315.webm",
+    "sha256": "7324dc5605d8e050ef9c38a36b7a8d6f606c7ecf2e9fa5c7dcabda44bc37393f"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "734c282fdde7a058390d17a0e53e308272306e9d80e68348b95f69d0bf7599e4",
+    "source": "ibmGestureTest/user25_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "177810.webm",
+    "sha256": "73baa99af44ece55e50a398bef0e8b256be7d187216da5a08164d4d95329c95d"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "120996.webm",
+    "sha256": "73caa0fabadd2b334446e685c3ccb8e2db351d7ee5fc0286b732a46bf50f4c97"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "171612.webm",
+    "sha256": "73fd70edf6e1c8aeb77788a76ce27941dbdbf4ffcf5be23f4326ebdd944312c1"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "186292.webm",
+    "sha256": "74b620c76c405fe5a98b2977a13fe67c41efa3997c31c248bd92a710d11a6d65"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "129946.webm",
+    "sha256": "759f4b1a10d7fece1279cb3aa6731cc4e42f75e804b2183a721f8f1880ecefed"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "80694.webm",
+    "sha256": "76a1b27aa528980486d49b0f1fbdfd2446957c15fe1fd37c6e3c64e63fa3d053"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "63371.webm",
+    "sha256": "76a61b00337efc1b4d87869c50f4b9e6bceb1f637a97ea41cc96b88191ba2c8f"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "67825.webm",
+    "sha256": "779925028db77f0bfcaa44fd5f5ec51741069a689dd8c5c21ef03868800f5360"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "57188.webm",
+    "sha256": "7857ca35842debfa57ed880b53bcf8bcb79f9371937aec8e102e54f2902739e1"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "7962fe4902fda55b19bbf9c0f348cbc86c64d8c2daab91645edcfd9108bc3607",
+    "source": "ibmGestureTest/user27_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "1113.webm",
+    "sha256": "798482a890e363bd8d6293de1488601fd1a4316416fd66eb85cf9e21c65701cd"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "79a846622d41f15805129986219dc908cedd1d2dcd34262ee635a934880b46e2",
+    "source": "ibmGestureTest/user26_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "51713.webm",
+    "sha256": "79c18679bdc4c8add3be6ff81ea346454bb23adf6d6bf6e3b78a6b8865b8329c"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "104599.webm",
+    "sha256": "7a24636d7c44c372bf56dcaad8bd2e1d0c1b30c19f0c79a8ed2a1635c4f02ffe"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "led",
+    "label": 5,
+    "sha256": "7aba21e09c3c7be667c5caab297839cc69a4271d6a56e0f27bd1189b29b8988a",
+    "source": "ibmGestureTest/user26_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "124039.webm",
+    "sha256": "7af59d58baf1f8650b7aebe1fe0bb8b20336801bcb0b7cb38040aab54ffc926e"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "60477.webm",
+    "sha256": "7af5b87dcc438358a1a2a094db9d584e3d58e0869fd96a61bee61f22170f9378"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "961.webm",
+    "sha256": "7afe171cf62c55ef2289d02e6f8e75f70dd66233e1643261d8d2c807fb0ce0d5"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "89686.webm",
+    "sha256": "7b10d090de35a4b91abce9ef0604df55c0376d72fb5b96e9a9df47da61f3d578"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "natural",
+    "label": 3,
+    "sha256": "7b39a9d9dd7c808b61701087908db3329760cb883222d11ada50e5a71ebe35b6",
+    "source": "ibmGestureTrain/user02_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "220302.webm",
+    "sha256": "7b5f9e375554292c4f970be86a46dd84d9cbb148240dfedb37d2a05eb28f7dc9"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "116148.webm",
+    "sha256": "7b87365155892c89e53c9339837f0a531f4b488676d7459d07e89f2cc64fad3d"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "43861.webm",
+    "sha256": "7b9db99edb0f24704588d1497b4d5ea6ec2e2f5a715a86a8f06cd5026914f482"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "213751.webm",
+    "sha256": "7be4016233459d1909ac4c75b6b5ba6d434f238ec6da92f6382fa8d6c37a89d5"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "24705.webm",
+    "sha256": "7c2f5d8c3dd7e9583fb58bbd25059b16056a16610fde95c6e18ef0927a742b98"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "7c49c8372da7256852b044808a461bafbc7ecff83b316cbc0eff86e3ce8cfbbb",
+    "source": "ibmGestureTest/user24_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "134523.webm",
+    "sha256": "7d2a8531526b8164805bdbb78f74e9c266dff3261eb5ad2cd014fe4e9b460dba"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "73015.webm",
+    "sha256": "7d3b019ac1a15d8bef3b32f99622144e1e05399b270f6ed386ac85615e787051"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "led",
+    "label": 5,
+    "sha256": "7d52dc086dff9468c4c80cb5f68a894f5889ea7d701447d74f757448f18a4c6d",
+    "source": "ibmGestureTest/user28_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "38954.webm",
+    "sha256": "7d88362e2ca9e98aeb83e60761bd17c8b10d246cd353f584896b905d0dd0929f"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "42793.webm",
+    "sha256": "7ddb0cfc4d985ed1160dbc32eabdec2d0a591191577f0075e87b2f2912794ae3"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "160798.webm",
+    "sha256": "7e5b7757e9bd33a53f30c63f58032d5064e319fd3b87b0baa0606a56b54a38db"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "7ec084415999b0c9398bf2024c88f5cedd962bccadbc45147d89b1b87b573bae",
+    "source": "ibmGestureTest/user26_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "7ef52b94fcfde57b7c2b39e9a9644ef0eb4db242ff03c46a60c5e1988b8bd76c",
+    "source": "ibmGestureTrain/user03_fluorescent/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "natural",
+    "label": 4,
+    "sha256": "7f2dd6755c5fbf9bef6e202b10e69fa220026468e7307e4c575351ed213bb470",
+    "source": "ibmGestureTrain/user03_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "166237.webm",
+    "sha256": "7fbd57a12dcd884487e4b4cc12c22ac9c66c4d868c8e9b8256dcebd10d30a2ca"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "205686.webm",
+    "sha256": "7fc83f52cf53a6ae91f3d3e6732e0fd4b4e592f00692d34edc1427d3747d55bd"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "led",
+    "label": 3,
+    "sha256": "810d247b54bfe2a54814f76c4bb8d062f0cd9a270e5e563ce8936a00c6394897",
+    "source": "ibmGestureTrain/user02_led/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "natural",
+    "label": 3,
+    "sha256": "812a6fb104a19da2215319c6adfa059a802eb7d99474a88ce0dccd4b94c1b7e3",
+    "source": "ibmGestureTest/user29_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "170270.webm",
+    "sha256": "826c9c7be89d21a30e7e0713803e01e6e80eeefab96b8b00d55f187b99d00b6a"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "82898dc1d20af2d900a9751bfa5d1dbbca2a083187d925412a4041ba3db93571",
+    "source": "ibmGestureTest/user24_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "120445.webm",
+    "sha256": "8312aee006c586be7c5abef32d578aa0eb9e26cafccfb4d17e0910202d0ffb3c"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "170123.webm",
+    "sha256": "8426ff4e42155af46086b82920ce59cc2869f860c377ecc851bffcfcc79c4c7d"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "5118.webm",
+    "sha256": "84305c1abec04dfa2975b51c3bac27234c2b9680d8de2eba0c6d59070a4db356"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "158429.webm",
+    "sha256": "8441ff5594c73903e54eed428f919f34127202da829384001ee8e56b7bbcf88c"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "847f5b7a656e483a9903475729ef5afd366579b69399d2687cd0722a2535004b",
+    "source": "ibmGestureTrain/user04_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "175539.webm",
+    "sha256": "849a8e404ea5ba4c9aaa877771907eee6290ff8bc16dac180ff3857a50c44160"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "39826.webm",
+    "sha256": "8526e8365228a44db6192f6e369087cd860ccff528528674712e74b5b62d6541"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "55968.webm",
+    "sha256": "85b026414b9ea2456b7ba02d7a4423209ce2a8ad0b850bf71d13522ad179379d"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "28528.webm",
+    "sha256": "8647211d8e25a2d299563c9c8340d3ac209f79582957446d5f5f08bbff707339"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "80436.webm",
+    "sha256": "86501bf1b697011111edf9c535037be7b7ef29da79067858279dc5b22daec630"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "50980.webm",
+    "sha256": "868722339d952e238dc07343dc837036e32cef12a78f804a7eab7cb4ea87610f"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "197373.webm",
+    "sha256": "880f06f09df9b5f2750887820572a53c8241e36f59549d34b481b9cfd1f30727"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "95600.webm",
+    "sha256": "884ecbb95bddd7f8503124c06b5aa85b48b2d68f8b4c133003bb3e683b134a45"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "219074.webm",
+    "sha256": "887e5c8dabc3e14656f674a323f961c49f67e8aa544c2a0664d9d505b6f2b096"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "natural",
+    "label": 3,
+    "sha256": "88bad0d633ab28ca73b51f065bfc6c967a1c77553790276b6489a807eec5898d",
+    "source": "ibmGestureTrain/user03_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "56349.webm",
+    "sha256": "88e4d11bffc05d011fb62bf3eff98bcf1f9add260e89a5d3ea3266b818170373"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "8a07f9f2734492eba4fbb4c7c6dd70853d8f1d3cfcbafcd5674e38fa974f7f31",
+    "source": "ibmGestureTest/user28_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "lab",
+    "label": 3,
+    "sha256": "8b11490a86a3d7dc017195dddb6e624c4b98c3f4844ed2c6f55b37128d827806",
+    "source": "ibmGestureTest/user28_lab/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "8cb546a60a7bf5d64477158694f16e438beb990c498165f78227e3b0d5f36534",
+    "source": "ibmGestureTest/user27_fluorescent/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "8d2a23d6df05f1eb0b1c3e21d78f698a87693abc3462d69f4fc2cce8eee4e2b1",
+    "source": "ibmGestureTest/user27_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "4378.webm",
+    "sha256": "8d488746e0070ea1026507bc58688309f7991eb524c13ac0e0c9296adb749fba"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "lab",
+    "label": 5,
+    "sha256": "8d5934acc3a905a852c63d77e59184e5082f6b035e9eec6e2e115ef31e0eb794",
+    "source": "ibmGestureTest/user29_lab/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "169121.webm",
+    "sha256": "8dab1500e8903b183617f3af0fae2ddaef89619130d2d67a8a2deeebf37d1e37"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "96257.webm",
+    "sha256": "8e1c453b806121e8e7b31633f44e0bface4a03b9bc81165a28d2dcf5e0913f06"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "37455.webm",
+    "sha256": "8e70f2dd828b8210869d32fa82ed1951f27c95222fe4c8554c8687b827756774"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "82636.webm",
+    "sha256": "8ef3b11c138aa6a4080607e82bce4c7b896400a6242d903480cb08a0d7645f36"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "36800.webm",
+    "sha256": "8f2d62a3fe08ca0534541dc82f12e4a97de250eef054c535de421f37e399c7a5"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "17055.webm",
+    "sha256": "8f6207edcd089a7ed523e4dd157f382f7086cc91f9ac4b7111a9f6de8df9051b"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "76365.webm",
+    "sha256": "8f6db4b2478618e18e931587964325f60fd0df91785e45feec0399390452cf0f"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "211345.webm",
+    "sha256": "9029d94eb89fa19675a635d11753443debadd1f40b818bfd0204de1a849ed4f0"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "903c9c9607ccd3658b4a9dae5dc0829bea23deee255110f2b46dbe8f91e63daf",
+    "source": "ibmGestureTrain/user02_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "903f30d120d08a74f14ebd3e7ff7634b92d6c27b7244d7a15f56c4eab3ed21ea",
+    "source": "ibmGestureTest/user26_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "28606.webm",
+    "sha256": "90b19707f763b9e093c0b7781dcb6aa71192cf9d830330dce8530b57f13d6f05"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "191558.webm",
+    "sha256": "91440212866253b1aea31dad0649e2107f658ed2f632f60c75db9de649f767bb"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "187644.webm",
+    "sha256": "91687bd1ea0f5c1844a037aa0c8cbdc06ed1077e7100b9da0edf13fd4694d000"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "led",
+    "label": 5,
+    "sha256": "917c31fadf6975f802c00aa6cac3529167ef2d341da01d8b8702930ac0ced6ce",
+    "source": "ibmGestureTest/user29_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "126799.webm",
+    "sha256": "918b918a08df43cc3446576758dbea58e2ef66febaef08ca963641b1f9291309"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "33157.webm",
+    "sha256": "91952ea15103a1cb34a9563d1270e7f2a817303bcbf2ad89d24100246e144066"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "led",
+    "label": 5,
+    "sha256": "9267259f8f1001ef9cef2b0f200ad8fff12568e8570860931f58df3c5c43d656",
+    "source": "ibmGestureTrain/user04_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "29910.webm",
+    "sha256": "92ba12d1807e776abead24db742f5de25c6aa5c5dd44fc790e43ad61888015d6"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "80776.webm",
+    "sha256": "92efd6d60de8294c4db8c1e8172a72e13ddf8eaa39ddaeca141082c2082bcf57"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "152497.webm",
+    "sha256": "931ae124ab35a17ca635cb195601d2b8be56f3e46bd3a3a85b267fb7bd6c520e"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "118271.webm",
+    "sha256": "9349c3edcd94effc8f8a0c6e4090fb8ebd38c9f5610657f8d2e5237171f1e6f1"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "183954.webm",
+    "sha256": "93d737fbdd04886f7cdc06ad7da8bcfdefafad07bd382b0981ce8e01c3468ba6"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "170330.webm",
+    "sha256": "95d4218c101c21d8a9a8757beb568c8ef9893f9a70a629dfe3d18ffce983a275"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "81536.webm",
+    "sha256": "971acfddfa760bc06a7a8596f7344c5f5918af7f7f9e59397c8174a712505aee"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "lab",
+    "label": 3,
+    "sha256": "97574dc5dd64ea5541b2cd828adda881f547182ac0a7294d17144cf962578d76",
+    "source": "ibmGestureTest/user29_lab/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "123918.webm",
+    "sha256": "979a4268046c18c500fba8c751e6e18d82caf40bdd60879fdc04540913d7953f"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "166924.webm",
+    "sha256": "97acf7375dbd0a58fef4fec54bd301e045dd1fa019299f01c48e5545986fd167"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "124806.webm",
+    "sha256": "9827950e7160a582bb9cb0b8d593221f5410045b5fa9f070e95a40ed41e55032"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "103498.webm",
+    "sha256": "9881ea9dbf11571b27982cb203a6eb6345893c2c7a02aff9920163d9125308b4"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "natural",
+    "label": 3,
+    "sha256": "98ca4fb54c7391f31b26d54b2c3da6c40236d0d5fd7a07c57e3c9d71ceaee48c",
+    "source": "ibmGestureTest/user28_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "158255.webm",
+    "sha256": "9901233bb8aa24a96b135da8b8c4ddf99a49e5a5e389c1cac748f2f36267d66e"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "193319.webm",
+    "sha256": "994e8c666d1193039d8281f9eb8607453b8ee478a3f14deb1e29c611fad74a2e"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "161497.webm",
+    "sha256": "9a7229f993443f7df70cdee2733df29bb373e5701831d8b2ba160c2a789d3248"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "218890.webm",
+    "sha256": "9a9227563c282162242957e965d3c0c71e4fcd29969c648834980bf36eb57266"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "9b368531dbcc67ae2f7185d47a84973c3260234289a3718c10bb8b93307df2fd",
+    "source": "ibmGestureTest/user24_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "201854.webm",
+    "sha256": "9c173cc469d915f10740f97a32b3139d2e46274a633f1828891feccd85c248fd"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "145547.webm",
+    "sha256": "9c3d7a7308cd607582cc0a7b911206df077987be5125f47b7ecbc0fe6d732241"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "lab",
+    "label": 5,
+    "sha256": "9c93a9f0d89672ca9c5e7b76b0cb920913b0e16badb7fcfc8e4eda27d6a478cc",
+    "source": "ibmGestureTrain/user02_lab/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "9cb4c340bb6a7c660cb8e2c0666b19bf11fef40c7ff207a07e9588d37b8959d1",
+    "source": "ibmGestureTest/user27_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "176278.webm",
+    "sha256": "9d5da0aa87b8f00f27dcdccf6ded5c951b2dd50e3e15beeee249dd2af6a4def0"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "169434.webm",
+    "sha256": "9db0e52ec486ad63b84a39dba234895ae20c8e803f75881fa1617f7f50497cf7"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "1870.webm",
+    "sha256": "9dd05374116df5fba433edb820b8bc210b8a6160f2fc0fe66e626f0c293f6b1c"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "98012.webm",
+    "sha256": "9ef066bbbd2c84e5c2008e35fceea31ac8ffe58034b429d368a696443abb8a15"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "185643.webm",
+    "sha256": "9fa5addfb73107caca6a6a76ff6c8c25828457e98b4c7c10018d2190b49f4a98"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "led",
+    "label": 6,
+    "sha256": "9fb79908223d8bb3f9c24d3ef361d4c95d9ce10422bf67190dab44a797dae7d4",
+    "source": "ibmGestureTrain/user02_led/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "9fefc96eb0c8b7ab074de2ef60cbc8dbdaf79146aed8eadb503794d72aee5e5c",
+    "source": "ibmGestureTrain/user02_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "4324.webm",
+    "sha256": "a02a79ac9b3bfed7699b843dae47319b53580063ccf62f1c8fbe07fc6f297637"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "54675.webm",
+    "sha256": "a035bfc348e7dd57800837b8c7b650dc5c30a5ed9295be6923bb3558811ad389"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "190335.webm",
+    "sha256": "a0833fe9ba07e8c48beea1b4c6b03bf79cba2098f64187c6003f1bbca3185eec"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "194800.webm",
+    "sha256": "a0da917b2000b5fee43e9d0fea515c8ba7d26a2a2fb23bf2c095ffb02d370374"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "38932.webm",
+    "sha256": "a193249f635f0e0c8af1ba0b6dbbce2e1e6ed759601646fcc08863488eb2e5c0"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "led",
+    "label": 5,
+    "sha256": "a1b9d5c802c1236c9426f49a21273142180bd480c4dc3ff84e29e904c5954756",
+    "source": "ibmGestureTrain/user03_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "170404.webm",
+    "sha256": "a1c913250a7d55a74df0e3d3b0b5e5e82b49f308e649c72bdcd465606d80b224"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "192839.webm",
+    "sha256": "a1ee571f581e7871b424d462c49e337730b191d5a0e37a3137b19d87a4e0359e"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "104388.webm",
+    "sha256": "a25e7db939c41f79437c1edaa7b5e5a0e1ed528e2e24dea030c7cc5a747015fe"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "147987.webm",
+    "sha256": "a2630bb74105a0375ce14af7ec28042bba90bc7e039ee573018f85660e1cb32b"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "119426.webm",
+    "sha256": "a2af81b3d7c927e7c387b2f1911d2b4c98a209bc814fcf30063f5f34a1757fe6"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "103362.webm",
+    "sha256": "a322452237fd7cda3699f000e028f81903cba1382f6821d2453d186db4ab7e66"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "186299.webm",
+    "sha256": "a33ddf06f062716a938c0b450b7740245d65528900fb256482442eff98ae8a07"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "98301.webm",
+    "sha256": "a39d697afcf05755f8a062a50d7d2ee422fa0dead11ded68e7ebb5171a68330e"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "178651.webm",
+    "sha256": "a3f7d4c05b0c0b7b5819cf9d7d99aacac0c18c1bfa8eba46722d3b3f8abeec62"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "33897.webm",
+    "sha256": "a3f90b027edd85359c9f57f164f1a2f2017b1b97ce9c6bea52719401c1c68431"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "a40f9972f17a2ececff6df5f38df758644c872bc1b094366f900186970e845be",
+    "source": "ibmGestureTest/user24_fluorescent/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "natural",
+    "label": 5,
+    "sha256": "a42101fd7158f3fa9dfd949cafb4782f468dad86d4912fd68cb6414cca449e0c",
+    "source": "ibmGestureTest/user27_natural/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "natural",
+    "label": 5,
+    "sha256": "a423eee8ddb8bde34149f1b82fe22fe02ffee81811dfb457a71f7b52e117ab3f",
+    "source": "ibmGestureTrain/user02_natural/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "114694.webm",
+    "sha256": "a45536e09a551ca28e0d70c6ca09f42254f09e3abaaae54e0f71541a27f17e89"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "a48abb41bb4636db86b2233dcbee8fa4264ad236dd159d1f82ac071917bbfb17",
+    "source": "ibmGestureTrain/user01_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "a4ea9a641401afc03a55ec2eb9f027bb8a44abbc9b3e88d801de704b9f75f64d",
+    "source": "ibmGestureTrain/user03_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "68874.webm",
+    "sha256": "a5050d07f902b139694857edb7421410e564d069b91e6f45ce91928160d2f4f0"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "153247.webm",
+    "sha256": "a5395747c199e63d99c966cec86dfc7da69112e3a840e51d6ad8881f5645a1d5"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "natural",
+    "label": 3,
+    "sha256": "a59210090170b4cec0eb31b4da199115d1dbcd9e9e7a94f07c43b08dbf4fbc85",
+    "source": "ibmGestureTrain/user01_natural/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "led",
+    "label": 3,
+    "sha256": "a6c956072f69f09674a4f2d8c958039d61b550ad8a4a44cac8d4451886786006",
+    "source": "ibmGestureTest/user29_led/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "a6e76b69522394d5cddfad9110991d4525fd919f94b292cdcb3d8c5d129d51b2",
+    "source": "ibmGestureTest/user26_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "114180.webm",
+    "sha256": "a73401e5f84ee25890d9af99e7e757af8ef0f3ed2be1d888ef415d7b9612d911"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "176519.webm",
+    "sha256": "a786392d0a82e19cdf01b868002b4048ad0bc3333aac9ee84121c7e68bd8b482"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "83691.webm",
+    "sha256": "a7d9ff5104a1ee12a226e7f401299cfa62ce3382fd7b84ba40b89a165279f70b"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "led",
+    "label": 6,
+    "sha256": "a8105174d6a2ce9f57d7f039ed2b97e30899c76ca1273ed7ddf0c0c79d898494",
+    "source": "ibmGestureTest/user25_led/6.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "a8634852031566056eaec3f77cbd5d99dacaf93c2dee7d5458adb407ae5d658c",
+    "source": "ibmGestureTrain/user04_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "10975.webm",
+    "sha256": "a89e315c4c3b699202355bd6026ea6d4476f48b4e05865e5dbc9e5cd7d8a29a8"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "54357.webm",
+    "sha256": "a8ab3b4dfc28d1d793b27d4e1d1481160bcb46e3b058542072574a88d1d19e0a"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "led",
+    "label": 4,
+    "sha256": "a8c6e1858e60a21e42a2f99ca78167b8c5df84eec1ade6389ba91beeeecd6403",
+    "source": "ibmGestureTest/user24_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "131301.webm",
+    "sha256": "a9027b60933acb20938190647ec3a2a139758bcd51b7810e9ff55c0d790b0e4c"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "124218.webm",
+    "sha256": "a90dd56fae42814aac7e526318f3463830b1dd894adabc2e2b973c0767f80646"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "198737.webm",
+    "sha256": "a941dff4cb68bed5837911404c068d9e8ddbb0955c4d7bb487ed59a581d3ef87"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "120038.webm",
+    "sha256": "aa0aa94bdf5136a779856131b326b9d2de736abd7636ca9937d90b0fafd64aa8"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "aa2af099fcfddedc39d2c72ca6ce90844327623299d39767c91ceb136b469b9c",
+    "source": "ibmGestureTrain/user01_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "184817.webm",
+    "sha256": "aaac4ad891ca14ed9a6b7d0b208e98140ab52277f3bd31467485ee2eac67eee6"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "152595.webm",
+    "sha256": "ab41e23664cc9ed7d076fb8057b75fe43b0c75b86742d2083d8722f43300363b"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "207985.webm",
+    "sha256": "ac3f8f1d5342a767c3635f0e181f54609dce622831f80667c37058fcb141cec7"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "natural",
+    "label": 4,
+    "sha256": "aedf84146df6dfc1d08193581856993b6ef1bb1e09b6d230c9808a86569b6fa8",
+    "source": "ibmGestureTest/user29_natural/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "led",
+    "label": 5,
+    "sha256": "af242a6975ffed8e04ce7d0f8f1ae5f2bb3571c602aa1d09ba5f3d297501e1a4",
+    "source": "ibmGestureTest/user25_led/5.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent",
+    "label": 5,
+    "sha256": "af526d3de86099a4c646bb2e571687b738dcee75e65702bb84de657055cc719d",
+    "source": "ibmGestureTrain/user03_fluorescent/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "147490.webm",
+    "sha256": "aff68c54a790a1109d18d30a8cede75c4d2e4fd350c718adbebd12c8e3ef7c3f"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "205818.webm",
+    "sha256": "b073e3c74df3cd4946d662c9185464e08e5af5c3836efc52bde6ea5e79a5abd1"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "10352.webm",
+    "sha256": "b0af194580d8a25f0ae4377e7b889f9eb783bf14dfd79524b5a174eae8337baf"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "natural",
+    "label": 4,
+    "sha256": "b16ec9afbe15590ebcc3ed54a2198639097197b1ff9d39b62651f6c7debc6b12",
+    "source": "ibmGestureTrain/user01_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "47220.webm",
+    "sha256": "b187851a8ce88821ed48d225b5977fca0d0d060501758c61b1917d4cd7f40da9"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "30104.webm",
+    "sha256": "b25dc761694e9f1c89bab83ab001838a9501cc1a8531aa21beb727a81fce6360"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "119829.webm",
+    "sha256": "b272a73bdde2dcdbe494c4a3815393a8dd995254150abba914ce6256b0d7217e"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "84466.webm",
+    "sha256": "b3927f03a9b9ebcb0cc3643186268505f5141fa6a1d47245f45c160efcc96146"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "712.webm",
+    "sha256": "b4eccfabd8c4bf291712c95f3e7bd2abe39564f8ee3407703562d8f38c9e0508"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "170849.webm",
+    "sha256": "b6360eb0ac199148a2b2f3e2eb7126d3b5e381953a25cb387831d1aecfd97728"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "205013.webm",
+    "sha256": "b6baa88d642ff217402d63539394c360c55937c5e4273812a5bb7a41f1e56acd"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "161041.webm",
+    "sha256": "b769c778d11aa84f36c8b11d1a7d281bbf13896f7ecacd3f741bda5cb4085068"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "34355.webm",
+    "sha256": "b770c180d20afe6ec1aafbfc54feee0d1c7069d305663d950807249dd3e2d215"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "8746.webm",
+    "sha256": "b7df408e5145ba07c7934f028a3a83dd3647501709ea9198af382161000891e7"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "163710.webm",
+    "sha256": "b8030b59841369c62e7816e951b3aef21a73ae3074f18992d85f365ff9f03c5f"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "87275.webm",
+    "sha256": "b8b82bb3954d9664a8cb7436198692aaa387f50ba1fdadfe2ecfd6f103abbc07"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "led",
+    "label": 6,
+    "sha256": "b8d65e0dfece6ab0c376f5eea5b55b2a9e49bf74ddaf1c38395e16bdc19c9c7e",
+    "source": "ibmGestureTrain/user04_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "191962.webm",
+    "sha256": "b8d6659c02da2eebcf1a1f1f5e750665f36c52133958ecab81731f814e8441d3"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "23178.webm",
+    "sha256": "b9140b91aa9270031b0f544a8c5c3e1bc0b99ed118d09a05d5460a45d4ef42d2"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "b95df8a823230a46a73587816fec4c914ea1a271ae612baca4f9104f611137c9",
+    "source": "ibmGestureTest/user25_fluorescent/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "108375.webm",
+    "sha256": "b9a2dd7ec778555d07e1711cd233f3469aabaec0beb8f5c893a40c8364b1350e"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "6246.webm",
+    "sha256": "b9b21c9774458b3291f141683e400b6734b82d0067ec5debe5f2fc7939fb480b"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "57548.webm",
+    "sha256": "b9dbdacca84ec95d5ce5da33738810f467680e4a079297c6c3cc498b12d9efb6"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "led",
+    "label": 3,
+    "sha256": "ba0a01b8df574e9121451822bc69dd45dd3eb9ea664ca19850f76bcde57b2e76",
+    "source": "ibmGestureTrain/user01_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "45504.webm",
+    "sha256": "ba14e8776db506abf1bb9d794dfb000dfa4cc764ecbc63a19feb4677c5dabf16"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "led",
+    "label": 4,
+    "sha256": "bad1b7711f7f8ad9b472ef8ee4b399962e78a7937876e11175f4cfc86a8a949a",
+    "source": "ibmGestureTest/user26_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "92857.webm",
+    "sha256": "bb241252ad9ea5fd8524f06d70bf6643c929056162002bd6fe96f20ac433d927"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "207043.webm",
+    "sha256": "bb5deee60749640c2c91fa499134893247f9bc77f8b500aeb9a8ace16ff1ca64"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "188731.webm",
+    "sha256": "bb79019284fd59a8b2e3872aff0d268cc338352ac5c903489b1ae2177eae9d10"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "bce7be6872a3381b4c3ea0f64ed8ca39134c6eecc1ec2ca860ecd6d53da8f56d",
+    "source": "ibmGestureTrain/user01_fluorescent/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "led",
+    "label": 3,
+    "sha256": "bf4d4d16c7613c3938e122fa709c719d7f911cbb7986d9708568344a4738b493",
+    "source": "ibmGestureTrain/user04_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "10098.webm",
+    "sha256": "bfeebc741802a92bb8c7d17fc2f29dc7b71e247807d0e2a76e57cfcd32d58dbf"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "9576.webm",
+    "sha256": "c022571554f04cbe7a3d74c24a18de5a149e76808f458d1d8ae6d57aaf05b0b1"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "100799.webm",
+    "sha256": "c07af9840f06ce5091f3c79c1dc87faf71821c0ef2270a175c828921aa905078"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "84172.webm",
+    "sha256": "c16bdf891e841be441282e992d441e5c47bed18b8c0e75552c1e689ee442e6cd"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "natural",
+    "label": 5,
+    "sha256": "c18948f57bb72092ab297a2e53eb87150bb7e752815ba592a962c91014702293",
+    "source": "ibmGestureTest/user28_natural/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "168777.webm",
+    "sha256": "c1bbc0379a78f8976dae747001a0c90533cf962e7760800d62dbeff21c257a3b"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "85790.webm",
+    "sha256": "c25ac8d54207259e940b4392a883585460153db5a3738f6ffe6402d02a3e0443"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "17916.webm",
+    "sha256": "c2bd098f49a9c83f7a7478196526e2c91c5d67adf70653a8cf35a1431531c802"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 25,
+    "light": "led",
+    "label": 3,
+    "sha256": "c2d94c0459bbe03717be973c2583700d0deeee9a03fbe390e9e46fcacf2ecf5d",
+    "source": "ibmGestureTest/user25_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "20135.webm",
+    "sha256": "c3547dec5a8467ed2f86ac1772a909d5c5c0f2d5730d7ca61e21afcb098a36ef"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "27860.webm",
+    "sha256": "c367096dd33025907e128b561d2162d9664b4ae1791e02827c82ca58d9f116a9"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "110673.webm",
+    "sha256": "c392ad55b001e77bdbd686054408aa7dc22f0f81c5310f1e8e9fe65cce3a4290"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "72679.webm",
+    "sha256": "c416280b1d6f38f87336b5f2d13204deaf17dc6045187969086978ae3077f001"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "natural",
+    "label": 4,
+    "sha256": "c41f17971ac56f2e00310412d2526efe767bfd81591124c58779c4eac77e1958",
+    "source": "ibmGestureTrain/user04_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "33659.webm",
+    "sha256": "c4c79bcc694ed06aedaffe716abf5a2ddd69f970fd184972fd3f8d29c79ef7d1"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "123068.webm",
+    "sha256": "c51d64b9dae7b7a693fec683c2277e51c7f0cf692ff4146e4ec6fd499437ac19"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "64846.webm",
+    "sha256": "c528f4f2ec4a0cdeaa5ab6e05545f5493ac73cb37f84719ca5de9e15255fd603"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "natural",
+    "label": 6,
+    "sha256": "c57af1672d691ce26f675aee7869f659510ba7792d50cb75743fe13017608efa",
+    "source": "ibmGestureTest/user29_natural/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "184753.webm",
+    "sha256": "c5858a44e377d799129295cc8946ac98f3eda1fe1ac61494a2edd14af6394fb6"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "54935.webm",
+    "sha256": "c5cdac0df6bc2a411e8f61dbda0379504ca5c9317bdb53172ba3c9d51b968064"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "52734.webm",
+    "sha256": "c60701b1ba8a09a42f0477ff95b4cbfe1b939905365985d63dcfdffd6dbf2115"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "115112.webm",
+    "sha256": "c640668be522ad5c94acd23c135d43a97fc025772b78e5b036482dfaf178d1b1"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "72982.webm",
+    "sha256": "c7167045c2a11e71f1e33336f705d1cf63b4baf3282e47c6fcd7039d84cde619"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "101343.webm",
+    "sha256": "c724b9418c10cff416d0f86dcde30fc369611ff08109119e91b6620571abc6b2"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "c7cb0e9fc05a90feafc79328a9bdbb92581fd1a38d5fffa59f4b99f7ff122dcc",
+    "source": "ibmGestureTest/user27_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "47106.webm",
+    "sha256": "c8433f6d1e3d9bded341b4c4eaae51b719d683842db911f45f4850ceb6ca167c"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "led",
+    "label": 4,
+    "sha256": "c8be667298385a171bfe72ab2203fea8e63b3bf5611b6805ca13f0ae7cb766c1",
+    "source": "ibmGestureTrain/user03_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "178590.webm",
+    "sha256": "c8ca51aa9c0acd8b59f5ca1ce848f844bd730fb35707fffd444715c1cad54828"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "51855.webm",
+    "sha256": "c8e41e28b16e66e63ecae74d50077c93936e9660ee1e0abc3040b7fcf616013a"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "193214.webm",
+    "sha256": "c967cb582c2e2325bf340b0d6fe9f9bf6319f020dba4eeeed2105f1de25bd128"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "209519.webm",
+    "sha256": "c9833492bf637fb751e3897dd249c9642f6ef6bf647d12e59565ce93f3ae991d"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "165849.webm",
+    "sha256": "cabe62d3049c71fbc3982f39d5431ba9ab9a02eaf600decc52c4a6763df152e5"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "cadb8390565d386910acb9ff76edeb258e949d821034e726867ee860edd1b3c2",
+    "source": "ibmGestureTest/user28_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "187580.webm",
+    "sha256": "cbc2ad134cc71f9176b08c0728dc6d89791e14c874c3030aafc30786f84ea4f4"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "188180.webm",
+    "sha256": "cc0602830343e1c8464f6b516bb6b955faff5c19a500fe9be5f266fad5514829"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "108984.webm",
+    "sha256": "cc76a14105ad6c41a7509cc05c7080782179095a72666839e2ab0439f8be5489"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "67287.webm",
+    "sha256": "cd5e53e2b3fe4e285b2e394e833135ee64e9655aa346fe3b56109e5bf79e3f0d"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "41457.webm",
+    "sha256": "cd8026a130563ff7b0f99774a1f7d1c2e9184350b33653210ef7d9b0d9b47705"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "160261.webm",
+    "sha256": "cd9c754423fdb9a0ec8cd60c1f28972d070107ca3e1b7b0b4f49102766739361"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "103890.webm",
+    "sha256": "cdf3a9fd8aff682a87d0b2c7443872e06b2225d163038e8b7158f3709b3ae9b0"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "natural",
+    "label": 3,
+    "sha256": "ce0067d9462c7fe6c196908dc65b7ebfb57e65dd712b05df51a47dc8990bb6b9",
+    "source": "ibmGestureTest/user27_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "43799.webm",
+    "sha256": "ce1574eb486b81d3898418cbd11ac7e3a6816496856e9022f6a3f1fd999e1598"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "192990.webm",
+    "sha256": "ce74adf1db9e9d73c18e977af7fd9aac871c8fbb62dba0fe9368c24ab2de4857"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "natural",
+    "label": 6,
+    "sha256": "cecc3d3faa773c91f4a05c723cbe244ba86191276169156aaa9aff605e8055f9",
+    "source": "ibmGestureTrain/user04_natural/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "150767.webm",
+    "sha256": "cee55e7c878e63d66f8d26eafe74759dfe72c14d4d05fb42ecff8275c9e9647e"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "121181.webm",
+    "sha256": "d0188adef73a287f2b44687e4ccfef4540967491a03f1abf30ed96bb92b4be44"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 26,
+    "light": "natural",
+    "label": 4,
+    "sha256": "d0cf5c29341b40f0cf55dfca987fa884de6c37651c2ff5ac16e9834120976db1",
+    "source": "ibmGestureTest/user26_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "202564.webm",
+    "sha256": "d0ea40ff21452987a42ab738282bade3c475cbd38270204275fb42f5e7488179"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "178445.webm",
+    "sha256": "d130d0dc24f230be222566872fdee2dff4cc7db09d80f255150186f6c84acb1d"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "110620.webm",
+    "sha256": "d158466e498bc46b2ed26d52ac461864fb8a22836cb1594b0b66839f8eadef4f"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "led",
+    "label": 4,
+    "sha256": "d16aea72ab63914cdd9bd882fd19eeaa19cb2896172d7808625342ac9f1dac56",
+    "source": "ibmGestureTest/user28_led/4.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "d207e6643479d30461b7d816ce388cc2e8b3da1c2eab77d5bc24c85b17ee0e00",
+    "source": "ibmGestureTrain/user04_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "120920.webm",
+    "sha256": "d231edb8b6823a57f91758139d6f54f920230be587248f0547c5012a38e981ca"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "43528.webm",
+    "sha256": "d2b3bb6cf63ad33235b7806b8301a93655ea08f98a7c443131d66b9b103bf7e4"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "d30b550e8bf51b37b7e8f08a613ff77e94df3bccd234548788d5a622b2ee5e33",
+    "source": "ibmGestureTrain/user04_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "180046.webm",
+    "sha256": "d34d96d8f5353e16c165c6f054832a6f9d58b6df007c77ed7f8adef612162bb0"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "d37f3164bd28cc50bfdab7b35d17c5f56b8d1478da946f019e07ff9b8e28f6d9",
+    "source": "ibmGestureTest/user29_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "146355.webm",
+    "sha256": "d38d5b804b653afc7ea327c254601a4f103aa03a594fd17f88866346ba8ffe39"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "18944.webm",
+    "sha256": "d40bbad8e3a40711a83a23e1eebedf230e75db5d9e0978eacbeebda86f9b872a"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "151740.webm",
+    "sha256": "d42f25a91046b40a5d71498d51d5e544808fd4d44f1f73e63d5b112bed8935a0"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "185743.webm",
+    "sha256": "d4362ceff88e2c460f79afc08c69daddc6e1cd578d84460464858ff196fb380c"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "d4a9f99ec759d9c3ddbea1f8b2f94c9649537d7944a984da1d28df679b4bc632",
+    "source": "ibmGestureTrain/user02_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "43009.webm",
+    "sha256": "d763249749a7936b189b04446f72b5fbca24f357a6c628c62ace8b8ad5e97f6a"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "139224.webm",
+    "sha256": "d7650d02cbf2fc2de8f6b4a3728b06b9c93c7b5729168688285d4f183190e8cc"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "148029.webm",
+    "sha256": "d7e78dfb9f780ee9ad3256f569fb52670cf43c00d4ea04c89528356309ac9f63"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "115480.webm",
+    "sha256": "d839be9ace8501769cf40e797040ade66384bca8d15bc57dd2494f9c45d0a75f"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "d93015e24bb055e72d50668562789acfd9dbc8bbb53f4ce60bdde923a48172e3",
+    "source": "ibmGestureTest/user24_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "32708.webm",
+    "sha256": "d9401370d7e6dee19d1dcb5197093e1acd767c48a738505f1618ed9511aa7654"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "213068.webm",
+    "sha256": "d9cdc75747ce2f3a5db1cb3b06d82c6e46700b66f8a493d331517bc2687aa039"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "23202.webm",
+    "sha256": "da2e43e236613218e6ca310007300f3700998f64a9e8cb580e2427cbfdae7d56"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "104732.webm",
+    "sha256": "da63a92a86c1ee94302736b000fbd3366bc7af4826b0c6951c67a7be2cd6cd36"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "174599.webm",
+    "sha256": "da9a09a4a14bd09681e1a58fc30e7f68e98af07912916f2e10e747dc2689a0c8"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "fluorescent_led",
+    "label": 4,
+    "sha256": "dad9673932ecf41f305312f5f3665b3b4fdf6f6ffb1cc1ea8e37c7b7dbabf768",
+    "source": "ibmGestureTrain/user04_fluorescent_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "155885.webm",
+    "sha256": "dadab3f08fc0e7fc133aa3abc052510d3b96bf13bbf3133503a4980a447422cd"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "78013.webm",
+    "sha256": "dae9629b9478e439759d2250b3d586f303110b6b1c1f3ee00a6fb5ef8cb666fa"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "21225.webm",
+    "sha256": "db68b2db2d9033e368dfe17e7971402cbe17118e674f339f5393342e589e93bd"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "161206.webm",
+    "sha256": "db7b2875d9ea6d755b73e84c3281a46a97dc1d01cb6c50b65ad09edf03b74cb0"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "72045.webm",
+    "sha256": "dbc45f0e93fa1a11400280a518a8f329f8cd74ade3403ef802b453eefb14d0cc"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "127476.webm",
+    "sha256": "dc1bc20c475b5387cf1b682dc561b3abfb476b4a621d8fcbdb725a7305efe3ad"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "55329.webm",
+    "sha256": "dc2e21bbe57eb32e67b63a379eff5c843539e0ff0fad628ae64c1bf32ef1fc6f"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "19242.webm",
+    "sha256": "dc6e4bef0b7f954ab6627989fcc6f3c237bf01f8d4d60f2bcf75fe59c7283fc5"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "8220.webm",
+    "sha256": "dc7dbc540f293cc661a868b092a2cba63a742da233f6ed00c9c324751372d5d7"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "219673.webm",
+    "sha256": "dd7e5915188fdf8e0c62122cb7b58f1d2810691b0719e195cd8bd3ae0f86f507"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "100961.webm",
+    "sha256": "dd970bf485a498eb70af0ba120ef05e05b4ccda5177b5f2fdfff737091acb53c"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "19993.webm",
+    "sha256": "ddd7c78b4caaaa8b4a262196e413227a3cd5c6a8d07e20fddb7112005c898edd"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "154202.webm",
+    "sha256": "def12d81e5eb1c711287ca26491e63374767b038e243fb8150cdcdd4893734bc"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "101804.webm",
+    "sha256": "df041b2756aee3e0db01a96b4aa8c18d4cb2e02e2b615fdd67b7530017bcb09e"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "161885.webm",
+    "sha256": "df4f757b191f1817e332a6c33cbde47b0c5056e28b3cd7f422f9144539596ec0"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 3,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "dfc1be3c7b2ef6751d2cdfe28035822a300f89f4e889b348ab2f6c3194b7c6f5",
+    "source": "ibmGestureTrain/user03_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "218363.webm",
+    "sha256": "e03be8c248a30bcbdb08844e3f90bb66baa3ce905ba88b0a1c91702f2db93880"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "lab",
+    "label": 5,
+    "sha256": "e083c10a4696ce0adf52c4591eaf0115e9a8037d05e835e426efef28040d8ac0",
+    "source": "ibmGestureTrain/user01_lab/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "164685.webm",
+    "sha256": "e09e20d271d56d4672439020b2f340b99862d563c6a70733175aa6c163cfaff1"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "e26fe0e2f225e87e4a2aa892807b4f69bf0e8ecae4ff71f1c2cd194427eaae23",
+    "source": "ibmGestureTrain/user01_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "64373.webm",
+    "sha256": "e27d80210f54c4bce6513111c2edaf79791a8bbca8afac566acea7864f82eed7"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "158885.webm",
+    "sha256": "e31cf05aff25a48353441bde2191c15c1151d176c77bdb8886b877f354a61019"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "e329a6084b210b7773adb8bb8f039dbb2c0d7787a242c15ab29eb5c85be19dc1",
+    "source": "ibmGestureTrain/user01_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "203240.webm",
+    "sha256": "e383319cb709ca671f59e92613bf23d235785c2edbe94b25a1f68a3e4e29f7d8"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "46605.webm",
+    "sha256": "e43e3e57fca265e29df394cac92753886a1d5ed3aa05ee45230952a560023d08"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "138227.webm",
+    "sha256": "e4972fe2796bf5aed65878bdaa6aefeca4b0eb493d08ae45ca025ecab9b8d02a"
+  },
+  {
+    "domain": "rgb",
+    "label": 5,
+    "source": "167603.webm",
+    "sha256": "e4a3c43c88b436ab3c772f2025f2f64cd3b65daf7504cb4d5b77ff9ceb6abbfe"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "181856.webm",
+    "sha256": "e4ef17a14c1e75fbecf9b0672248554d438c039b97740eeca567c808727fcd75"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "natural",
+    "label": 4,
+    "sha256": "e5247bad34fae98391d1cad15452aa3e8f5815ae17a21e3ae2573e017add8946",
+    "source": "ibmGestureTrain/user02_natural/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "54489.webm",
+    "sha256": "e52ba66a817ed304bdc234333fc1bd126d69f2466bc1e02ed65a85acc0bf1866"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 1,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "e5330f3c1c2fca466c620bc20351ca5e80b6e070a9b51b35104a78fa4f9c6408",
+    "source": "ibmGestureTrain/user01_fluorescent/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "led",
+    "label": 3,
+    "sha256": "e5ce06407ca69b6d845a5420b41cb58bd2f5b01a3a1689064949492a4eb4ae54",
+    "source": "ibmGestureTest/user28_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "183482.webm",
+    "sha256": "e77a3211076dae3f0564b0fff38430d65e60f2a92a05af6f3617c9027a5aa494"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "68485.webm",
+    "sha256": "e7978203e2da464640ca36ed56b93bee8079ec04f930a5b2df15439ac78fa70a"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "181318.webm",
+    "sha256": "e7b79b63e05ea15ce413aed36229110adf34dfd982ad4c1fe8210eebe6d1a224"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "16083.webm",
+    "sha256": "ea7332492d65ba9480cfcc434cc79ddcc5810eafab24e4061f0d8e3429b31546"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "18057.webm",
+    "sha256": "eab92561602d7cddcc7ed95eb7a1b45dc2f9a7d87f292b1a37b5f7d173843c4e"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "135910.webm",
+    "sha256": "eb685e1a5ee965aae08e1ce240991a12605fd37e0ea44665e437cb482289efc8"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "193244.webm",
+    "sha256": "eb9d662c4f6be352bd3843ca17df1e76781f4eefef9e09e23aa83a513bd551ee"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "164263.webm",
+    "sha256": "ec0d9eb0fd5529fbed787ccd21ceaadf6138893955bdd88a052d4f9228f4bf91"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "lab",
+    "label": 4,
+    "sha256": "eea892178f659b7dd28e6ec83608b297ad5becdf20aa170bf92b451c4dd8e308",
+    "source": "ibmGestureTrain/user02_lab/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 86,
+    "source": "48710.webm",
+    "sha256": "eee9433da73465dcbc6326a1cfa8cfb5790b1e12f14245b8d04198e19e1fd94f"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "73450.webm",
+    "sha256": "ef95fa8bd347d9d74a8f6e95ba79ee75e1721874eda031e12ecf37c4df9481fd"
+  },
+  {
+    "domain": "rgb",
+    "label": 93,
+    "source": "209001.webm",
+    "sha256": "f01829c8d9ca693ffed9d2815b2f7ca1dc3a2c7b61f8561962972233fda9cd59"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent",
+    "label": 6,
+    "sha256": "f018b0734005b6f507cf821f105797a2b9e5d1c4145077e9f0dbb9d683d03b3b",
+    "source": "ibmGestureTest/user28_fluorescent/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 94,
+    "source": "183708.webm",
+    "sha256": "f1f5dd4dfc3771af161e9196d157818a4ceb705f532d76b6cf36b4088d7d2dd1"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "f21881dec8ca0e69be9d4240d4b7e782ec5dcd2e29e65adc2df878bf04255e54",
+    "source": "ibmGestureTest/user29_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "53698.webm",
+    "sha256": "f21f52544dba24928fa3aa1834d50473caf32fa9a11a9d9d102fc800500812a4"
+  },
+  {
+    "domain": "rgb",
+    "label": 6,
+    "source": "158855.webm",
+    "sha256": "f23af416493ed411dd88a10318c7cab204ef418aecb1ee3b47c22e287638ed0e"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 4,
+    "light": "natural",
+    "label": 3,
+    "sha256": "f2ac4d6cb69b1a4702df0e9e685e6c8b7c8aadeedb80c92d238e1c05ec00f7dd",
+    "source": "ibmGestureTrain/user04_natural/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "202591.webm",
+    "sha256": "f36a99b272ee2c6a1cbbcee235ceda82255112c3bf03ff41693dc92b5a7b8155"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "f3c41d96ac1430a7419cea32adb1c4b1158c9971c1ddd18c537ab95b62efe845",
+    "source": "ibmGestureTest/user24_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "199745.webm",
+    "sha256": "f3cf988aae85518a3a32cf039970f8512278f877ab073adc0c6f712eb4f23cce"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent",
+    "label": 3,
+    "sha256": "f439193ad7fde0086e10c050beba248a029c36c5c4e8aac1975d5047b653a9d4",
+    "source": "ibmGestureTest/user24_fluorescent/3.npy"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "fluorescent",
+    "label": 4,
+    "sha256": "f4aaf4736aab3549576718b525cf8a16c8e8f5bfadc18b40022d25e407170339",
+    "source": "ibmGestureTest/user28_fluorescent/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 167,
+    "source": "68578.webm",
+    "sha256": "f4d64fc5488033de27a9c077b4aaa7b53d5be082ada0a0865f34ea50b279fddc"
+  },
+  {
+    "domain": "rgb",
+    "label": 45,
+    "source": "55254.webm",
+    "sha256": "f55d5d3b89c3b270b0ad7de16330e0ac58ef7ec99b5042c7eddd0722ec18f850"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "114258.webm",
+    "sha256": "f5d426c56307042942c334cb30a615c33e94e1999aa7832e7865cb908839eecf"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "16962.webm",
+    "sha256": "f6b3fe54fa574a3b0ee2d3263c2e8ff7b1ed5e0d763783dedffcc71a240b8206"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "18943.webm",
+    "sha256": "f851d7250903a58231baa7c14632f08d3679a776d5f29a53e38fce9f5ccdc196"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent_led",
+    "label": 3,
+    "sha256": "f85f5710311b8e2b451a09a5a4d1eedb3b19ac15394fdafb1727cc8e8f2e6b2b",
+    "source": "ibmGestureTest/user29_fluorescent_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "132447.webm",
+    "sha256": "f915b32fedfa43ffa3ccf34ab1b4cb290bfe505d40530111b85dd6e7fc43ab2c"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "fluorescent_led",
+    "label": 6,
+    "sha256": "f991dea158fa07ae47fda4ef99a1c0798d2302c48c3b4d714c05469d79024c5f",
+    "source": "ibmGestureTest/user24_fluorescent_led/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "43712.webm",
+    "sha256": "fa077231398b95ddfd24bed0566c37fbdd633b4cd9176deb0db2b5716a301f08"
+  },
+  {
+    "domain": "rgb",
+    "label": 43,
+    "source": "125656.webm",
+    "sha256": "fa33b566cb7113b348eed3cd82cda0dc483245f544346cc1bfd20a1e74c5d81a"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 27,
+    "light": "led",
+    "label": 4,
+    "sha256": "fa5b8e0d9fa2cfefea65400a2ba15eb48699b00cef6715386721c6afe0c2619e",
+    "source": "ibmGestureTest/user27_led/4.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 171,
+    "source": "216476.webm",
+    "sha256": "fb46ba909db06106f951f78aff70535d1028da2e2340e0fb4e5229192f051e49"
+  },
+  {
+    "domain": "dvs",
+    "split": "train",
+    "user": 2,
+    "light": "lab",
+    "label": 6,
+    "sha256": "fb786902472d0129e1ea3a7adbbc410dd2a8f0a96431dd5c0c21ebe8a0d6ad32",
+    "source": "ibmGestureTrain/user02_lab/6.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 46,
+    "source": "179566.webm",
+    "sha256": "fbfb5915cba6cd319296ec32e17797e11efb1941901315c0ffb854858e7bc61c"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "91753.webm",
+    "sha256": "fc55fdf31bacdd52389d8c85d7a60bb632d4f1a2068abfe79fc8dbc1e3dcb634"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "38085.webm",
+    "sha256": "fcf3f2974bedb7ac9495cee55e5d5bf6aa974196358fa46b89f94891a3eca3d6"
+  },
+  {
+    "domain": "rgb",
+    "label": 87,
+    "source": "145183.webm",
+    "sha256": "fd06d742eab3e7d175d15d49bc6d18fc73fb04f4e8f1df24f5f15d9bed75af89"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 29,
+    "light": "fluorescent_led",
+    "label": 5,
+    "sha256": "fdd76e8cb4bf4581303462baf5247c0971522f6c5da2655a3906a92862930184",
+    "source": "ibmGestureTest/user29_fluorescent_led/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 172,
+    "source": "177244.webm",
+    "sha256": "fdecd6d1f1826eb8ac45f3d320c4891f53ec8b7be13b96afc3f8d77d2745604e"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 24,
+    "light": "led",
+    "label": 3,
+    "sha256": "fe11214119708b1c4bdb4087ffdb5e098cc60358a8f43796057a059478ea6848",
+    "source": "ibmGestureTest/user24_led/3.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 14,
+    "source": "36620.webm",
+    "sha256": "fead25917af101056fecbbc393bfa653784241454e9b783d7b8c10a9e0d898b6"
+  },
+  {
+    "domain": "dvs",
+    "split": "test",
+    "user": 28,
+    "light": "lab",
+    "label": 5,
+    "sha256": "ffa71cdea3b59a4f93d77d30099def81fd674d0cc5554d26849eaedc48f34345",
+    "source": "ibmGestureTest/user28_lab/5.npy"
+  },
+  {
+    "domain": "rgb",
+    "label": 166,
+    "source": "147868.webm",
+    "sha256": "ffcc06e4356f94fea299dec2ba6ad9bf22df536e22cf662d0d7681816e50142d"
+  }
+]

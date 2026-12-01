@@ -7,3 +7,5 @@ Use Python 3.11 and the dependencies in `requirements.txt`. Individual research 
 The primary held-out named-design review is pending. Organizer-labeled mechanism probes have a different scope. Current evidence supports frozen-model retrieval and conditional composition under supplied or localized cues. It motivates testing dense latent interactions with strong same-inventory, physical-capture and perturbation controls.
 
 The first latent study tests closed-form bilinear interactions, same-inventory counterfactuals, 25 emerging designs, a six-photo bus reserve and frozen vision layers. See the [experiment report, numeric records and reproduction commands](research/latent_interactions/FINDINGS.md).
+
+The subsequent [temporal concept investigation](research/temporal_orbits/FINDINGS.md) tests three-example identification of a movement convention, composition on a post-checkpoint physical design, unseen manipulation transfer and persistent competition among 9,072 programs.
