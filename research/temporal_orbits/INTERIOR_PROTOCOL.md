@@ -1,0 +1,5 @@
+# Follow-up after the circuit endpoint control
+
+The first/last-window baseline solved all real three-sector phase trials. A stricter follow-up extends each phase through the end of its first repeated sector on the next lap, using the same two real laps, published gates, teaching drivers and disjoint test drivers. For each physical uninterrupted ABCA window, compare its compiled score with ACBA. Both programs begin and end with the identical enrolled atom and have exactly the same inventory. Vary A across all sectors and both circuits. The competitor is a counterfactual order which drivers do not take on that circuit. These are paired foil judgments, not two naturally observed trajectories with opposite labels. Give exact ties half credit and report raw geometry, edge-only and full template controls. Also test isolated sector identities across both venues and drivers.
+
+For the household RGB experiment, measure a separate frozen-independent direction baseline from classical dense optical flow. Report a teachable flow readout on all seven action pairs and both cross-action transfers. Neither extension introduces a new independent test cohort.
