@@ -11,3 +11,5 @@ The first latent study tests closed-form bilinear interactions, same-inventory c
 The subsequent [temporal concept investigation](research/temporal_orbits/FINDINGS.md) tests three-example identification of a movement convention, composition on a post-checkpoint physical design, unseen manipulation transfer and persistent competition among 9,072 programs.
 
 The final [manuscript](research/final_study/manuscript.pdf), [reproduction guide](research/final_study/REPRODUCE.md), and [venue assessment](research/final_study/VENUES.md) consolidate the research. The final comparison separates representation, operator selection and identifiability using objects and textures.
+
+The [review-led publication revision](research/confirmation/manuscript.pdf) adds grouped support validation, independent held-out visual compositions, two Bongard transfer datasets, and a sequential program-reuse test. See the [reproduction guide](research/confirmation/REPRODUCE.md) and [publication decision](research/confirmation/PUBLICATION_DECISION.md).

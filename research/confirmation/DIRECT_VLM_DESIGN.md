@@ -1,0 +1,5 @@
+# Direct visual language baseline
+
+A frozen Qwen2-VL-2B-Instruct is the same-task in-context baseline. It sees six or fewer supports per sign from the audited Bongard recovery protocol and one query at a time. Images are resized to a 224-pixel square and the prompt labels the support signs. The next-token logit difference for A and B is used as the binary score. Repeat with reversed label assignments and average the signed logit differences. Evaluate every available validation and test puzzle with the same support count used by the numerical methods. No concept captions are given. Record latency including decoding and prompt preparation.
+
+This baseline compares a numerical reader bank with direct multimodal prompting under the same observations. It uses a different frozen checkpoint. The published Vision-Language Programs results use other checkpoint and execution configurations. Treat those full-split results as literature context until matched data and executable settings can be reproduced.

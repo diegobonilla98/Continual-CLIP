@@ -1,0 +1,31 @@
+{
+  "selected": "interaction_0.03",
+  "means": {
+    "uniform": 0.3952777777777778,
+    "joint": 0.42333333333333334,
+    "fixed": 0.39305555555555555,
+    "svm": 0.4422222222222222,
+    "combined_0.03": 0.38166666666666665,
+    "combined_0.15": 0.3836111111111111,
+    "combined_1.0": 0.3988888888888889,
+    "interaction_0.03": 0.4594444444444445,
+    "interaction_0.15": 0.4533333333333333,
+    "interaction_1.0": 0.43666666666666665,
+    "weighted_combined_0.03": 0.37694444444444436,
+    "weighted_combined_0.15": 0.37833333333333335,
+    "weighted_combined_1.0": 0.385
+  },
+  "geometry": {
+    "target": 1.0,
+    "sphere": {
+      "signal": 3.4000000000000004,
+      "achieved": 1.0,
+      "gap": 0.0
+    },
+    "anisotropic": {
+      "signal": 4.9,
+      "achieved": 0.9967164779664779,
+      "gap": 0.0032835220335221127
+    }
+  }
+}

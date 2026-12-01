@@ -1,5 +1,15 @@
 # Frozen Concept Search scientific memory
 
+## 1 December 2026 independent confirmation and publication revision
+
+The manuscript review's repeated-constituent concern was verified. The selector benefit over uniform and handcrafted features survived source-grouped validation and fresh support draws with no repeated images on CIFAR-100 and DTD. Same-family donor weights performed similarly. The benefit over combined-kernel ridge was substantially smaller. [Review response](research/review_followup/FINDINGS.md)
+
+The independent Oxford Flowers task held out categories from development and two logical cells per episode. At four teaching examples per sign, SigLIP weights reached 46.0% balanced accuracy on 1,008 relational configurations across 36 test blocks, versus 45.7% from the development-selected interaction model. The gain was +0.35 percentage points [−1.16, 1.85], excluding the proposed +2 effect under this protocol. Near-perfect constituent separation and a matched synthetic control did not resolve poor reader ranking. An exploratory supplied grammar raised withheld-cell accuracy to 73.4%. An evaluator with exact constituent bits reached 82.2% using uniform consistent rules and 84.2% with an approximate teaching-sampler likelihood.
+
+Bongard-OpenWorld recovered 118 of 200 test puzzles with both queries and at least three examples per sign. The selector reached 61.0%, the validation-selected combined kernel 61.9%, and same-observation frozen Qwen2-VL-2B prompting 55.5%. Only nine test puzzles had full original sources. On the full 60-puzzle Bongard-RWR archive, the same comparison was 65.1% versus 64.4%, with an interval crossing zero. Local archive enrollment using SigLIP and five views took 423 ms median including input decoding and persistence. The sequential reuse experiment raised withheld-cell accuracy from 65.6% to 86.8% with two final examples per sign through earlier concept evidence. Recomputing from the same previous examples matched accuracy. Coalescing executable states reduced final enumeration from 10,000 candidates to 3,720. The induction shared a supplied grammar and slot layout.
+
+The updated paper concerns strengths and limits of reader selection and uses transparent negative transfer and exploratory structure results. Conditional reuse is supported under supplied scope. Autonomous grammar induction, exposure to new natural kinds and large-catalog functional retention remain open. [Revised manuscript](research/confirmation/manuscript.pdf) · [Reproduction and numerical checks](research/confirmation/REPRODUCE.md) · [Publication decision](research/confirmation/PUBLICATION_DECISION.md)
+
 ## 1 December 2026 final synthesis and factorial study
 
 The strongest supported hypothesis is conditional. Frozen representations can make a distinction visible to a low-cost reader and can help choose that reader from a supplied family. Few labeled observations identify the intended rule only when they separate plausible alternatives. The experiments establish neither unrestricted autonomous discovery nor stable recognition under unrestricted catalog expansion.

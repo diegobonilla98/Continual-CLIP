@@ -1,0 +1,7 @@
+# Distinguish access, identifiability and extrapolation
+
+Recorded after the main Oxford Flowers result. This diagnostic reuses the same images and task records and remains secondary.
+
+Compare the fitted banks to a fixed grammar evaluated in two conditions. A visual learner estimates a binary latent partition by PCA of teaching constituents, as in the earlier two-position study. It marginalizes the predictions of the prespecified evaluator grammar plus the role-reversed forms, assigning the 5% label error used in the earlier study. An evaluator receives the actual latent category identities and predicts by averaging exactly consistent grammar members. For the evaluator report a second inference condition that integrates over all possible withheld positive/negative cell pairs. It knows the sign-balanced sampling scheme and does not receive the actual withheld cells. The latter likelihood treats the category pools as sufficiently large for the feasibility filter to be immaterial.
+
+Report withheld and all-cell scores by rule family, descriptive block intervals, and bank scores separately for the evaluator's identifiable and ambiguous omitted cells. The supplied grammar shares the evaluator's intended family inventory, including the two development-held-out target families. This diagnostic measures how inductive bias can change the performance ceiling with the same observations. It is not a test of identifying families absent from the model's grammar.
