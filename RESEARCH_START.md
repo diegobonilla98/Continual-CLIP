@@ -9,3 +9,5 @@ The primary held-out named-design review is pending. Organizer-labeled mechanism
 The first latent study tests closed-form bilinear interactions, same-inventory counterfactuals, 25 emerging designs, a six-photo bus reserve and frozen vision layers. See the [experiment report, numeric records and reproduction commands](research/latent_interactions/FINDINGS.md).
 
 The subsequent [temporal concept investigation](research/temporal_orbits/FINDINGS.md) tests three-example identification of a movement convention, composition on a post-checkpoint physical design, unseen manipulation transfer and persistent competition among 9,072 programs.
+
+The final [manuscript](research/final_study/manuscript.pdf), [reproduction guide](research/final_study/REPRODUCE.md), and [venue assessment](research/final_study/VENUES.md) consolidate the research. The final comparison separates representation, operator selection and identifiability using objects and textures.
