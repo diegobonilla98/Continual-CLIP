@@ -1,0 +1,5 @@
+# Composition depth and catalog competition
+
+Before circuit scores: test a finite identification limit, in addition to the natural full-lap study. For two atoms A and B the words ABBA and BAAB have identical symbol multiplicities and ordered pair counts. Every second-level signature compiled from the same atoms is identical for these words, including when atoms have internal signatures. Third order can distinguish them. This is a mechanistic prediction, independent of circuit accuracy.
+
+Create all 6^4 = 1,296 four-sector words from the six independent 2023 sector enrollments. Use separately driven 2024 sectors to build artificial words for testing; keep this splice experiment distinct from uninterrupted telemetry. Report all-class competition, within-multiset competition, and ABBA versus BAAB. Include a full ordered-template competitor and a bag baseline. Score ties fractionally. Register the library in stages and report old closed-catalog and expanded-catalog behavior. Numeric demonstrations of unchanged state, collision structure, storage and timing do not establish persistent recognition of 1,296 natural concepts.
