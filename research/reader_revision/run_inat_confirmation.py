@@ -1,4 +1,4 @@
-from threadpool_limits import threadpool_limits
+from threadpoolctl import threadpool_limits
 
 from research.reader_revision.inat_confirmation import confirm
 
