@@ -1,0 +1,143 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\title{When Do Boolean-Cube Predictions\\Transfer to Frozen Visual Learners?}
+\author{\name Anonymous authors}
+\newcommand{\I}{\mathbb{1}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Few labeled examples may determine a rule on the observed combinations while leaving its extension ambiguous. On Food-101, the exact effect of replacing interaction ridge with a weighted kernel bank predicts the visual effect across 238 eligible three-bit rules. A predictor grouping those rules into 12 Boolean symmetry classes matches the full table predictor. When only the weights change on identical fitted readers, the exact predictor loses to simpler baselines. On iNaturalist, a geometric moment forecast underperforms scalar shrinkage. We then test a gradient-free posterior with equal prior mass across rule symmetry classes and an explicit teaching and query sampling model. Under the declared equal-class task generator it improves withheld accuracy by 4.98 percentage points over a locked numerical reference on iNaturalist, by 7.43 points in a creator-disjoint follow-up, and by 4.20 points on MPI3D renderings with interacting factors in one image. Absolute accuracies are 53.57\%, 56.33\%, and 51.05\%. Under a uniform table generator, withheld labels are exchangeable and every learner has 50\% expected accuracy. These results locate the benefit and limits of importing rule structure into frozen visual learning.
+\end{abstract}
+
+\section{Introduction}
+
+When visual inputs contain recognizable constituents, a few-example learner can still extrapolate a different predicate from the one its teacher intended. Predicting this failure requires specifying the contrast between learners, the available information, and the task distribution. We use a finite rule space to make all three explicit and evaluate which of the predictions transfer to real frozen embeddings.
+
+An earlier prespecified visual experiment tests the difference between an adaptive bank of ridge readers and an interaction-ridge alternative on Food-101. The exact Boolean cube forecasts much of that visual difference. We challenge the explanation with two controls. The first pools exact effects over Boolean symmetry classes. The second isolates adaptive weighting while keeping the fitted readers fixed. The controls retain the original result and narrow its interpretation. We then test whether mean cosine geometry predicts where idealized forecasts fail on new photographs.
+
+These results motivate a learner-side alternative. Instead of ranking fitted readers by their validation accuracy on the support set, the learner can ask which possible rules and missing cells make the observed teaching examples likely. We design a sampling-aware program posterior and evaluate it on reserved iNaturalist photographs and MPI3D renderings. Its gains are conditional on a stated structural prior and task generator. Its remaining absolute error exposes the limits of the available perceptual factors and teaching labels.
+
+\section{Setup and identification}
+
+\paragraph{Episodes.}
+Each ordered input has three binary latent constituents, represented by $c\in\{0,1\}^3$. A truth table $h$ gives the label of each of the eight cells. For each episode the teacher hides one uniformly chosen negative cell and one uniformly chosen positive cell, collectively $U=\{u_-,u_+\}$. Teaching draws four examples per sign without access to the hidden cells, with replacement across eligible cells and disjoint source images for teaching and query. The query endpoint averages the two withheld signs. The requirement of a training cell of each sign leaves $238$ of the $256$ truth tables. In the photograph setting the three inputs are distinct photographs in known slots. In the rendering setting the factors appear together in one image (Figure~\ref{fig:cells}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.82\linewidth]{single_image_cells.pdf}
+\caption{Example MPI3D development rendering at a fixed nuisance context. The same source simulator supplies object color, object shape, and background as three independently varied factors. For this parity example $000$ and $111$ have opposite labels and can be reserved. Actual teaching and query examples use separate pose locations. Observations and labels are provided to the learner without the displayed bit identities. MPI3D renderings are released under CC BY 4.0 \citep{gondal2019transfer}.}
+\label{fig:cells}
+\end{figure}
+
+\paragraph{A chance result.}
+Take a uniform prior over the eligible tables. Fix the outside labels, the unordered hidden pair $U$, and a query sampled from $U$. Exchanging the labels of the two hidden cells preserves the number of positive and negative cells, the probability of choosing $U$, and the distribution of all information depending only on the outside cells. Under the uniform prior this is a probability-preserving involution. It changes the correct answer. Every admissible predictor, including randomized ones, therefore has expected withheld accuracy $1/2$. This argument assumes the photographs and their source assignment depend on the latent cells but carry no extra information about the hidden rule. It is a design-specific instance of the dependence of learning on assumptions about target functions \citep{wolpert1996lack}.
+
+Particular finite samples can differ from 50\%. A structured prior changes the example because the two compatible table assignments can have different prior mass. With exact bits the previous study measured Bayes accuracy of 89.47\% for the known seven-family generator. Equal mass across the 12 eligibility-filtered Boolean classes, fixed without reference to those families, gives exact Bayes accuracy of 63.15\% under that task distribution. The specification of the prior and teacher is therefore part of the task.
+
+\section{Deriving the numerical predictions}
+
+\paragraph{Readers and contrasts.}
+With $M$ kernel readers and ridge penalty $\lambda$, let
+\[
+\alpha_m=(K_m+\lambda I)^{-1}y,\quad
+f_m(c)=k_m(c)^\top\alpha_m,\quad
+w_m\propto\exp\left[-\sum_i\log(1+\exp(-4y_i \hat y_{m,-i}))\right].
+\]
+The analytic leave-one-out value $\hat y_{m,-i}$ follows from the ridge inverse. The bank includes joint and single-slot RBFs, pair products, swap-symmetric pair kernels, pair affinities, and a product over all slots, with $\lambda=.15$. We report $A_{\mathrm{adaptive}}-A_{\mathrm{interaction}}$ for the original contrast. Interaction ridge uses $.4C+.35C^{\circ2}+.25C^{\circ3}$ for mean slot cosine $C$ and penalty .03. This changes kernels, regularization, and aggregation. To isolate weighting, compare $\sum_m w_mf_m$ with $M^{-1}\sum_m f_m$ using the same fitted scores. Fixed development weights and per-reader hindsight maxima are secondary controls. The latter uses query labels and measures available candidate performance.
+
+\paragraph{The exact bank has 23 rule orbits.}
+In the ideal cube, the joint RBF identifies Hamming distance through its distinct values and has a unique multiset of Gram entries among bank members. Therefore an automorphism of the multiset of kernels must preserve the joint Gram and is a signed slot permutation. On the full bank, exhaustive comparison of the 48 signed slot permutations leaves 12 input maps, generated by slot permutations and simultaneous negation of the three slots. Negating a single slot can change pair affinity and swap-symmetric kernels. Output negation changes the sign of the scores and preserves the leave-one-out logistic losses, and thus doubles the action on the truth tables. A kernel permutation preserves score averaging and permutes adaptive weights correspondingly. Because the balanced teaching distribution is equivariant, each exact contrast is constant on the resulting 23 rule orbits. We verify this over all eligible rules and compare it with the broader 12 classes under arbitrary input negation, slot permutation and output negation (NPN). The four Walsh degree energies separate these same 12 classes on this finite inventory.
+
+\paragraph{Food-101 replay.}
+We reproduce the original 9,520 Food-101 episodes over 40 disjoint category pairs \citep{bossard2014food} and add equal and fixed weights, a uniform combined kernel, and individual readers. Every archived SigLIP score for the primary compound contrast is preserved. The new structural comparison is retrospective. Grouped predictors average exact effects within each group. They use no visual results for fitting. A kernel-alignment regression on the exact outcomes leaves one NPN class out at a time. We include the zero forecast and maximum Walsh order. Error is measured over the 238 table means, separately for each representation and contrast.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.98\linewidth]{structural_controls.pdf}
+\caption{Retrospective Food-101 prediction error with structural controls. Each evaluation uses the same archived teaching cells, images and query boards. Exact and grouped predictors use ideal category bits. Panel A changes the entire numerical procedure. Panel B holds the fitted prediction functions fixed. For the latter, the simpler predictors are at least as accurate as the exhaustive predictor.}
+\label{fig:structure}
+\end{figure}
+
+The 12 NPN groups retain 96.21\% of variance in the exact compound contrast and 95.16\% of variance in the isolated weighting contrast. On Food-101, pooling by NPN class matches the table-specific prediction on the compound contrast. SigLIP mean absolute error is 5.28 points with NPN and 5.29 with exact tables, versus 10.89 for order alone. CLIP shows the same pattern at 4.82, 4.98, and 8.27 points. Handcrafted features favor the zero prediction. For SigLIP's isolated weighting contrast, exact error is 6.98 points versus 6.20 for order alone and 6.45 for zero. Thus detailed forecasts of the compound intervention are consistent with differences in the underlying readout class. They fail to establish foregrounding of the appropriate reader through support weighting alone.
+
+\section{Where the ideal geometry breaks}
+
+Real category embeddings have cross-category similarity and within-category spread. We examine those factors separately from rule structure. An independent iNaturalist 2021 design \citep{visipedia2021inat} assigns species pairs from the same genus, different genera within a family, and different orders within a class. A family appears in only one pair. Eighteen pairs supply development and 36 supply the reserve. All selected source images are screened for exact and perceptually close copies. Creator groups are disjoint between teaching, query, and geometry-calibration pools within each pair. The reserve contains 8,568 scored rule episodes per encoder. The paired category block is the inference unit conditional on the selected images.
+
+The same-schedule orthogonal forecast substitutes ideal bits into the realized support and query cells. The moment model uses a two-by-two matrix of mean cross-photo cosines estimated on separate, labeled calibration images. It preserves those cosines in expectation and assigns independent orthogonal residuals to distinct photos so that self-cosines stay one. This is an evaluator forecast given true cell identities. A simple baseline multiplies the same-schedule orthogonal prediction by a single scalar fitted on development and constrained to $[0,1]$. A zero predictor provides another control. The synthetic and development runs informed a lock requiring evidence against both orthogonal and scalar baselines.
+
+The moment approximation reduces squared error for isolated SigLIP weighting relative to orthogonal bits by 0.0356, with a simultaneous 98.75\% interval of $[0.0165,0.0533]$. It loses to scalar shrinkage by 0.0780 squared error units, with interval $[0.0642,0.0938]$ for that loss. For the compound contrast the moment model's advantage over orthogonal bits is 0.0032 with interval $[-0.0163,0.0212]$, and it loses to shrinkage by 0.0864. A mean Gram can preserve perceptually relevant averages and still produce unreliable thresholded margins. Synthetic controls identify configurations where the moment forecast is exact with no residual variation and degrades when residual variance or anisotropy increases. The mean approximation predicts the sign of a representative margin. Under appreciable variability, the expectation of the sign can be much smaller than the sign of the expected margin.
+
+\section{A sampling-aware learner}
+
+The exact table predictor uses the target rule, including withheld labels. Its value is explanatory. To construct a learner, infer a posterior from the actual support instead. An unsupervised support-only PCA axis gives soft binary memberships per slot. The cell likelihood $\ell_i(c)$ is the product of the three membership terms, interpreted up to the common factor under a uniform reference cell distribution. In MPI3D we use three support-only PCA directions of a single observation in place of the three photographs. The relation between PCA coordinates and actual simulator factors is unknown to the learner.
+
+Let $\pi(h)$ be the declared program prior, $n_+(h)$ and $n_-(h)$ its full sign counts, and $C_i(h,U)=\{c\notin U:h(c)=y_i\}$. Define joint weights
+\begin{align}
+W(h,U)&=\frac{\pi(h)}{n_+(h)n_-(h)}
+ \prod_i \frac{1}{|C_i(h,U)|}\sum_{c\in C_i(h,U)}\ell_i(c),\\
+\Pr(y_q{=}1\mid S,z_q)&\approx
+\frac{\sum_{h,U}W(h,U)\ell_q(u_+)}
+{\sum_{h,U}W(h,U)\big[\ell_q(u_+)+\ell_q(u_-)\big]}.
+\label{eq:posterior}
+\end{align}
+The model gives every NPN class equal mass and divides that mass uniformly among member tables. It contains all 238 rules and uses no target identities. The labels-only comparator uses the identical prior and visual memberships, accumulating teaching label compatibility with a .05 error floor. The full model uses both the sampling distribution of support examples and the conditional distribution of queries. In exact-bit diagnostics we separate these changes and vary prior weights and operator vocabularies. We preserve uncertainty under the uniform table prior, where the model returns 0.5 for each query by pairing hypotheses.
+
+\begin{table}[t]
+\centering
+\caption{Prespecified gains for the sampling-aware posterior under the equal-orbit generator. The baselines use the same eight labeled observations. The labels-only control has the same prior and factor estimation. The numerical references are selected on development. Adjusted intervals are 97.5\% paired bootstrap intervals, with two comparisons per study.}
+\label{tab:posterior}
+\begin{tabular}{lrrrr}
+\toprule
+Reserve & Accuracy & Numerical & Gain over numerical & Gain over labels-only \\
+\midrule
+iNaturalist & 53.57\% & 48.59\% & $+4.98\ [3.60,6.49]$ & $+3.52\ [2.45,4.68]$ \\
+iNaturalist, creator-disjoint & 56.33\% & 48.90\% & $+7.43\ [5.37,9.71]$ & $+5.87\ [3.76,8.10]$ \\
+MPI3D & 51.05\% & 46.84\% & $+4.20\ [2.89,5.45]$ & $+3.23\ [0.82,6.23]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Independent tests hold out iNaturalist species pairs and MPI3D pose tiles from development. The iNaturalist posterior uses separate episode seeds from the forecast mechanism study. The MPI3D test contains twelve reserve tiles with independently selected binary values and source-disjoint training and query renderings. All 238 eligible rules are included per block and weighted to reproduce the equal-orbit generator. The co-primary comparisons are against the numerical reference and the labels-only posterior. Table~\ref{tab:posterior} shows both gains for SigLIP. DINOv2 yields the same sign of gain in both datasets. The uniform-table generator produces near-chance empirical accuracy, as expected.
+
+\paragraph{Creator-disjoint follow-up.}
+Across the original 36 iNaturalist reserve pairs, 429 named contributors appeared in multiple pairs. A source-only maximum independent subset contained five pairs and yielded smaller positive gains of 1.37 and 0.96 points for the two comparisons. This small, primarily same-genus subset changes the target category distribution. We froze the same learner and both comparators on 24 newly selected pairs, eight per tier. Families and creators are disjoint from all earlier iNaturalist sources and from each other across these pairs. The new cohort yields gains of 7.43 and 5.87 points (Table~\ref{tab:posterior}). This establishes robustness to the stricter source design. The two cohorts differ in species selection, so their score difference cannot be attributed causally to removing repeated creators.
+
+The results expose a remaining perceptual bottleneck. On MPI3D, giving the learner all correct factors increases accuracy to 64.14\%, while constructing axes from true teaching-factor labels reaches 52.57\%. The blind top-three axes reach 51.05\%. Integrating the candidate triples from five PCA directions reaches 50.99\%. These interventions give a controlled estimate of how much the result depends on access to factors. Relative gains over weak numerical baselines should be distinguished from high absolute competence. The current model handles a fixed, finite three-bit language and a known experiment-level sampling law.
+
+\section{Relation to prior work and scope}
+
+CURI treats few-example concept learning as inference under uncertainty over compositional programs and provides systematic splits and oracle comparisons \citep{vedantam2021curi}. Pix2Code and Vision-Language Programs synthesize executable concepts from perceived structures \citep{wust2024pix2code,wust2026vlp}. ZendoWorld jointly studies concept induction, perception, and a learner's ability to propose experiments \citep{koehler2026zendo}. Our case is small enough for complete enumeration and an explicit intervention on readout averaging. A custom CURI train-scene experiment in the supplement holds attribute marginals fixed and tests 12 reserved binding predicates. SigLIP whole images reach 51.04\%, deterministic crops 52.08\%, and evaluator-provided object crops 59.38\%. A scene-graph posterior over a supplied finite language solves all reserved instances. These results concern a constructed task using local scene assets. Official CURI splits require additional benchmark resources.
+
+Compositional kernel theory studies the set of possible extensions from incomplete cells \citep{lippl2025kernel}. Spectral task alignment relates eigenstructure to kernel generalization \citep{canatar2021spectral}. Few-shot manifold geometry and constraints on compositional embeddings explain why observed factor geometry matters \citep{sorscher2022geometry,uselis2026orthogonal}. Boolean simplicity has a long history in human concept learning \citep{feldman2000boolean}. Our results establish that basic symmetry explains most of the transport in a specific compound comparison, show what remains when weighting is isolated, and test a different inference rule after that diagnosis.
+
+The learner acquires a newly defined predicate over accessible factors. The paper does not establish whether pretraining has seen the constituent types, whether unbounded scene roles can be discovered, or whether sequentially stored concepts retain recognition accuracy under competition. DreamCoder acquires new library primitives \citep{ellis2021dreamcoder}. Analytic continual classifiers such as RanPAC combine frozen features with accumulable statistics \citep{mcdonnell2023ranpac}. Those methods address dimensions of cumulative learning that the fixed-task trials here do not measure.
+
+\paragraph{Conclusion.}
+The 23 bank orbits give an exact compression of the ideal numerical effects. A broader, 12-class compression provides nearly all the predictive gain that transferred to Food-101. Neither compression makes few-example support weighting a reliable predictor of omitted-cell behavior. An explicit prior and teaching model improve few-example prediction under two declared and independently evaluated visual designs. The modest absolute accuracies and the exact chance result bound what can be learned when teaching information and perceptual factors remain incomplete.
+
+\paragraph{Reproducibility and efficiency.}
+The supplementary archive includes source manifests, unmodified historical receipts, development and reserve code, freeze records, and numeric verification. A compiled learner retains the support-fitted PCA center, direction and scale and the two eight-cell predictive masses. All 3,472 $(h,U)$ terms are marginalized at enrollment. On 72 development episodes with cached SigLIP embeddings, median CPU enrollment and batch scoring of 32 queries take 0.75\,ms and 0.24\,ms, respectively. Median serialized state is 11.6\,kB. A restored state reproduces the cached-embedding probabilities. Feature extraction and I/O are separate stages. Enumerating all truth tables grows doubly exponentially with constituent count. The current compiler is a small finite-task implementation. All studies use existing datasets and involve no new participant collection.
+
+\bibliography{references}
+\bibliographystyle{tmlr}
+
+\appendix
+\section{Kernel residual identities and the prediction error contrast}
+
+With $A=K+\lambda I$ and $G=A^{-1}$, the leave-one-out residual at index $i$ is $\alpha_i/G_{ii}$. For a block of repeated cells, summing the repeated coefficients gives a system on unique cells with ridge $\lambda D^{-1}$, where $D$ contains the cell multiplicities. Deleting a cell becomes singleton deletion in this system. We verify the compressed solve against explicit grouped refits.
+
+For PSD training kernels and $\tilde A=A+\Delta K$, the resolvent identity gives $\tilde\alpha-\alpha=-\tilde A^{-1}\Delta K\,\alpha$. Accordingly $\|\tilde\alpha-\alpha\|\leq \|\Delta K\|\|\alpha\|/\lambda$. Query changes depend also on $\tilde k-k$, and changes to a weighted score split into $w^\top(\tilde f-f)$ and $(\tilde w-w)^\top \tilde f$. A thresholded prediction changes only when the score perturbation can overcome the original margin. Near zero, even a small perturbation can do so. Under balanced labels and identical category embeddings, every constant training Gram yields zero query margin for the kernel bank.
+
+For two forecasts $p_1,p_2$ of the same episode contrast $Z$, $(Z-p_1)^2-(Z-p_2)^2$ is linear in $Z$ after cancellation. Its expectation equals the difference of squared errors against $\mathbb{E}[Z]$. This is the estimand used for geometric forecasts, conditional on the fixed rule grid and pair design. It does not treat the 238 episodes in one species pair as independent replicates.
+
+\section{Posterior convention and data partitions}
+
+The soft assignments use the first support-only PCA direction on pooled teaching constituents in the photograph study. In MPI3D the primary method uses the first three directions of the support-image PCA. Axis orientation is immaterial under the NPN-uniform prior. The posterior computes signed predictive masses per cell, allowing reuse on each query without iterating through the rule catalog. Given exact bits, the posterior reduces to a finite sum over compatible tables and reserved pairs. The open historical code and numeric archive specify the kernel construction, tie tolerances, source hashes and all development variants. Additional methods and negative results are retained in the supplement.
+
+\end{document}

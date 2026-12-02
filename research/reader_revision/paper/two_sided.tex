@@ -1,0 +1,64 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=16mm,bottom=15mm,left=20mm,right=20mm]{geometry}
+\usepackage{booktabs,graphicx,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+{\LARGE\bfseries When Do Boolean-Cube Predictions\\[1mm] Transfer to Frozen Visual Learners?}
+
+\vspace{2mm}
+An exact predictor of a visual learning effect can appear strong because the comparison changes the readout as well as how it is selected. We separate these mechanisms, find a simpler explanation for the original result, and test a different learner that models the teaching process.
+
+\section*{What the stronger controls changed}
+
+Food-101 contains 9,520 withheld-combination episodes across 40 category pairs and all 238 eligible Boolean rules. The original exact predictor forecast the difference between an adaptive kernel bank and interaction ridge. Those methods differ in fitted scores, regularization and aggregation. A control on the same features and fitted scores changes only adaptive versus equal reader weights.
+
+\begin{center}
+\includegraphics[width=.94\linewidth]{structural_controls.pdf}
+\end{center}
+
+For the original SigLIP comparison, pooling exact outcomes into 12 Boolean symmetry classes lowers mean absolute error from 5.29 to 5.28 percentage points. The coarser maximum-interaction-order predictor has 10.89 points of error. When only weights change, maximum order is better at 6.20 points than the full exact model at 6.98. The bank's own symmetry group gives 23 exact classes. The broader 12 classes retain most of the ideal effect that transfers.
+
+\section*{What changed on harder photographs}
+
+On 36 iNaturalist reserve pairs, a mean-cosine model partly corrects the idealized effect of adaptive weighting. It still loses to multiplying the ideal effect by one development-selected scalar. The difference in squared error for isolated weighting is 0.0780 in favor of shrinkage. Modeling the expected kernel does not predict the expected sign of uncertain margins.
+
+\section*{What the teaching examples can identify}
+
+Reserve one cell of each sign and vary only the labels inside that pair. The two hidden assignments yield identical visible evidence under the uniform rule prior. Any learner therefore has 50\% expected withheld accuracy. A prior that gives each Boolean symmetry class equal mass breaks this symmetry and yields 63.15\% exact Bayes accuracy under the matching task generator.
+
+\newpage
+
+\section*{An alternative that learns from the teaching process}
+
+The sampling-aware posterior estimates latent factor assignments from support embeddings, integrates every compatible rule and withheld pair, and scores a query under the specified sampling law. It uses eight labels, a frozen backbone and Bayesian averaging. It receives no target rule or hidden cell identity. The same prior appears in the labels-only comparison.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Reserve & Accuracy & Gain over numerical & Gain over labels-only \\
+\midrule
+iNaturalist, 36 pairs & 53.57\% & $+4.98\ [3.60,6.49]$ & $+3.52\ [2.45,4.68]$ \\
+iNaturalist, 24 creator-disjoint pairs & 56.33\% & $+7.43\ [5.37,9.71]$ & $+5.87\ [3.76,8.10]$ \\
+MPI3D, 12 pose tiles & 51.05\% & $+4.20\ [2.89,5.45]$ & $+3.23\ [0.82,6.23]$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Gains are percentage points with adjusted 97.5\% paired bootstrap intervals. The task generator weights the 12 symmetry classes equally. The creator-disjoint replication uses recorded photographer identities and new taxonomic families.
+
+\begin{center}
+\includegraphics[width=.78\linewidth]{single_image_cells.pdf}
+\end{center}
+
+MPI3D puts color, shape and background in the same rendering. The reserved cells above illustrate triple parity. The learner finds axes from whole-image support embeddings. With exact factor assignments its accuracy reaches 64.14\%, exposing the remaining perception and grounding gap. MPI3D renders by Gondal et al. are licensed CC BY 4.0.
+
+\section*{Scientific scope}
+
+The demonstrated gain is a conditional improvement in learning newly defined predicates in a finite task with a known teaching law. With the uniform table generator the expected accuracy remains at chance. In a separate custom CURI binding test, whole images reach 51.04\% and object-centered crops reach 59.38\%. A privileged scene-graph posterior reaches 100\%. The local CURI files support this matched experiment on training scenes. Official CURI benchmark tasks require different source files.
+
+The compiled posterior stores a PCA direction, a center, and two eight-cell predictive masses. It enrolls in 0.75\,ms median on cached inputs and uses 11.6\,kB when serialized. This supports lightweight reuse of a fitted predicate. Acquisition of unknown natural primitives and retention under library competition remain open.
+
+\end{document}

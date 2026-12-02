@@ -1,0 +1,13 @@
+{
+  "numpy": "1.26.4",
+  "scipy": "1.14.1",
+  "torch": "2.11.0+cu130",
+  "torchvision": "0.26.0+cu130",
+  "transformers": "5.9.0",
+  "Pillow": "11.3.0",
+  "pyarrow": "24.0.0",
+  "scikit-learn": "1.7.2",
+  "threadpoolctl": "3.5.0",
+  "opencv-python": "4.11.0.86",
+  "matplotlib": "3.9.4"
+}

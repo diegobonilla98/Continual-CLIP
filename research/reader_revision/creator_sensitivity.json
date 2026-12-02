@@ -1,0 +1,1 @@
+{"status":"retrospective source-only maximum independent subset","sharing_edges":385,"possible_edges":630,"selected":[18,20,23,28,34],"gain":{"siglip":{"adaptive":0.013671874999999995,"labels_uniform_orbits":0.009635416666666669},"dino":{"adaptive":0.010546874999999994,"labels_uniform_orbits":0.005989583333333336}}}

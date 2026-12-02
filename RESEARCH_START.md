@@ -1,5 +1,7 @@
 # Latent concept acquisition
 
+The [revised frozen-reader study](research/reader_revision/paper/manuscript.pdf) distinguishes a compound readout change from adaptive weighting and independently tests a sampling-aware posterior. See [the two-sided version](research/reader_revision/paper/two_sided.pdf), [the claim-to-evidence matrix](research/reader_revision/EVIDENCE.md) and [the supplementary archive](research/reader_revision/supplement.zip).
+
 The completed [frozen-reader study](research/reader_diagnosis/paper/manuscript.pdf) prospectively predicts the behavior of support weighting from an exact three-bit rule analysis on independent Food-101 categories. See the [A4 duplex summary](research/reader_diagnosis/paper/two_sided.pdf), [numerical evidence and replay](research/reader_diagnosis/REPRODUCE.md), and [supplementary archive](research/reader_diagnosis/supplement.zip).
 
 The full research chronology, measured results, negative controls and unresolved questions are in [Scientific memory](SCIENTIFIC_MEMORY.md). This branch is a research snapshot. The standalone retrieval solution and commercial documentation are maintained on [image-retrieval](https://github.com/diegobonilla98/Continual-CLIP/tree/image-retrieval). Benchmarks on this branch use the original semantic and retrieval code for historical reproducibility.
