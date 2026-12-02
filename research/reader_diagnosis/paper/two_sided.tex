@@ -1,0 +1,65 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=16mm,bottom=15mm,left=20mm,right=20mm]{geometry}
+\usepackage{booktabs,graphicx,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\intextsep}{6pt}
+
+\begin{document}
+
+{\LARGE\bfseries Predicting When Frozen Readers Fail\\[1mm] on Unseen Visual Combinations}
+
+\vspace{2mm}
+Few labeled examples can specify a visual category without specifying its rule on new combinations. We fit new predicates over three ordered photographs with eight labels and frozen image encoders. The same theory predicts both useful and harmful effects of support-based reader weighting.
+
+\section*{Exact test on the eight Boolean cells}
+
+Reserve one positive and one negative cell. Choose from the remaining six for teaching. Of 256 truth tables, 238 have at least two cells per sign and support this design. Under a uniform prior over those tables, exchanging the two withheld labels preserves the probability of the visible record and flips the target at either omitted cell. The optimal accuracy is \textbf{50.0\%} even with perfect perception and all six available labels. A prior over seven structured families raises exact Bayes accuracy to \textbf{89.47\%} with four random examples per sign.
+
+The 14-reader weighted bank on exact bits scores 94.47\% on pair parity and 0.49\% on triple parity. Pair readers can ignore an irrelevant coordinate. In triple parity every distance-one neighbor carries the opposite label. Choosing a reader with hindsight reaches 100\% and 63.19\%, respectively.
+
+\section*{Do the exact effects predict performance on photographs?}
+
+An independent Food-101 experiment holds out 40 category pairs from development. It scores 1,120 family episodes and a separate grid of 9,520 episodes covering all 238 eligible truth tables. Every method sees the same teaching and query photographs. Each observed or omitted query cell contains images disjoint from teaching.
+
+\begin{center}
+\includegraphics[width=.90\linewidth]{selector_transport.pdf}
+\end{center}
+
+For predicting weighted accuracy minus interaction ridge on held-out visual cells, the table-specific cube forecast has mean absolute error of \textbf{5.29 points}. The prediction using highest interaction order alone has error of \textbf{10.89 points}. Squared error falls from 0.01878 to 0.00474. Each point in panel B is a rule averaged over 40 visual blocks.
+
+\newpage
+
+\section*{What pretrained features and program structure each buy}
+
+The crossed comparison changes only the selector representation. SigLIP weights on fixed SigLIP fits gain 6.50 percentage points over handcrafted weights on combinations covered by the teaching examples. They change accuracy by $-0.77$ points on withheld combinations. The difference between those effects is 7.27 points.
+
+\begin{center}
+\small
+\begin{tabular}{lrr}
+\toprule
+Prespecified Food-101 contrast & Estimate & Adjusted interval \\
+\midrule
+Attenuation of crossed selector gain (pp) & $+7.27$ & $[+4.70,+9.99]$ \\
+Generic grammar minus locked reader (pp) & $-6.35$ & $[-8.60,-4.01]$ \\
+Cube prediction's squared error reduction & $0.01405$ & $[0.01058,0.01742]$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Intervals are two-sided 98.33\% percentile intervals over paired category blocks, with Bonferroni adjustment for three tests.
+
+\begin{center}
+\includegraphics[width=.86\linewidth]{grammar_priors.pdf}
+\end{center}
+
+The matched grammar attains \textbf{72.8\%} using the same visual features and labels as the generic Boolean prior, which attains \textbf{43.1\%}. Holding the grammar fixed and giving it perfect category bits produces 80.2\% and 42.6\%, respectively. The generic grammar chosen on development can express five of the seven families. A follow-up prior with depth sufficient to express all 238 tables and symmetric role weights still reaches 43.7\%. Perception helps once a relevant program inventory is present. The tested length prior offers weak guidance about the intended rule.
+
+\section*{What was acquired}
+
+The learned object is a newly defined predicate over familiar categories in supplied slots. The ability to extract entirely new perceptual primitives or discover their grouping in raw scenes remains open. The study links a finite prediction about where a particular selector fails to independent evidence on photographs, under a fixed label budget, familiar constituents and a frozen encoder.
+
+\small
+\textbf{Reproducibility.} The accompanying manuscript and supplement contain the preregistered contrast definitions, exact enumeration, split and checkpoint receipts, episode-level margins, and source-group sensitivity analyses. Closest precedents include \href{https://proceedings.mlr.press/v139/vedantam21a.html}{CURI}, \href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/572a6f16ec44f794fb3e0f8a310acbc6-Abstract-Conference.html}{kernel theory of compositional generalization}, and \href{https://ml-research.github.io/vision-language-programs/}{Vision-Language Programs}.
+
+\end{document}

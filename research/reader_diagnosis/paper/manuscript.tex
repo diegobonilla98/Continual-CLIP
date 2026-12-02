@@ -1,0 +1,174 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\title{Predicting When Frozen Readers Fail on Unseen Visual Combinations}
+\author{\name Anonymous authors}
+\newcommand{\acc}{\operatorname{Acc}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\one}{\mathbb{1}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Few labeled examples can specify a visual category without specifying how its label should extend to a new combination of constituents. We study three-position visual rules with frozen features and analytically fitted kernel readers. On the exact Boolean cube, a label-swap symmetry makes withheld prediction a chance task under a uniform rule prior even if the learner sees all six available cells. A prior over seven structured rule families raises exact Bayes accuracy from 50.0\% to 89.5\% with four examples per sign. The same cube predicts which rules favor support-dependent weighting over interaction ridge. In a prespecified independent evaluation on Food-101, table-specific predictions for all 238 eligible rules reduce squared prediction error from 0.0188 to 0.0047 relative to a predictor using interaction order alone. On the same frozen fitted readers, pretrained selector weights improve accuracy by 6.50 percentage points on observed combinations and change it by $-0.77$ points on withheld ones. A grammar supplied with the target families reaches 72.8\% withheld accuracy. A development-selected grammar built from generic Boolean operators scores 43.1\%, 6.35 points below the locked numerical comparator, and giving it perfect category identities leaves its score near 43\%. The results quantify how episode evidence, inductive bias and pretrained perception constrain few-example acquisition of new predicates.
+\end{abstract}
+
+\section{Introduction}
+
+When a frozen vision model represents several properties well, a learner can fit a new predicate over those properties from a handful of examples. Prediction on a familiar configuration can succeed for several mutually incompatible reasons. For instance, a learner that sees examples of two matching categories in corresponding slots can use a rule for either observed agreement or category identity. The distinction matters when the test set presents previously unseen combinations of the same kinds of constituents.
+
+Work on compositional uncertainty separates the evidence supplied by examples from the structure of the space of candidate concepts \citep{vedantam2021curi}. Work on compositional kernels characterizes properties of extensions learned from incomplete training configurations \citep{lippl2025kernel}. These accounts motivate a test of a specific prediction about frozen vision systems. Can the complete response of an idealized kernel bank to missing combinations predict where support-based weighting helps when the constituents are actual photographs?
+
+We enumerate a controlled eight-cell experiment and then test that prediction over the full eligible rule inventory on fresh visual inputs. A crossed intervention changes the representation used to weight readers while preserving all fitted scoring functions. A separate grammar intervention changes the prior over programs while preserving the visual partition and labeled examples. These interventions isolate contributions from selecting readers and from supplying structures that extrapolate. The operational definition of acquisition is fitting a newly defined predicate over familiar constituents with eight labels and no gradient updates.
+
+\section{Task and exact analysis}
+
+\paragraph{Episodes.}
+An input is an ordered tuple of three photographs. Each photograph belongs to one of two categories, giving a latent cell $x\in\{0,1\}^3$. The binary truth table $h$ maps each cell to a label. The teacher holds out a uniformly chosen positive cell and a uniformly chosen negative cell. The learner receives four labeled examples per sign, drawn with replacement over the remaining cells and using distinct photographs for each constituent. The evaluator scores one query cell of each sign and changes the underlying photographs in all query boards. Each board reuses six query photos across its eight cell counterfactuals. A rule is eligible for this design if each sign has at least two cells, leaving $2^8-2-2\binom{8}{1}=238$ tables. Images are provided in separate slots. Category names, category roles, the rule ID and the hidden cells are withheld from the learner.
+
+\paragraph{A chance bound under label exchangeability.}
+Consider a uniform draw over eligible $h$. Let $U$ be the unordered held-out pair and $Q$ a uniformly selected member of $U$. A teacher may depend on $U$ and the labels outside it, and release a randomized record $S$. The distribution of $S$ is invariant to swapping the labels of the two cells in $U$. Then for every observable record with positive mass, $\Pr(h(Q)=1\mid S,Q)=1/2$, even given $U$ and all six available labels. To see this, pair any latent event with the event obtained by swapping the two labels in $U$. This preserves the number of positives, the probability of choosing $U$ and the teacher's output distribution. The map is an involution that changes the label of $Q$. The ceiling therefore applies to the uniform prior under the stated invariance. A structured prior or a teacher that depends on the hidden label assignment can break the pairing \citep{shafto2014teacher}.
+
+For general table prior $\pi(h)$, teacher distribution $P(S\mid h,U)$ and query drawn from $U$, exact Bayes accuracy is
+\begin{equation}
+  A^\star=\sum_{s,q}\max_{y\in\{0,1\}}
+  \sum_{h,U}\pi(h)P(U\mid h)P(s\mid h,U)\frac{\one[q\in U]}{2}
+  \one[h(q)=y].
+  \label{eq:bayes}
+\end{equation}
+The likelihood sums over held-out choices and teacher behavior. The balanced-sampling likelihood includes the number of available choices for each sign. Equation~\ref{eq:bayes} treats query cell $q$ as observed and keeps $U$ latent. All four policies in Table~\ref{tab:bayes} use eight labels. Passive teaching samples all available cells uniformly. Coverage-first visits each available cell once, then samples two more. Informative-first chooses four distinct cells by predictive label entropy under a fixed prior, then samples four more uniformly. In the last condition the teacher chooses using visible labels, and the learner observes the resulting multiset. The supplementary specification describes how the enumeration marginalizes the teaching paths.
+
+\begin{table}[t]
+\centering
+\caption{Exact Bayes accuracy on a random withheld cell with category identities given, for distinct task priors and teaching policies. The structured prior gives equal mass to each of seven relational families, then samples a slot permutation.}
+\label{tab:bayes}
+\begin{tabular}{lrr}
+\toprule
+Teaching policy & Uniform eligible tables & Structured prior \\
+\midrule
+Balanced by sign & 50.00\% & 89.47\% \\
+Passive & 50.00\% & 89.50\% \\
+Coverage first & 50.00\% & 94.29\% \\
+Informative first & 50.00\% & 93.13\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Frozen kernel readers.}
+An encoder maps each constituent photo to a unit vector. Each reader $m$ has Gram matrix $K_m$ over the teaching examples and solves
+\[
+ \alpha_m=(K_m+\lambda I)^{-1}y,\qquad
+ \hat y_m^{(-i)}=y_i-\alpha_{m,i}/[(K_m+\lambda I)^{-1}]_{ii}.
+\]
+Here $y_i\in\{-1,+1\}$. The bank contains 14 kernels over full tuples, individual slots, pair products, swap-symmetric pair products, pair affinities, and a product over all slots. We retain $\lambda=.15$. The adaptive mixture uses weights proportional to $\exp(-L_m)$ where
+$L_m=\sum_i\log(1+\exp(-4y_i\hat y_m^{(-i)}))$.
+Fixed baselines include combined-kernel ridge and interaction ridge. Combined ridge fits one kernel formed by averaging base kernels. Interaction ridge uses $.4C+.35C^{\circ2}+.25C^{\circ3}$ where $C$ is average slot cosine, and $\circ$ denotes elementwise power. Readout weights and ridge coefficients require labeled support. The backbone stays frozen.
+
+\paragraph{Exhaustive reader predictions.}
+Use two one-hot vectors for the two exact categories and enumerate every eligible truth table, held-out pair and labeled support count vector under each policy. Duplicate cell occurrences retain their multiplicities when fitting and selecting readers. Sum predictions with the exact episode probabilities. The Walsh coefficients of $h$ define its interaction order as the highest nonzero degree. For product kernels on this cube, the Walsh character on a slot subset is an eigenfunction and the eigenvalue factors over slots (Appendix~\ref{app:kernels}). Pair products can access pair parity by disregarding the third slot altogether. A pair-affinity reader can directly recover equality of its two latent categories, giving a bank member that classifies every pair-parity episode. In triple parity each distance-one neighbor has the opposite label. Its local similarities therefore favor the wrong sign on many omitted cells.
+
+The balanced weighted bank scores 94.47\% on pair parity and 0.49\% on triple parity on the exact cube. Choosing a reader after seeing the two answers yields 100\% and 63.19\%. These hindsight estimates measure coverage of realized predictions by the bank. They reflect selection using the same two outcomes on which performance is measured. Cell-grouped validation raises triple parity to 6.54\% when validation losses are weighted by original multiplicity. Holding out all copies of the validation cell addresses one source of optimism, while the poor extrapolation persists. Under complete cell supervision, the joint RBF reader fits all 256 tables on the cube. This places the triple-parity failure in how the readers extend a partial fit and how they are selected with incomplete evidence.
+
+\section{Visual evidence and confirmation design}
+
+\paragraph{Historical experiments.}
+On CIFAR-100 and Describable Textures, a pretrained selector gained 3.0--7.2 points over handcrafted weights across fresh support designs using fixed scoring readers. The comparisons survived grouping validation folds by underlying photo identity. Within-family donor weights performed similarly to the fitted weights. Those episodes principally tested recognition of familiar cell patterns using new photos. In a separate Oxford Flowers cohort, the adaptive SigLIP bank gained $0.35$ points over the fixed interaction comparator on balanced withheld cells, with pointwise 95\% interval $[-1.16,1.85]$. Subsequent Flowers diagnostics motivated the exact cube analysis. An exploratory family-matched grammar reached 73.4\%.
+
+\paragraph{Independent Food-101 cohort.}
+We use the manually reviewed Food-101 photographs \citep{bossard2014food}. After screening compressed and decoded pixel hashes and near duplicates by connected component (DCT hash, Hamming radius four), a fixed seed selected 120 source groups per category from 100 categories. One of the 101 categories was reserved. The category pairs are disjoint between 10 development and 40 test blocks. Within each category 24 photographs form the query pool and 96 the teaching pool. The ample support pools remove the need for rejection based on the sampled cell counts. The manifest contains 25,250 source records and 12,000 selected source groups. This checks exact and detectable perceptual duplicates. Photographer identity and foundation-model training provenance are unknown.
+
+The first cohort consists of 1,120 episodes across 40 blocks. Each block contains four draws from each of seven relational families, with randomized slot permutations. The families are pair parity, triple parity, majority, directed pair presence, exactly one, gated parity and mixed conjunction/disjunction. A second grid contains 9,520 episodes, one per eligible truth table in each block. This grid was seeded separately. It tests transfer across truth tables whose family equivalents were absent from the original family inventory. It is an enumeration of rule types and a sampled evaluation of photographs.
+
+\paragraph{Interventions and baselines.}
+We compare the same frozen SigLIP scoring functions \citep{zhai2023siglip} under weights derived from SigLIP, CLIP \citep{radford2021clip}, a handcrafted descriptor and exact category identities. These conditions change the selector inputs only. We separately refit and reweight all readers using exact category identities. The development shortlist includes uniform averaging, fixed reader and weights with a cross-fit across development blocks, nearest support, centroid, a support-fitted SVM, combined kernels and interaction ridge. The numerical comparator that won on development is the single slot-3 RBF reader.
+
+To manipulate program structure, we use the same support-only visual partition and label likelihood for all grammar priors. A PCA direction on teaching constituent vectors estimates two category roles. Independent logistic probabilities across slots permit marginalization over the eight implicit assignments for each example. We average truth-table predictions under posterior weights based on the observed labels with a 5\% error floor. The matched grammar contains the evaluation families with their slot permutations and category-role reversals. The expanded grammar adds distractor tables. The broad grammar gives all 238 eligible tables equal weight. The generic grammar assigns weights proportional to $\exp(-\eta \ell(h))$ for the shortest permitted expression of each truth table. It composes \textsc{and}, \textsc{or}, and \textsc{not} over the three slots, receiving no family identity. Development selected depth three and $\eta=2$ from depths 3--5 and penalties $\{.5,1,2\}$. Ties use the first candidate in the fixed order. The grammars receive no explicit indicator that a query cell is withheld.
+
+\paragraph{Frozen contrasts.}
+The first contrast is the SigLIP-minus-handcrafted gain on observed cells minus the same gain on withheld cells, with identical SigLIP scoring functions. Observed-cell scoring balances signs and then averages distinct observed cells within each sign. The second contrast compares the selected generic prior to the locked numerical comparator. The intended meaningful gain is five percentage points. The third uses the exact-bit table prediction $P(h)$ for the adaptive-minus-interaction contrast and tests it against a predictor $B(h)$ formed by averaging exact contrasts by highest Walsh order. The response $D$ is the measured visual contrast for that table and block against the fixed interaction ridge at .03. We report the gain $(D-B(h))^2-(D-P(h))^2$. Both errors use the same realized episode. Consequently the expected difference equals the reduction in squared error for predicting the table's conditional mean contrast, because the variance term cancels.
+
+We average within category pairs and weight the 40 pairs equally. For three prespecified contrasts we report two-sided 98.33\% percentile intervals from 10,000 paired block resamples. These are Bonferroni-adjusted across the primary family. The split, code, predictions and development choices were committed before held-out evaluation. All repeated episodes use the category pair as the inferential unit. Secondary results below use pointwise 95\% block intervals where shown.
+
+\section{Results}
+
+\begin{table}[t]
+\centering
+\caption{Prespecified Food-101 contrasts. Accuracy differences are percentage points (pp). Prediction error is squared accuracy in the unit interval. The last column shows Bonferroni-adjusted paired block intervals.}
+\label{tab:main}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Estimate & 98.33\% interval \\
+\midrule
+Attenuation of crossed selector gain (pp) & $+7.27$ & $[+4.70,+9.99]$ \\
+Generic grammar minus locked reader (pp) & $-6.35$ & $[-8.60,-4.01]$ \\
+Squared error reduction over degree-only prediction & $0.01405$ & $[0.01058,0.01742]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{selector_transport.pdf}
+\caption{\textbf{A.} The scoring bank is fixed. Error bars show nominal 95\% category-block intervals for each accuracy. The paired selector contrast is in Table~\ref{tab:main}. \textbf{B.} Each point is one eligible truth table. The horizontal axis is the exact-bit prediction and the vertical axis is the Food-101 estimate, each of adaptive accuracy minus interaction ridge on withheld cells. The diagonal marks numerical agreement. Walsh order denotes the highest nonzero degree.}
+\label{fig:transport}
+\end{figure}
+
+\paragraph{Exact effects predict visual effects.}
+Across the 238 eligible tables, the exact-bit predictions reduced squared error relative to degree alone by $0.01405$ (Table~\ref{tab:main}). For the 238 estimated table means, squared error was $0.00474$ for the full cube and $0.01878$ for the degree-only prediction. Mean absolute errors were 5.29 and 10.89 points. Pearson correlation between the exact and visual contrasts was $0.865$. In descriptive sensitivity checks, the reduction was $0.02629$ with equal weight on the 12 eligible rule orbits, and $0.00954$ over the 110 tables outside the original families' orbits. Figure~\ref{fig:transport} shows substantial remaining deviations. In the family episodes, the visual weighted bank beat interaction ridge on pair parity by 46.9 points and trailed it on triple parity by 8.5 points.
+
+\paragraph{The selected readers depend on which examples are held out.}
+On observed combinations, SigLIP weights on fixed SigLIP fits reached 89.0\%, versus 82.5\% for handcrafted weights. On withheld combinations they reached 44.2\%, versus 45.0\%. The change in the crossed gain was $7.27$ points. CLIP weights reached 88.4\% on observed cells and 44.6\% on withheld cells. Exact-bit fitted and selected readers reached 100\% on observed cells and 42.7\% on withheld cells. They reached 93.4\% on withheld pair parity and 0.0\% on withheld triple parity. Strong category access and successful validation on observed compositions leave the extension of a rule underdetermined.
+
+\paragraph{Program priors have substantial and measurable costs.}
+The family-matched grammar reaches 72.8\% on the visual withheld task, compared with 49.4\% for the locked numerical reader. Expanding the uniform rule inventory drops accuracy to 57.9\%, and assigning uniform weight to all eligible tables yields 39.9\%. The generic length prior yields 43.1\%, below the locked numerical reader by 6.35 points. These visual methods share the same constituent probabilities. The matched grammar with handcrafted features reaches 50.7\%, which points to a role for perception given a useful hypothesis class. These comparisons test the adopted inventories and likelihood with identical teaching examples. They leave open how better generic priors could be acquired.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{grammar_priors.pdf}
+\caption{Withheld-cell results for Food-101 family episodes. Visual grammars share SigLIP features, a single support-only partition and a common likelihood. The exact-bit interventions are retrospective. Nominal 95\% category-block intervals are shown for the visual endpoints.}
+\label{fig:priors}
+\end{figure}
+
+\paragraph{Diagnosing a generic grammar after the test.}
+The selected generic grammar can express 148 of 238 eligible tables at depth three. Its inventory includes five of the seven tested families and excludes triple parity and exactly one. A retrospective intervention replaced PCA probabilities with true category bits. With the same loss and prior, this changed generic accuracy from 43.1\% to 42.6\% and matched accuracy from 72.8\% to 80.2\%. Even the representable pair-parity family reached only 23.4\% under the perfect-bit generic prior. A fixed diagnostic averaged the generic prior across both role orientations. With the same length penalty it reached 43.7\%, including at depth five where every table is expressible. This leaves both search support and the distribution of prior mass relevant to interpretation. On the 110 grid tables outside any of the original families' permutation, inversion and output-complement orbits, the generic grammar trailed interaction ridge by 0.81 points. A separate oracle uses the generating-family prior and the known sampling protocol with true bits. It scores 89.9\% on the realized held-out family episodes, versus 85.2\% under a labels-only likelihood. These oracle figures quantify the importance of target-family and sampling information.
+
+\section{Related work and scope}
+
+\paragraph{Uncertainty and program induction.}
+CURI evaluates systematic generalization under an explicit space of concepts and compares models with a posterior-based oracle \citep{vedantam2021curi}. Our finite symmetry result and exact likelihood analysis are local to the balanced held-out design. Pix2Code and Vision-Language Programs synthesize executable concepts from perceived structures \citep{wust2024pix2code,wust2026vlp}. ZendoWorld shows that strong performance on observed examples can coexist with poor rule recovery in interactive induction \citep{koehler2026zendo}. Here the truth-table space is small enough to characterize completely and use for a prospective numerical prediction on photos. We do not rank these systems against the present task because their observation and search budgets differ.
+
+\paragraph{Kernel extrapolation and reusable knowledge.}
+\citet{lippl2025kernel} derive restrictions on compositional extrapolation by fixed kernels and demonstrate failure modes caused by data statistics. Our orthogonal-bit cube is one tractable instance of that setting. We test a change in the learner, adding support-derived weights to a fitted bank, and prospectively transport predictions of that change. \citet{uselis2026orthogonal} study how geometry constrains recognition of held-out concept combinations. Few-shot feature selection and multiple-kernel learning motivate using support losses and fixed combined kernels as comparators \citep{dvornik2020selecting,gonen2011multiple}. The tested gradient-free mixture is an established form of weighting. The scientific contribution is the connection between its finite-rule prediction and the visual transfer experiment.
+
+Using a known hypothesis language and previously learned constituent features is limited reuse. Methods for learning and expanding a library, such as DreamCoder \citep{ellis2021dreamcoder}, address a different step. A separate sequential control with a supplied composition layout reached 86.8\% using prior concept evidence and 65.6\% learning a child task alone. Equal-information recomputation also reached 86.8\%, so this shows the benefit of earlier supervision and efficient reuse under a specified language. We leave the autonomous acquisition of primitives, unknown dependency graphs, and retention under competition as open problems.
+
+\paragraph{Limits and conclusion.}
+Photographs are provided as ordered constituents. The predicates are programmatically defined over familiar classes. The study does not establish pretraining novelty of classes or generalization to raw multi-object scenes with unknown grouping. Historical single-image Bongard comparisons showed no clear adaptive gain over validated combined kernels, including in the complete Bongard-RWR evaluation. Performance and transport may change with the grammar, kernel scale, withheld-cell distribution or slot structure. The new data establish a narrower claim. A frozen representation can help weights recover a reader on observed combinations. Prespecified exact-rule analysis predicts where that same operation is useful or harmful when combinations are absent. When the evidence is symmetric under alternate labelings, visual quality alone cannot identify the intended extension.
+
+\paragraph{Reproducibility.}
+The supplementary archive includes the prespecified protocol, exact scripts and outputs, source and split provenance, a development freeze, held-out episode predictions, numerical verification, and plotting code. It includes no photographs or checkpoint files. All new experiments reuse public data and involve no new participant collection.
+
+\bibliography{references}
+\bibliographystyle{tmlr}
+
+\appendix
+\section{Kernel specification and fit identities}\label{app:kernels}
+
+For a single constituent define $k(u,v)=\exp(5(u^\top v-1))$ on unit features. Products over slots implement ordinary separable kernels, and the joint RBF applies the same transform to the average slot cosine. For slots $(i,j)$, the swap-symmetric kernel before normalization is
+\[
+\tfrac12\big[k(x_i,z_i)k(x_j,z_j)+k(x_i,z_j)k(x_j,z_i)\big].
+\]
+It is the inner product of projected symmetric tensor features. We divide by the geometric mean of the two diagonals, with each diagonal clipped below at $10^{-8}$. The affinity kernel is $\exp\{-10(x_i^\top x_j-z_i^\top z_j)^2\}$. Products, sums with nonnegative weights, and these Gaussian kernels are positive semidefinite. The historical two-slot bank also includes a normalized antisymmetric tensor difference, whose exact zero vector has zero covariance with every example. For a table on exact bits, the product kernel with coordinate parameters $\rho_i$ is diagonal in the Walsh basis with eigenvalue $\prod_{i\notin T}(1+\rho_i)\prod_{i\in T}(1-\rho_i)$ on character $T$. Product kernels set $\rho_i=e^{-5}$ for included slots and $\rho_i=1$ for excluded slots. The joint RBF sets $\rho_i=e^{-5/3}$ for all slots. The archive reports the diagonal and off-diagonal Frobenius norm of the Walsh-basis matrix for every kernel.
+
+For $n_i$ repeats of an exact cell $i$, merging coefficients leaves the full prediction unchanged and gives the ridge system $K_{CC}+\lambda\operatorname{diag}(1/n_i)$ on unique observed cells $C$. Its inverse gives leave-cell-out predictions via the same deletion identity as instance leave-one-out. We compare losses weighted by $n_i$ with equally weighted cell losses rescaled to total weight eight. Both versions use the identical full-support prediction functions. A numerical check compares the compressed deletion result with explicit fits dropping every instance of the validation cell. The historical grouped-image audit explicitly refits after deleting every teaching pair that shares either constituent with the validation pair.
+
+\section{Posterior convention and support design}
+
+The exact sampler selects an opposite-label pair uniformly conditional on the table. The calculation uses an eight-draw multinomial for passive sampling and one four-draw multinomial per sign for balanced sampling. Coverage-first adds one count per available cell before its two random draws. Informative-first chooses four distinct cells by predictive entropy under a half-uniform, half-generating-family prior conditioned on past choices and observed labels, with uniform ties. A dynamic program sums the probability of all routes to each selected set and adds the four random draws. The posterior and readers use the resulting unordered multiset.
+
+The program model uses $p(b=1\mid x)=\sigma(3(x-\bar{x})^\top v/s)$ for leading teaching principal direction $v$ and median absolute teaching projection $s$ floored at $10^{-5}$. The teaching likelihood is $\prod_i[.05+.9p_h(y_i\mid x_i)]$, with assignments marginalized across slots. The matched grammar is invariant to simultaneous input reversal. Generic expression length can depend on PCA polarity, motivating the role-averaged check. Numerical margins of at most $10^{-10}$ in absolute value receive half credit.
+
+\end{document}
